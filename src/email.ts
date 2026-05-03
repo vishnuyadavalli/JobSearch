@@ -1,14 +1,14 @@
 import { log } from './logger.js';
 
 // ============================================================
-// TODO (precisa da sua configuração):
-// 1. Instale o nodemailer: npm install nodemailer
-// 2. Preencha as variáveis SMTP no .env:
+// TODO (Requires your configuration):
+// 1. Install nodemailer: npm install nodemailer
+// 2. Fill in SMTP variables in .env:
 //    SMTP_HOST=smtp.gmail.com
 //    SMTP_PORT=587
-//    SMTP_USER=seu-email@gmail.com
-//    SMTP_PASS=sua-senha-de-app (gere em https://myaccount.google.com/apppasswords)
-//    EMAIL_DESTINATARIO=seu-email@gmail.com
+//    SMTP_USER=your-email@gmail.com
+//    SMTP_PASS=your-app-password (generate at https://myaccount.google.com/apppasswords)
+//    EMAIL_RECIPIENT=your-email@gmail.com
 // ============================================================
 
 interface EmailConfig {
@@ -16,28 +16,28 @@ interface EmailConfig {
   port: number;
   user: string;
   pass: string;
-  destinatario: string;
+  recipient: string;
 }
 
 let emailConfig: EmailConfig | null = null;
 
-export function configurarEmail(host: string, port: number, user: string, pass: string, destinatario: string): void {
-  if (!host || !user || !pass || !destinatario) {
-    log('WARN', 'Email: Configuração SMTP incompleta. Relatórios por email desativados.');
+export function configureEmail(host: string, port: number, user: string, pass: string, recipient: string): void {
+  if (!host || !user || !pass || !recipient) {
+    log('WARN', 'Email: Incomplete SMTP configuration. Email reports disabled.');
     return;
   }
-  emailConfig = { host, port, user, pass, destinatario };
-  log('INFO', 'Email: Configurado com sucesso.');
+  emailConfig = { host, port, user, pass, recipient };
+  log('INFO', 'Email: Configured successfully.');
 }
 
-export async function enviarRelatorioEmail(assunto: string, corpoHTML: string): Promise<boolean> {
+export async function sendEmailReport(subject: string, htmlBody: string): Promise<boolean> {
   if (!emailConfig) {
-    log('WARN', 'Email: Não configurado. Pulando envio.');
+    log('WARN', 'Email: Not configured. Skipping send.');
     return false;
   }
 
   try {
-    // Import dinâmico para não quebrar se nodemailer não estiver instalado
+    // Dynamic import to avoid breaking if nodemailer is not installed
     const nodemailer = await import('nodemailer');
 
     const transporter = nodemailer.createTransport({
@@ -52,34 +52,34 @@ export async function enviarRelatorioEmail(assunto: string, corpoHTML: string): 
 
     await transporter.sendMail({
       from: `"Job Bot" <${emailConfig.user}>`,
-      to: emailConfig.destinatario,
-      subject: assunto,
-      html: corpoHTML,
+      to: emailConfig.recipient,
+      subject: subject,
+      html: htmlBody,
     });
 
-    log('INFO', `Email: Relatório enviado para ${emailConfig.destinatario}`);
+    log('INFO', `Email: Report sent to ${emailConfig.recipient}`);
     return true;
   } catch (error) {
     const msg = error instanceof Error ? error.message : String(error);
-    log('ERRO', `Email: Falha ao enviar — ${msg}`);
+    log('ERROR', `Email: Failed to send — ${msg}`);
     return false;
   }
 }
 
-export function gerarHTMLRelatorio(dados: {
+export function generateReportHTML(data: {
   total: number;
-  empresas: string[];
-  erros: string[];
+  companies: string[];
+  errors: string[];
   dryRun: boolean;
-  scoresMedio: number;
+  averageScore: number;
 }): string {
-  const modo = dados.dryRun ? 'DRY-RUN (simulação)' : 'PRODUÇÃO';
-  const listaEmpresas = dados.empresas.length > 0
-    ? dados.empresas.map(e => `<li>${e}</li>`).join('')
-    : '<li>Nenhuma candidatura realizada</li>';
-  const listaErros = dados.erros.length > 0
-    ? dados.erros.map(e => `<li style="color:#e74c3c">${e}</li>`).join('')
-    : '<li style="color:#2ecc71">Nenhum erro</li>';
+  const mode = data.dryRun ? 'DRY-RUN (Simulation)' : 'PRODUCTION';
+  const companyList = data.companies.length > 0
+    ? data.companies.map(e => `<li>${e}</li>`).join('')
+    : '<li>No applications performed</li>';
+  const errorList = data.errors.length > 0
+    ? data.errors.map(e => `<li style="color:#e74c3c">${e}</li>`).join('')
+    : '<li style="color:#2ecc71">No errors</li>';
 
   return `
 <!DOCTYPE html>
@@ -87,23 +87,23 @@ export function gerarHTMLRelatorio(dados: {
 <head><meta charset="UTF-8"></head>
 <body style="font-family: -apple-system, sans-serif; background: #f5f5f5; padding: 24px;">
   <div style="max-width: 600px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-    <h1 style="color: #2c3e50; margin-bottom: 8px;">Job Bot — Relatório</h1>
-    <p style="color: #7f8c8d; margin-top: 0;">Modo: <strong>${modo}</strong></p>
+    <h1 style="color: #2c3e50; margin-bottom: 8px;">Job Bot — Report</h1>
+    <p style="color: #7f8c8d; margin-top: 0;">Mode: <strong>${mode}</strong></p>
 
     <div style="background: #ecf0f1; border-radius: 8px; padding: 16px; margin: 16px 0;">
-      <h2 style="margin: 0; font-size: 48px; color: #3498db;">${dados.total}</h2>
-      <p style="margin: 4px 0 0; color: #7f8c8d;">candidaturas realizadas</p>
-      <p style="margin: 4px 0 0; color: #7f8c8d;">Score médio: ${dados.scoresMedio.toFixed(1)}/10</p>
+      <h2 style="margin: 0; font-size: 48px; color: #3498db;">${data.total}</h2>
+      <p style="margin: 4px 0 0; color: #7f8c8d;">applications performed</p>
+      <p style="margin: 4px 0 0; color: #7f8c8d;">Average Score: ${data.averageScore.toFixed(1)}/10</p>
     </div>
 
-    <h3 style="color: #2c3e50;">Empresas</h3>
-    <ul>${listaEmpresas}</ul>
+    <h3 style="color: #2c3e50;">Companies</h3>
+    <ul>${companyList}</ul>
 
-    <h3 style="color: #2c3e50;">Erros</h3>
-    <ul>${listaErros}</ul>
+    <h3 style="color: #2c3e50;">Errors</h3>
+    <ul>${errorList}</ul>
 
     <hr style="border: none; border-top: 1px solid #ecf0f1; margin: 24px 0;">
-    <p style="color: #bdc3c7; font-size: 12px;">Gerado automaticamente pelo Job Bot</p>
+    <p style="color: #bdc3c7; font-size: 12px;">Automatically generated by Job Bot</p>
   </div>
 </body>
 </html>`;

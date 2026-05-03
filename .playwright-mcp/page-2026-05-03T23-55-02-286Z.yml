@@ -1,0 +1,216 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - text: Skip to
+    - link "Main Content" [ref=e3] [cursor=pointer]:
+      - /url: "#page_content"
+  - banner [ref=e4]:
+    - navigation "Main" [ref=e5]:
+      - link "ZipRecruiter Homepage" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "ZipRecruiter" [ref=e7]
+      - list [ref=e9]:
+        - listitem [ref=e10]:
+          - link "Jobs" [ref=e11] [cursor=pointer]:
+            - /url: /Search-Jobs-Near-Me
+        - listitem [ref=e12]:
+          - link "Salaries" [ref=e13] [cursor=pointer]:
+            - /url: /Salaries#intsrc=fe.candidate_header_desktop_logged_out
+        - listitem [ref=e14]:
+          - link "Messages" [ref=e15] [cursor=pointer]:
+            - /url: /candidate-preview/messages
+        - listitem [ref=e16]:
+          - link "Profile" [ref=e17] [cursor=pointer]:
+            - /url: /candidate-preview/profile
+        - listitem [ref=e18]:
+          - link "Post a Job" [ref=e19] [cursor=pointer]:
+            - /url: /post-a-job
+        - listitem [ref=e20]:
+          - link "Sign In" [ref=e21] [cursor=pointer]:
+            - /url: /login?realm=candidates
+  - generic [ref=e22]:
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - heading "Page Not Found" [level=1] [ref=e26]
+          - paragraph [ref=e27]: The page you've requested does not exist or was moved.
+        - generic [ref=e28]:
+          - heading "Search millions of jobs:" [level=2] [ref=e29]
+          - generic [ref=e30]:
+            - textbox "Search job title or keyword" [ref=e32]
+            - textbox "Location" [ref=e34]:
+              - /placeholder: City, State or Zip
+            - button "Search Jobs" [ref=e36] [cursor=pointer]
+          - paragraph [ref=e37]:
+            - text: Are you hiring?
+            - link "Post a job for free" [ref=e38] [cursor=pointer]:
+              - /url: /post-a-job
+    - contentinfo [ref=e39]:
+      - navigation "Footer" [ref=e40]:
+        - generic [ref=e41]:
+          - link "ZipRecruiter homepage" [ref=e42] [cursor=pointer]:
+            - /url: /
+            - img "ZipRecruiter homepage" [ref=e43]
+          - generic [ref=e44]:
+            - heading "Job Seekers" [level=2] [ref=e45]
+            - list [ref=e46]:
+              - listitem [ref=e47]:
+                - link "Search Jobs" [ref=e48] [cursor=pointer]:
+                  - /url: /Search-Jobs-Near-Me#intsrc=zr.fe.footer_light
+              - listitem [ref=e49]:
+                - link "Browse Jobs" [ref=e50] [cursor=pointer]:
+                  - /url: /browse#intsrc=zr.fe.footer_light
+              - listitem [ref=e51]:
+                - link "Search Salaries" [ref=e52] [cursor=pointer]:
+                  - /url: /Salaries#intsrc=zr.fe.footer_light
+              - listitem [ref=e53]:
+                - link "Who is Phil?" [ref=e54] [cursor=pointer]:
+                  - /url: /who-is-phil#intsrc=zr.fe.footer_light
+              - listitem [ref=e55]:
+                - link "Job Seeker Reviews" [ref=e56] [cursor=pointer]:
+                  - /url: /job-seeker-reviews#intsrc=zr.fe.footer_light
+              - listitem [ref=e57]:
+                - link "Mobile Apps" [ref=e58] [cursor=pointer]:
+                  - /url: /mobile#intsrc=zr.fe.footer_light
+              - listitem [ref=e59]:
+                - link "Create Free Account" [ref=e60] [cursor=pointer]:
+                  - /url: /authn/login?onboarding_method=fe.footer_seo.jobseeker_link#intsrc=zr.fe.footer_light
+              - listitem [ref=e61]:
+                - link "Job Seeker Support" [ref=e62] [cursor=pointer]:
+                  - /url: https://support.ziprecruiter.com/candidate#intsrc=zr.fe.footer_light
+              - listitem [ref=e63]:
+                - link "Trust and Safety" [ref=e64] [cursor=pointer]:
+                  - /url: /trust/awareness#intsrc=zr.fe.footer_light
+          - generic [ref=e65]:
+            - heading "Small & Medium Businesses" [level=2] [ref=e66]
+            - list [ref=e67]:
+              - listitem [ref=e68]:
+                - link "Post a Job" [ref=e69] [cursor=pointer]:
+                  - /url: /post-a-job#intsrc=zr.fe.footer_light
+              - listitem [ref=e70]:
+                - link "Search Resumes" [ref=e71] [cursor=pointer]:
+                  - /url: /resume-database#intsrc=zr.fe.footer_light
+              - listitem [ref=e72]:
+                - link "How it Works" [ref=e73] [cursor=pointer]:
+                  - /url: /how-it-works#intsrc=zr.fe.footer_light
+              - listitem [ref=e74]:
+                - link "Job Sites" [ref=e75] [cursor=pointer]:
+                  - /url: /job-sites#intsrc=zr.fe.footer_light
+              - listitem [ref=e76]:
+                - link "ZipRecruiter Reviews" [ref=e77] [cursor=pointer]:
+                  - /url: /employer-reviews#intsrc=zr.fe.footer_light
+              - listitem [ref=e78]:
+                - link "Plans" [ref=e79] [cursor=pointer]:
+                  - /url: /plans#intsrc=zr.fe.footer_light
+              - listitem [ref=e80]:
+                - link "New Account Help" [ref=e81] [cursor=pointer]:
+                  - /url: /sales#intsrc=zr.fe.footer_light
+              - listitem [ref=e82]:
+                - link "Employer Support" [ref=e83] [cursor=pointer]:
+                  - /url: /contact#intsrc=zr.fe.footer_light
+              - listitem [ref=e84]:
+                - link "Vendor Comparison" [ref=e85] [cursor=pointer]:
+                  - /url: /hiring/c/indeed-vs-ziprecruiter
+          - generic [ref=e86]:
+            - heading "Enterprise Businesses" [level=2] [ref=e87]
+            - list [ref=e88]:
+              - listitem [ref=e89]:
+                - link "Enterprise Overview" [ref=e90] [cursor=pointer]:
+                  - /url: /enterprise#intsrc=zr.fe.footer_light
+              - listitem [ref=e91]:
+                - link "Resume Database" [ref=e92] [cursor=pointer]:
+                  - /url: /resume-database#intsrc=zr.fe.footer_light
+              - listitem [ref=e93]:
+                - link "How it Works" [ref=e94] [cursor=pointer]:
+                  - /url: /enterprise_how_it_works#intsrc=zr.fe.footer_light
+              - listitem [ref=e95]:
+                - link "Customer Stories" [ref=e96] [cursor=pointer]:
+                  - /url: /enterprise-customer-stories#intsrc=zr.fe.footer_light
+              - listitem [ref=e97]:
+                - link "FAQs" [ref=e98] [cursor=pointer]:
+                  - /url: /enterprise_faq#intsrc=zr.fe.footer_light
+              - listitem [ref=e99]:
+                - link "Request a Consultation" [ref=e100] [cursor=pointer]:
+                  - /url: /enterprise_contactus#intsrc=zr.fe.footer_light
+          - generic [ref=e101]:
+            - heading "Partner with Us" [level=2] [ref=e102]
+            - list [ref=e103]:
+              - listitem [ref=e104]:
+                - link "Job Board Software" [ref=e105] [cursor=pointer]:
+                  - /url: /jobboard.io
+              - listitem [ref=e106]:
+                - link "ATS Integrations" [ref=e107] [cursor=pointer]:
+                  - /url: /ats-partners
+          - generic [ref=e108]:
+            - heading "Company" [level=2] [ref=e109]
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - link "About Us" [ref=e112] [cursor=pointer]:
+                  - /url: /about#intsrc=zr.fe.footer_light
+              - listitem [ref=e113]:
+                - link "Careers" [ref=e114] [cursor=pointer]:
+                  - /url: /careers#intsrc=zr.fe.footer_light
+              - listitem [ref=e115]:
+                - link "Investors" [ref=e116] [cursor=pointer]:
+                  - /url: https://www.ziprecruiter-investors.com/
+              - listitem [ref=e117]:
+                - link "Blog" [ref=e118] [cursor=pointer]:
+                  - /url: /blog#intsrc=zr.fe.footer_light
+              - listitem [ref=e119]:
+                - link "Press" [ref=e120] [cursor=pointer]:
+                  - /url: /press#intsrc=zr.fe.footer_light
+              - listitem [ref=e121]:
+                - link "Engineering" [ref=e122] [cursor=pointer]:
+                  - /url: /careers/engineering#intsrc=zr.fe.footer_light
+              - listitem [ref=e123]:
+                - link "ZipRecruiter.org" [ref=e124] [cursor=pointer]:
+                  - /url: https://www.ziprecruiter.org
+              - listitem [ref=e125]:
+                - link "ZipRecruiter UK" [ref=e126] [cursor=pointer]:
+                  - /url: https://www.ziprecruiter.co.uk
+            - generic [ref=e127]:
+              - link "Facebook" [ref=e128] [cursor=pointer]:
+                - /url: https://www.facebook.com/ZipRecruiter
+              - link "Twitter" [ref=e129] [cursor=pointer]:
+                - /url: https://twitter.com/ziprecruiter
+              - link "LinkedIn" [ref=e130] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/ziprecruiter/
+              - link "Instagram" [ref=e131] [cursor=pointer]:
+                - /url: https://www.instagram.com/ziprecruiter/
+      - navigation [ref=e132]:
+        - generic [ref=e133]:
+          - text: "Your privacy is our priority. Learn more:"
+          - link "Your Privacy Choices" [ref=e134] [cursor=pointer]:
+            - /url: /ccpa-opt-out
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - link "COVID-19 Resources" [ref=e137] [cursor=pointer]:
+              - /url: /blog/covid-19-resources-for-job-seekers/
+            - text: "|"
+          - listitem [ref=e138]:
+            - link "Privacy Policy" [ref=e139] [cursor=pointer]:
+              - /url: /privacy
+            - text: "|"
+          - listitem [ref=e140]:
+            - link "California Privacy Notice" [ref=e141] [cursor=pointer]:
+              - /url: /california-privacy-notice
+            - text: "|"
+          - listitem [ref=e142]:
+            - link "Terms of Use" [ref=e143] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/terms
+            - text: "|"
+          - listitem [ref=e144]:
+            - link "Cookie Policy" [ref=e145] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/cookie_policy
+            - text: "|"
+          - listitem [ref=e146]:
+            - link "Job Posting Rules" [ref=e147] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/job-rules
+            - text: "|"
+          - listitem [ref=e148]:
+            - link "Attribution Notices" [ref=e149] [cursor=pointer]:
+              - /url: /notices
+            - text: "|"
+          - listitem [ref=e150]:
+            - link "Corporate Responsibility" [ref=e151] [cursor=pointer]:
+              - /url: /corporate-responsibility
+        - generic [ref=e152]: ZipRecruiter, Inc. © 2026 All Rights Reserved Worldwide

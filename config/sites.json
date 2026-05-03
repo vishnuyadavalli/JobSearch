@@ -1,48 +1,35 @@
 {
   "sites": [
     {
-      "nome": "Gupy",
-      "urls_busca": [
-        "https://portal.gupy.io/job-search/term=desenvolvedor+backend&workplaceTypes[]=remote&workplaceTypes[]=hybrid",
-        "https://portal.gupy.io/job-search/term=desenvolvedor+full+stack&workplaceTypes[]=remote&workplaceTypes[]=hybrid",
-        "https://portal.gupy.io/job-search/term=desenvolvedor+java&workplaceTypes[]=remote&workplaceTypes[]=hybrid",
-        "https://portal.gupy.io/job-search/term=backend+developer&workplaceTypes[]=remote&workplaceTypes[]=hybrid"
+      "name": "LinkedIn",
+      "search_urls": [
+        "https://www.linkedin.com/jobs/search/?keywords=Salesforce&location=United%20States&f_WT=2",
+        "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Administrator&location=United%20States&f_WT=2",
+        "https://www.linkedin.com/jobs/search/?keywords=Salesforce%20Developer&location=United%20States&f_WT=2"
       ],
-      "tipo": "portal_vagas",
-      "instrucoes": "1. Buscar vagas listadas na pagina de resultados. 2. Clicar em cada vaga para ver detalhes. 3. Verificar se a vaga e relevante para o perfil (Backend Java, Full Stack, APIs REST, Spring Boot). 4. Clicar no botao 'Candidatar-se' ou 'Quero me candidatar'. 5. Preencher TODOS os campos do formulario com os dados do perfil. 6. Para campos abertos (ex: 'Por que quer trabalhar aqui?'), gerar resposta personalizada baseada na descricao da vaga. 7. Anexar curriculo quando solicitado. 8. Confirmar envio da candidatura. 9. Voltar para a lista e repetir com a proxima vaga.",
-      "ativo": true
+      "type": "linkedin",
+      "instructions": "Use Easy Apply when available. Skip jobs without Easy Apply. Fill in all required fields.",
+      "active": true
     },
     {
-      "nome": "Vagas.com",
-      "urls_busca": [
-        "https://www.vagas.com.br/vagas-de-desenvolvedor-backend",
-        "https://www.vagas.com.br/vagas-de-desenvolvedor-full-stack",
-        "https://www.vagas.com.br/vagas-de-desenvolvedor-java",
-        "https://www.vagas.com.br/vagas-de-backend-developer"
+      "name": "ZipRecruiter",
+      "search_urls": [
+        "https://www.ziprecruiter.com/candidate/search?search=Salesforce&location=United+States",
+        "https://www.ziprecruiter.com/candidate/search?search=Salesforce+Administrator&location=United+States"
       ],
-      "tipo": "portal_vagas",
-      "instrucoes": "1. Na pagina de resultados, clicar em cada vaga para ver detalhes. 2. Verificar se a vaga e relevante para o perfil do candidato (Backend Java, Full Stack, APIs REST). 3. Clicar no botao 'Candidate-se' ou 'Enviar curriculo'. 4. Preencher formulario completo se solicitado. 5. Para campos abertos, gerar resposta personalizada. 6. Confirmar envio. 7. Voltar para a lista e repetir.",
-      "ativo": true
+      "type": "job_portal",
+      "instructions": "1. Look for jobs with '1-Click Apply'. 2. Click on the job to see details. 3. Click '1-Click Apply' or 'Apply Now'. 4. Fill in any required questions with profile data. 5. Confirm application.",
+      "active": true
     },
     {
-      "nome": "LinkedIn",
-      "urls_busca": [
-        "https://www.linkedin.com/jobs/search/?keywords=desenvolvedor%20backend&location=Brasil&f_WT=2",
-        "https://www.linkedin.com/jobs/search/?keywords=full%20stack%20developer&location=Brasil&f_WT=2"
+      "name": "Glassdoor",
+      "search_urls": [
+        "https://www.glassdoor.com/Job/united-states-salesforce-jobs-SRCH_IL.0,13_IN1_KO14,24.htm",
+        "https://www.glassdoor.com/Job/united-states-salesforce-administrator-jobs-SRCH_IL.0,13_IN1_KO14,38.htm"
       ],
-      "tipo": "linkedin",
-      "instrucoes": "Usar Easy Apply quando disponivel. Pular vagas sem Easy Apply. Preencher todos os campos obrigatorios.",
-      "ativo": false
-    },
-    {
-      "nome": "Indeed",
-      "urls_busca": [
-        "https://br.indeed.com/jobs?q=desenvolvedor+backend&l=remoto",
-        "https://br.indeed.com/jobs?q=desenvolvedor+full+stack&l=remoto"
-      ],
-      "tipo": "portal_vagas",
-      "instrucoes": "Buscar vagas com 'Candidatura simplificada'. Preencher formularios e anexar curriculo.",
-      "ativo": false
+      "type": "job_portal",
+      "instructions": "1. Search for jobs with 'Easy Apply'. 2. Click to open job details. 3. Click 'Easy Apply'. 4. Complete the application form using profile data. 5. Submit and confirm.",
+      "active": true
     }
   ]
 }

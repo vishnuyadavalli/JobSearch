@@ -1,0 +1,1151 @@
+- generic [active] [ref=e1]:
+  - button "Skip to main content" [ref=e2]
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#__next"
+    - link "Skip to footer" [ref=e5] [cursor=pointer]:
+      - /url: "#GlobalFooter"
+  - generic [ref=e9]:
+    - link "Glassdoor Home" [ref=e11] [cursor=pointer]:
+      - /url: /index.htm
+      - img [ref=e13]
+    - list [ref=e15]:
+      - listitem [ref=e16] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic:
+              - img "lottie-animation-container":
+                - generic:
+                  - img
+        - link "Community" [ref=e18]:
+          - /url: /Community/index.htm
+      - listitem [ref=e19] [cursor=pointer]:
+        - link "Jobs" [ref=e20]:
+          - /url: /Job/index.htm
+      - listitem [ref=e21] [cursor=pointer]:
+        - link "Companies" [ref=e22]:
+          - /url: /Reviews/index.htm
+      - listitem [ref=e23] [cursor=pointer]:
+        - link "Salaries" [ref=e24]:
+          - /url: /Salaries/index.htm
+      - listitem [ref=e25] [cursor=pointer]:
+        - link "For Employers" [ref=e26]:
+          - /url: /employers/?source=gdemployermenu
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - button "lottie-animation-container Search" [ref=e29] [cursor=pointer]:
+          - generic [ref=e31]:
+            - generic:
+              - img "lottie-animation-container":
+                - generic:
+                  - img
+            - img [ref=e43]
+          - generic [ref=e45]: Search
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - img [ref=e50]
+            - textbox "Search" [ref=e53]
+          - generic [ref=e54]:
+            - img [ref=e56]
+            - textbox "Location" [ref=e60]
+      - button "notifications" [ref=e64] [cursor=pointer]:
+        - generic [ref=e65]:
+          - generic:
+            - img "lottie-animation-container":
+              - generic:
+                - img
+          - img [ref=e74]
+    - button "sign in" [ref=e79]:
+      - generic:
+        - generic:
+          - img
+        - text: Sign In
+  - generic [ref=e80]:
+    - form [ref=e83]:
+      - generic [ref=e85]:
+        - img "Search" [ref=e87]
+        - combobox "Find your perfect job" [ref=e88]: salesforce
+      - generic [ref=e90]:
+        - img "Location" [ref=e92]
+        - combobox "City, state, zipcode, or \"remote\"" [ref=e93]: United States
+      - button "Open filter menu" [ref=e96] [cursor=pointer]:
+        - img [ref=e97]
+      - button "Search" [ref=e100]
+    - navigation [ref=e102]:
+      - generic [ref=e103]:
+        - tablist [ref=e108]:
+          - link "For You" [ref=e112] [cursor=pointer]:
+            - /url: /Job/index.htm?prevPage=serp
+            - img [ref=e113]
+            - generic [ref=e117]: For You
+          - link "Search" [ref=e121] [cursor=pointer]:
+            - /url: /Job/jobs-SRCH_IN1.htm
+            - generic [ref=e122]: Search
+        - button "Create job alert" [ref=e127]:
+          - generic:
+            - generic:
+              - img
+              - generic: Create job alert
+    - generic [ref=e128]:
+      - generic [ref=e129]:
+        - button "Easy Apply only" [ref=e130] [cursor=pointer]
+        - button "Remote only" [ref=e131] [cursor=pointer]
+        - generic [ref=e133] [cursor=pointer]:
+          - button "Company rating" [ref=e134]
+          - button [ref=e135]:
+            - img [ref=e136]
+        - generic [ref=e139] [cursor=pointer]:
+          - button "Date posted" [ref=e140]
+          - button [ref=e141]:
+            - img [ref=e142]
+        - generic [ref=e145] [cursor=pointer]:
+          - button "Salary range" [ref=e146]
+          - button [ref=e147]:
+            - img [ref=e149]
+      - generic [ref=e150]:
+        - generic [ref=e151]:
+          - generic [ref=e152]:
+            - img [ref=e153]
+            - generic [ref=e156]:
+              - heading "Are you open to new opportunities?" [level=2] [ref=e157]
+              - generic [ref=e158]: Upload your resume to increase your chances of getting noticed.
+              - button "Upload resume" [ref=e160] [cursor=pointer]
+            - button [ref=e163] [cursor=pointer]:
+              - img
+          - generic [ref=e164]:
+            - heading "57,762 Salesforce jobs in United States" [level=1] [ref=e167]
+            - generic [ref=e169] [cursor=pointer]:
+              - button "Most relevant" [ref=e170]
+              - button [ref=e171]:
+                - img [ref=e172]
+          - generic [ref=e174]:
+            - list "Jobs List" [ref=e175]:
+              - listitem [ref=e176]:
+                - generic [ref=e178] [cursor=pointer]:
+                  - generic [ref=e179]:
+                    - generic [ref=e180]:
+                      - generic [ref=e181]:
+                        - img "Move Concierge Logo" [ref=e184]
+                        - generic [ref=e186]:
+                          - generic [ref=e187]: Move Concierge
+                          - meter [ref=e188]:
+                            - text: "3.9"
+                            - img [ref=e189]
+                      - link "Account Executive":
+                        - /url: https://www.glassdoor.com/job-listing/account-executive-utility-concierge-JV_IC1161548_KO0,17_KE18,35.htm?jl=1009831924368
+                      - generic [ref=e191]: Farmers Branch, TX
+                      - contentinfo "Easy Apply" [ref=e194]:
+                        - generic [ref=e195]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e196]:
+                        - generic [ref=e197]: Proactively engage with new and existing customers through outbound calls. Proficient typing and computer navigation abilities across multiple systems and…&hellip;
+                        - generic [ref=e198]: "Skills: Spanish, Organizational skills, Typing, Communication skills, Time management"
+                      - link "Account Executive Farmers Branch, TX Move Concierge Logo Move Concierge 3.9":
+                        - /url: /partner/jobListing.htm?pos=101&ao=1110586&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_a124fc4b&cb=1777851811301&jobListingId=1009831924368&cpc=39A4E8CE329AB187&jrtk=5-yul1-0-1jno3jgslk8gu800-88a1f38b9dd39e33---6NYlbfkN0D2B6RtkhX1c9AzlbX2cGdsvScP5LIRbUqOeUEgb84Zdj-tcnMYpTzj-RtCSG2dyE-qnLLxTTpT0gKoRn03S8skEn7-2K2m9TgJjdUg5oJQgCn-vJPSiNzXzkMsUDp6yaXsyg2zabxwc560ZPTKWlcj6kiYcJ6823i6k2BTmeUCXGPtGq8o4r-bxsrH1E0lCRaOqQgwCvyWqolQjag1DYdghvTNUssM00naKHSGZpbxLUEX0c80WGJq5_Kw0Uowvx4n7dmErHc9zanUbX_PZhMzOXwbqaFq3-DCkDYsNEllZ_2b0HvIANaErA-wjk8TFmWof2066LTrtqYY1D_XaMhgTaLTq8UhoC3ct7VsCWdimK7w9A8cQG6H7zwtEsOjiYwLURZ-fgStGB999-8V7sDdZ1knMBUXLcXirmVoloMAJzCBiIvKNO3oEV9uaZiUqoiXNSD3mpbXVckD0s2iS1cS-M0b-JJFbN3xDGfM5rhCPHLobc3BpNTXtYl8xif9oXTxF8fQL6ic6H6apkhwlo3ro4_U5dAhF5tqVGu_Ksz46sU2TKHpSszMqy2Xi1JpL5DC4E8L7iVYpKcB4fx5JjPaGBrZfEiNCYMaObARs6DDBzxn5ZlcbVj_QtYleVZlSVZZejH-X7aybL7E55LG9yBNs4J47EYxIdnBM5C8AkfZrcwz44mwDKAeeobjYICYvn6uhNEle__f1S2W3PSg8qr6U8RiqsGyVq5dMUymRz-ud4wrbJpCNDi_9PV3rEafGu2_kpNNdyrZPD-6EKasLz77WIZf7TtGLFpNjskLRs8_mUgk5DLai1BZ6pvEb_uwbJvzEwRVISDZ_4Qwu4tW6dYOLfStxCYPdLVkKrW1I-N4Aw%3D%3D
+                    - generic [ref=e199]: 30d+
+                  - button "Save" [ref=e201]:
+                    - generic:
+                      - img
+              - listitem [ref=e202]:
+                - generic [ref=e204] [cursor=pointer]:
+                  - generic [ref=e205]:
+                    - generic [ref=e206]:
+                      - generic [ref=e207]:
+                        - img "Move Concierge Logo" [ref=e210]
+                        - generic [ref=e212]:
+                          - generic [ref=e213]: Move Concierge
+                          - meter [ref=e214]:
+                            - text: "3.9"
+                            - img [ref=e215]
+                      - link "Business Operations Analyst":
+                        - /url: https://www.glassdoor.com/job-listing/business-operations-analyst-utility-concierge-JV_IC1161548_KO0,27_KE28,45.htm?jl=1009938752870
+                      - generic [ref=e217]: Farmers Branch, TX
+                      - generic [ref=e218]: $75K - $90K (Employer provided)
+                      - contentinfo "Easy Apply" [ref=e221]:
+                        - generic [ref=e222]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e223]:
+                        - generic [ref=e224]: Bachelor’s degree in related field. Reporting directly to the Director of Operations, the Business Operations Analyst will own and execute projects that touch…&hellip;
+                        - generic [ref=e225]: "Skills: EDI, Operations management, ERP systems, Tableau, Change management"
+                      - link "Business Operations Analyst $75K - $90K (Employer provided) Farmers Branch, TX Move Concierge Logo Move Concierge 3.9":
+                        - /url: /partner/jobListing.htm?pos=102&ao=1110586&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_bcdb8828&cb=1777851811302&jobListingId=1009938752870&cpc=6FC5BA77C9A4CD78&jrtk=5-yul1-0-1jno3jgslk8gu800-235322e1010026eb---6NYlbfkN0D2B6RtkhX1c9AzlbX2cGdsvScP5LIRbUqOeUEgb84ZdlZQRHjkNYxahF-zXRoBw3uhf77jHGfGDrjvpqeuLYzyQc8jZXK0GYWpwqsz0KvDrP2rnsxI00BdqJGA3dgrPaZxmU7GMXJAGt9axigqI3u7QkhFDZcZpFabz1_kG6NxigWhZe1cSKGnBz497tF6GU2i22_Sej3S-KjQTVjqZtXCoQvo_GSU55FmvQ9feKssXJyve8vZSHWH1a8_twuckzKHHvYYE_0OxahbSuq0coJcaodGmej5opSSUAjGWxaqb1cyBnd3emqsmEJpJKoJdrzA6a9Q3NIA3PWjGT3plffbd-3aoFL2TUtAtWYZyk9TciTU6jAWarSvW3YEyCV5JpuWfHNl4zhq_Fgmx39VgEHaydFod3E2xMz8KpET1goInGIK4DBmfEGLVdhSST3lKIQ6yg3reGVlJc4zWnSawvCTmFOOVykJRLUhsDDgf_3C87aQmyATcDZody1UuF5wAi8fiLoa88xk-M1QmITLAOXyypmodVLmv4dnN901DwuHbFnJS1EN-hTK53RRdUmmFs8NbFil6zzA8OEGpOpBUTHG-QGDYUWfMYzra6R0e-pdr7ZZEA1czZ2cUGzy2qYPS7jSPig4k6RuUG0OtKueMrAdOAY3rMnc6Bid6uNLA8LX8SCSrSpMSxzdUJ57vHQQi3jSLNMsZcvygv7TkQ3UH2PlCoaXw_wPt3c4tz-1srtrY35hQnt5_M0DUSKEXHk7l2ACP2uy5onk3tCeVOEYX1WYZr4yo0NxD46CxdMbjtdf3bK70-D_AwlnZvnmsD8VPNbOTwi0IqMyKN8ArhtBf0ty9a585xs4KDxymJbMCBx7cw%3D%3D
+                    - generic [ref=e226]: 30d+
+                  - button "Save" [ref=e228]:
+                    - generic:
+                      - img
+              - listitem [ref=e229]:
+                - generic [ref=e231] [cursor=pointer]:
+                  - generic [ref=e232]:
+                    - generic [ref=e233]:
+                      - generic [ref=e237]: Rolling Hills Plastics
+                      - link "account executive":
+                        - /url: https://www.glassdoor.com/job-listing/account-executive-rolling-hills-plastics-JV_IC1146859_KO0,17_KE18,40.htm?jl=1010030966136
+                      - generic [ref=e238]: Redondo Beach, CA
+                      - generic [ref=e239]: $65K - $79K (Employer provided)
+                      - contentinfo "Easy Apply" [ref=e242]:
+                        - generic [ref=e243]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e244]:
+                        - generic [ref=e245]: "Engage in proactive outreach through warm calling, networking, and leveraging social channels to generate leads. Packaging sales: 5 years (Preferred).&hellip;"
+                        - generic [ref=e246]: "Skills: Market analysis, Sales analysis, Lead generation, Business development, B2B"
+                      - link "account executive $65K - $79K (Employer provided) Redondo Beach, CA Rolling Hills Plastics":
+                        - /url: /partner/jobListing.htm?pos=103&ao=1110586&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_6996f3b0&cb=1777851811302&jobListingId=1010030966136&cpc=47CFDC01B3F81FAC&jrtk=5-yul1-0-1jno3jgslk8gu800-b4a205f305c2e68a---6NYlbfkN0BbwKcOmXGxkdqV-JFwLYAbAiHG_KhqZ8Y-6tOk0BEQI5Cbg_Oq7lZ_X3sJBs-hrBiTyVitiGui5p8I2fqb4L8OWAQz664ODk4G6paVQ-iARdjb2gq0-gbjm24euQvDEX_hQG-PWA0Kx3tnjI58YGwOW3IUFaFQzqM0vcCLbN6w5p4dppYqh8d6fmZcqcJQ8KnUPdTq_An3wmc66fpBbILiH09W5LKZhpceUxA9O_f5eyqWEQXS52ST_lAM9SDmKmJwzBeyCFz4_sdlzd9hV5GfTidN4s02089Wi87D0gt5sCO1GcXudbNvHNRPTrTMv1mbuaGPs77b-aLOPM6EFtIckKFx-em1EY1UdlbVZqF8ro49Nb6eTNX0mRA6NJXhCi7H7TBm1IUtNeqcnwO_NkjCFXzu33Ma0oQtrbYimFdfSQaPFfUaCg_Jwo-cz_Byg9RULOYIgF4U2nYoAP95CGJF7joumaUqD0wcIIOEkcRPn6qjw0GyR02uZmM8xmyHX26fxObMjNMMSniAmNq3mWoklYFO8y0oQWJM2ZMaphEz11HwYtIpmE1li0LP9B5QthqX0XdKekqsi8L241GFykYJqOBrzLvWvs-oLEZRN6auW9Q-6yVhy5yzcucevuRGMz44XWPwuPmYWf4wwcPuX67KrIhn-f59zBH3-0XC6Om11Tz94VzxfYevKtXX04-iKP2n9LwqGrYy81ihBdftOe8ONZm434dZkcOv4xP_pAVYpf3mcvbAIBMpC_d6Ur5cEhU8eU3uCnQ4bJ3IRWQe3oHNMSOwGJH6p6c2nl1NxftfarKu1AmRKXig
+                    - generic [ref=e247]: 30d+
+                  - button "Save" [ref=e249]:
+                    - generic:
+                      - img
+              - listitem [ref=e250]:
+                - generic [ref=e252] [cursor=pointer]:
+                  - generic [ref=e253]:
+                    - generic [ref=e254]:
+                      - generic [ref=e255]:
+                        - img "Crowe LLP Logo" [ref=e258]
+                        - generic [ref=e260]:
+                          - generic [ref=e261]: Crowe LLP
+                          - meter [ref=e262]:
+                            - text: "3.7"
+                            - img [ref=e263]
+                      - link "Salesforce Consultant":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-consultant-crowe-llp-JV_IC1147401_KO0,21_KE22,31.htm?jl=1010108207718
+                      - generic [ref=e265]: San Francisco, CA
+                      - generic [ref=e266]: $79K - $157K (Employer provided)
+                      - contentinfo "Easy Apply" [ref=e269]:
+                        - generic [ref=e270]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e271]:
+                        - generic [ref=e272]: Current state and future state process flows. Work at discretion of SA/SC for project implementation & architectural design by both solutioning and delivering…&hellip;
+                        - generic [ref=e273]: "Skills: Scope management, Project leadership, Leadership, Communication skills, Pre-sales"
+                      - link "Salesforce Consultant $79K - $157K (Employer provided) San Francisco, CA Crowe LLP Logo Crowe LLP 3.7":
+                        - /url: /partner/jobListing.htm?pos=104&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_ba6a0e31&cb=1777851811301&jobListingId=1010108207718&jrtk=5-yul1-0-1jno3jgslk8gu800-699b9235fdbb5733
+                      - button "Discover more" [ref=e275]:
+                        - generic [ref=e276]: Discover more
+                        - img [ref=e277]
+                    - generic [ref=e279]: 12d
+                  - button "Save" [ref=e281]:
+                    - generic:
+                      - img
+              - listitem [ref=e282]:
+                - generic [ref=e284] [cursor=pointer]:
+                  - generic [ref=e285]:
+                    - generic [ref=e286]:
+                      - generic [ref=e287]:
+                        - img "Hilton Logo" [ref=e290]
+                        - generic [ref=e292]:
+                          - generic [ref=e293]: Hilton
+                          - meter [ref=e294]:
+                            - text: "3.9"
+                            - img [ref=e295]
+                      - link "Project Manager - Salesforce (contract)":
+                        - /url: https://www.glassdoor.com/job-listing/project-manager-salesforce-contract-hilton-JV_KO0,35_KE36,42.htm?jl=1010111202289
+                      - generic [ref=e297]: Remote
+                      - generic [ref=e298]: $58.00 - $65.00 Per Hour (Employer provided)
+                      - img "Best Places to Work" [ref=e301]:
+                        - img [ref=e302]
+                        - generic [ref=e304]: Best Places to Work
+                      - generic [ref=e305]:
+                        - generic [ref=e306]: In this remote role, the successful candidate will be expected to begin their workday at 9 AM ET, participating in daily stand-up calls to deliver timely…&hellip;
+                        - generic [ref=e307]: "Skills: Jira, Smartsheet, SharePoint, Product demos, Scope management"
+                      - link "Project Manager - Salesforce (contract) $58.00 - $65.00 Per Hour (Employer provided) Remote Hilton Logo Hilton 3.9":
+                        - /url: /partner/jobListing.htm?pos=105&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_a8af53bb&cb=1777851811302&jobListingId=1010111202289&jrtk=5-yul1-0-1jno3jgslk8gu800-a939df5225eb1f72
+                      - button "Discover more" [ref=e309]:
+                        - generic [ref=e310]: Discover more
+                        - img [ref=e311]
+                    - generic [ref=e313]: 10d
+                  - button "Save" [ref=e315]:
+                    - generic:
+                      - img
+              - listitem [ref=e316]:
+                - generic [ref=e318] [cursor=pointer]:
+                  - generic [ref=e319]:
+                    - generic [ref=e320]:
+                      - generic [ref=e321]:
+                        - img "CACI International Logo" [ref=e324]
+                        - generic [ref=e326]:
+                          - generic [ref=e327]: CACI International
+                          - meter [ref=e328]:
+                            - text: "3.7"
+                            - img [ref=e329]
+                      - link "Help Desk Service Specialist":
+                        - /url: https://www.glassdoor.com/job-listing/help-desk-service-specialist-caci-international-JV_KO0,28_KE29,47.htm?jl=1010117471654
+                      - generic [ref=e331]: Remote
+                      - generic [ref=e332]: $62K - $129K (Employer provided)
+                      - img "Best Places to Work" [ref=e335]:
+                        - img [ref=e336]
+                        - generic [ref=e338]: Best Places to Work
+                      - generic [ref=e339]:
+                        - generic [ref=e340]: Develops, analyzes and maintains tools that support and automate processes for establishing and maintaining consistency of a product's or solution's performance…&hellip;
+                        - generic [ref=e341]: "Skills: Incident management, Configuration management, Analysis skills, Data management, Continuous improvement"
+                      - link "Help Desk Service Specialist $62K - $129K (Employer provided) Remote CACI International Logo CACI International 3.7":
+                        - /url: /partner/jobListing.htm?pos=106&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_38df081f&cb=1777851811301&jobListingId=1010117471654&jrtk=5-yul1-0-1jno3jgslk8gu800-8625d80ff5667175
+                      - button "Discover more" [ref=e343]:
+                        - generic [ref=e344]: Discover more
+                        - img [ref=e345]
+                    - generic [ref=e347]: 4d
+                  - button "Save" [ref=e349]:
+                    - generic:
+                      - img
+              - listitem [ref=e350]:
+                - generic [ref=e352] [cursor=pointer]:
+                  - generic [ref=e353]:
+                    - generic [ref=e354]:
+                      - generic [ref=e355]:
+                        - img "Intuit Logo" [ref=e358]
+                        - generic [ref=e360]:
+                          - generic [ref=e361]: Intuit
+                          - meter [ref=e362]:
+                            - text: "4.3"
+                            - img [ref=e363]
+                      - link "Staff Business Systems Analyst - Salesforce":
+                        - /url: https://www.glassdoor.com/job-listing/staff-business-systems-analyst-salesforce-intuit-JV_IC1147431_KO0,41_KE42,48.htm?jl=1010100255381
+                      - generic [ref=e365]: Mountain View, CA
+                      - generic [ref=e366]: $148K - $229K (Employer provided)
+                      - generic [ref=e367]:
+                        - generic [ref=e368]: This business systems analyst will partner with our CRM Platforms Product Management team to design, develop and/or champion innovation with our Customer…&hellip;
+                        - generic [ref=e369]: "Skills: Release management, Service-oriented architecture, Leadership, Communication skills"
+                      - link "Staff Business Systems Analyst - Salesforce $148K - $229K (Employer provided) Mountain View, CA Intuit Logo Intuit 4.3":
+                        - /url: /partner/jobListing.htm?pos=107&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_f5e9ad5f&cb=1777851811301&jobListingId=1010100255381&jrtk=5-yul1-0-1jno3jgslk8gu800-475534d0e0629eea
+                      - button "Discover more" [ref=e371]:
+                        - generic [ref=e372]: Discover more
+                        - img [ref=e373]
+                    - generic [ref=e375]: 19d
+                  - button "Save" [ref=e377]:
+                    - generic:
+                      - img
+              - listitem [ref=e378]:
+                - generic [ref=e380] [cursor=pointer]:
+                  - generic [ref=e381]:
+                    - generic [ref=e382]:
+                      - generic [ref=e383]:
+                        - img "Intone Networks Logo" [ref=e386]
+                        - generic [ref=e388]:
+                          - generic [ref=e389]: Intone Networks
+                          - meter [ref=e390]:
+                            - text: "4.0"
+                            - img [ref=e391]
+                      - link "Salesforce BA (Marketing Cloud)":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-ba-marketing-cloud-intone-networks-JV_KO0,29_KE30,45.htm?jl=1010119093131
+                      - generic [ref=e393]: Remote
+                      - generic [ref=e394]:
+                        - generic [ref=e395]: We’re thinking a part-time onshore resource or a more junior onshore profile could be a good fit within budget.&hellip;
+                        - generic [ref=e396]: "Skills: Salesforce Marketing Cloud, Pardot"
+                      - link "Salesforce BA (Marketing Cloud) Remote Intone Networks Logo Intone Networks 4":
+                        - /url: /partner/jobListing.htm?pos=108&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_5a57833c&cb=1777851811302&jobListingId=1010119093131&jrtk=5-yul1-0-1jno3jgslk8gu800-fa61ae58633e2809
+                      - button "Discover more" [ref=e398]:
+                        - generic [ref=e399]: Discover more
+                        - img [ref=e400]
+                    - generic [ref=e402]: 3d
+                  - button "Save" [ref=e404]:
+                    - generic:
+                      - img
+              - listitem [ref=e405]:
+                - generic [ref=e407] [cursor=pointer]:
+                  - generic [ref=e408]:
+                    - generic [ref=e409]:
+                      - generic [ref=e410]:
+                        - img "Cognizant Logo" [ref=e413]
+                        - generic [ref=e415]:
+                          - generic [ref=e416]: Cognizant
+                          - meter [ref=e417]:
+                            - text: "3.6"
+                            - img [ref=e418]
+                      - link "Salesforce Healthcloud Architect":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-healthcloud-architect-cognizant-technology-solutions-JV_IC1130306_KO0,32_KE33,63.htm?jl=1010119159326
+                      - generic [ref=e420]: Norfolk, VA
+                      - generic [ref=e421]: $120K - $175K (Employer provided)
+                      - generic [ref=e422]:
+                        - generic [ref=e423]: Lead technical discovery sessions, architecture design workshops, and solution reviews with business and IT stakeholders. Medical/Dental/Vision/Life Insurance.&hellip;
+                        - generic [ref=e424]: "Skills: AWS, Analysis skills, Scalability, Business requirements, Communication skills"
+                      - link "Salesforce Healthcloud Architect $120K - $175K (Employer provided) Norfolk, VA Cognizant Logo Cognizant 3.6":
+                        - /url: /partner/jobListing.htm?pos=109&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_b281be36&cb=1777851811302&jobListingId=1010119159326&jrtk=5-yul1-0-1jno3jgslk8gu800-104a93f1bb3f5ba0
+                      - button "Discover more" [ref=e426]:
+                        - generic [ref=e427]: Discover more
+                        - img [ref=e428]
+                    - generic [ref=e430]: 3d
+                  - button "Save" [ref=e432]:
+                    - generic:
+                      - img
+              - listitem [ref=e433]:
+                - generic [ref=e435] [cursor=pointer]:
+                  - generic [ref=e436]:
+                    - generic [ref=e437]:
+                      - generic [ref=e438]:
+                        - img "Rippling Logo" [ref=e441]
+                        - generic [ref=e443]:
+                          - generic [ref=e444]: Rippling
+                          - meter [ref=e445]:
+                            - text: "3.7"
+                            - img [ref=e446]
+                      - link "Salesforce System Administrator":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-system-administrator-rippling-JV_KO0,31_KE32,40.htm?jl=1010067470812
+                      - generic [ref=e448]: Remote
+                      - generic [ref=e449]: $99K - $173K (Employer provided)
+                      - generic [ref=e450]:
+                        - generic [ref=e451]: Additionally, you will own the end-to-end development cycle from requirements gathering to architecture to implementation and ongoing support.&hellip;
+                        - generic [ref=e452]: "Skills: System administration, Process improvement, Functional testing, Presentation skills, Requirements analysis"
+                      - link "Salesforce System Administrator $99K - $173K (Employer provided) Remote Rippling Logo Rippling 3.7":
+                        - /url: /partner/jobListing.htm?pos=110&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_7c26b7ad&cb=1777851811302&jobListingId=1010067470812&jrtk=5-yul1-0-1jno3jgslk8gu800-a7da8301532dec7d
+                      - button "Discover more" [ref=e454]:
+                        - generic [ref=e455]: Discover more
+                        - img [ref=e456]
+                    - generic [ref=e458]: 30d+
+                  - button "Save" [ref=e460]:
+                    - generic:
+                      - img
+              - listitem [ref=e461]:
+                - generic [ref=e463] [cursor=pointer]:
+                  - generic [ref=e464]:
+                    - generic [ref=e465]:
+                      - generic [ref=e466]:
+                        - img "Moove NA Distribution Holdings Logo" [ref=e469]
+                        - generic [ref=e471]:
+                          - generic [ref=e472]: Moove NA Distribution Holdings
+                          - meter [ref=e473]:
+                            - text: "3.3"
+                            - img [ref=e474]
+                      - link "Senior Salesforce Platform Developer":
+                        - /url: https://www.glassdoor.com/job-listing/senior-salesforce-platform-developer-petrochoice-JV_KO0,36_KE37,48.htm?jl=1010106721773
+                      - generic [ref=e476]: Remote
+                      - generic [ref=e477]:
+                        - generic [ref=e478]: Bachelor's degree in Computer Science, Information Systems, or related field, or equivalent experience. As the nation’s leading lubricant distributor, Moove…&hellip;
+                        - generic [ref=e479]: "Skills: Jira, Computer science, Salesforce Marketing Cloud, Data modeling, Order management system"
+                      - link "Senior Salesforce Platform Developer Remote Moove NA Distribution Holdings Logo Moove NA Distribution Holdings 3.3":
+                        - /url: /partner/jobListing.htm?pos=111&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_a29feb19&cb=1777851811304&jobListingId=1010106721773&jrtk=5-yul1-0-1jno3jgslk8gu800-95b95816558d5bf8
+                      - button "Discover more" [ref=e481]:
+                        - generic [ref=e482]: Discover more
+                        - img [ref=e483]
+                    - generic [ref=e485]: 13d
+                  - button "Save" [ref=e487]:
+                    - generic:
+                      - img
+              - listitem [ref=e488]:
+                - generic [ref=e490] [cursor=pointer]:
+                  - generic [ref=e491]:
+                    - generic [ref=e492]:
+                      - generic [ref=e493]:
+                        - img "Cedent Logo" [ref=e496]
+                        - generic [ref=e498]:
+                          - generic [ref=e499]: Cedent
+                          - meter [ref=e500]:
+                            - text: "5.0"
+                            - img [ref=e501]
+                      - 'link "Salesforce Developer (OOP) :: Hybrid"':
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-developer-oop-hybrid-cedent-JV_KO0,31_KE32,38.htm?jl=1009348596447
+                      - generic [ref=e503]: Remote
+                      - generic [ref=e504]: $40.00 - $60.00 Per Hour (Employer provided)
+                      - generic [ref=e505]:
+                        - generic [ref=e506]: "(**Please provide certification number on resume, eligible certifications are limited and must be one of the following: B2C Commerce Developer, Industries CPQ…&hellip;"
+                        - generic [ref=e507]: "Skills: JavaScript, IT, Jenkins, Communication skills"
+                      - 'link "Salesforce Developer (OOP) :: Hybrid $40.00 - $60.00 Per Hour (Employer provided) Remote Cedent Logo Cedent 5"':
+                        - /url: /partner/jobListing.htm?pos=112&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_c1680f9c&cb=1777851811303&jobListingId=1009348596447&jrtk=5-yul1-0-1jno3jgslk8gu800-e6501949c82c35b0
+                      - button "Discover more" [ref=e509]:
+                        - generic [ref=e510]: Discover more
+                        - img [ref=e511]
+                    - generic [ref=e513]: 30d+
+                  - button "Save" [ref=e515]:
+                    - generic:
+                      - img
+              - listitem [ref=e516]:
+                - generic [ref=e518] [cursor=pointer]:
+                  - generic [ref=e519]:
+                    - generic [ref=e520]:
+                      - generic [ref=e521]:
+                        - img "TWO95 International Logo" [ref=e524]
+                        - generic [ref=e526]:
+                          - generic [ref=e527]: TWO95 International
+                          - meter [ref=e528]:
+                            - text: "4.5"
+                            - img [ref=e529]
+                      - link "Salesforce Admin - Remote":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-admin-remote-two95-international-JV_KO0,23_KE24,43.htm?jl=1009971206104
+                      - generic [ref=e531]: Texas
+                      - contentinfo "Easy Apply" [ref=e534]:
+                        - generic [ref=e535]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e537]: Position – Contract (6 + Months). Experience in implementations in Salesforce from start to end.&hellip;
+                      - link "Salesforce Admin - Remote Texas TWO95 International Logo TWO95 International 4.5":
+                        - /url: /partner/jobListing.htm?pos=113&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_5439867d&cb=1777851811303&jobListingId=1009971206104&jrtk=5-yul1-0-1jno3jgslk8gu800-dabf802e37bda2ab
+                      - button "Discover more" [ref=e539]:
+                        - generic [ref=e540]: Discover more
+                        - img [ref=e541]
+                    - generic [ref=e543]: 30d+
+                  - button "Save" [ref=e545]:
+                    - generic:
+                      - img
+              - listitem [ref=e546]:
+                - generic [ref=e548] [cursor=pointer]:
+                  - generic [ref=e549]:
+                    - generic [ref=e550]:
+                      - generic [ref=e551]:
+                        - img "Airgas Logo" [ref=e554]
+                        - generic [ref=e556]:
+                          - generic [ref=e557]: Airgas
+                          - meter [ref=e558]:
+                            - text: "3.2"
+                            - img [ref=e559]
+                      - link "Salesforce CRM Developer":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-crm-developer-airgas-JV_IC1165356_KO0,24_KE25,31.htm?jl=1010070593119
+                      - generic [ref=e561]: Radnor, PA
+                      - generic [ref=e562]: $76K - $114K (Glassdoor est.)
+                      - generic [ref=e563]:
+                        - generic [ref=e564]: "Custom Development: Proven ability to design and develop custom solutions using Apex, triggers, and Lightning Web Components (LWC).&hellip;"
+                        - generic [ref=e565]: "Skills: Tableau, Scalability, Business requirements"
+                      - link "Salesforce CRM Developer $76K - $114K (Glassdoor est.) Radnor, PA Airgas Logo Airgas 3.2":
+                        - /url: /partner/jobListing.htm?pos=114&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_59253755&cb=1777851811303&jobListingId=1010070593119&jrtk=5-yul1-0-1jno3jgslk8gu800-6995195492bebd4a
+                      - button "Discover more" [ref=e567]:
+                        - generic [ref=e568]: Discover more
+                        - img [ref=e569]
+                    - generic [ref=e571]: 30d+
+                  - button "Save" [ref=e573]:
+                    - generic:
+                      - img
+              - listitem [ref=e574]:
+                - generic [ref=e576] [cursor=pointer]:
+                  - generic [ref=e577]:
+                    - generic [ref=e578]:
+                      - generic [ref=e579]:
+                        - img "Blue Shield Of California Logo" [ref=e582]
+                        - generic [ref=e584]:
+                          - generic [ref=e585]: Blue Shield Of California
+                          - meter [ref=e586]:
+                            - text: "3.5"
+                            - img [ref=e587]
+                      - link "Salesforce Marketing Cloud Application Developer, Consultant":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-marketing-cloud-application-developer-consultant-blue-shield-of-california-JV_IC1147380_KO0,59_KE60,85.htm?jl=1010116200319
+                      - generic [ref=e589]: Oakland, CA
+                      - generic [ref=e590]: $123K - $185K (Employer provided)
+                      - generic [ref=e591]:
+                        - generic [ref=e592]: Master's degree in relevant technical or business field preferred. This role requires deep expertise in developing, testing, and coordinating marketing…&hellip;
+                        - generic [ref=e593]: "Skills: Computer science, Salesforce Marketing Cloud, Data modeling, Business intelligence, CSS"
+                      - link "Salesforce Marketing Cloud Application Developer, Consultant $123K - $185K (Employer provided) Oakland, CA Blue Shield Of California Logo Blue Shield Of California 3.5":
+                        - /url: /partner/jobListing.htm?pos=115&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_0eeb355b&cb=1777851811306&jobListingId=1010116200319&jrtk=5-yul1-0-1jno3jgslk8gu800-00ae1a51266b74c3
+                      - button "Discover more" [ref=e595]:
+                        - generic [ref=e596]: Discover more
+                        - img [ref=e597]
+                    - generic [ref=e599]: 5d
+                  - button "Save" [ref=e601]:
+                    - generic:
+                      - img
+              - listitem [ref=e602]:
+                - generic [ref=e604] [cursor=pointer]:
+                  - generic [ref=e605]:
+                    - generic [ref=e606]:
+                      - generic [ref=e607]:
+                        - img "IMG Academy Logo" [ref=e610]
+                        - generic [ref=e612]:
+                          - generic [ref=e613]: IMG Academy
+                          - meter [ref=e614]:
+                            - text: "3.9"
+                            - img [ref=e615]
+                      - link "Senior Salesforce Engineer":
+                        - /url: https://www.glassdoor.com/job-listing/senior-salesforce-engineer-img-academy-JV_KO0,26_KE27,38.htm?jl=1010119183054
+                      - generic [ref=e617]: Remote
+                      - contentinfo "Easy Apply" [ref=e620]:
+                        - generic [ref=e621]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e622]:
+                        - generic [ref=e623]: IMG Academy has been nationally recognized by organizations including Sports Business Journal, USA Today, and the Best and Brightest Companies to Work For for…&hellip;
+                        - generic [ref=e624]: "Skills: Order management system, SOAP, OOP, Scalability, AI"
+                      - link "Senior Salesforce Engineer Remote IMG Academy Logo IMG Academy 3.9":
+                        - /url: /partner/jobListing.htm?pos=116&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_a7a019b2&cb=1777851811305&jobListingId=1010119183054&jrtk=5-yul1-0-1jno3jgslk8gu800-bcb6cee5767c7c13
+                      - button "Discover more" [ref=e626]:
+                        - generic [ref=e627]: Discover more
+                        - img [ref=e628]
+                    - generic [ref=e630]: 3d
+                  - button "Save" [ref=e632]:
+                    - generic:
+                      - img
+              - listitem [ref=e633]:
+                - generic [ref=e635] [cursor=pointer]:
+                  - generic [ref=e636]:
+                    - generic [ref=e637]:
+                      - generic [ref=e638]:
+                        - img "NCSA College Recruiting Logo" [ref=e641]
+                        - generic [ref=e643]:
+                          - generic [ref=e644]: NCSA College Recruiting
+                          - meter [ref=e645]:
+                            - text: "3.1"
+                            - img [ref=e646]
+                      - link "Senior Salesforce Engineer":
+                        - /url: https://www.glassdoor.com/job-listing/senior-salesforce-engineer-ncsa-college-recruiting-JV_KO0,26_KE27,50.htm?jl=1010119183058
+                      - generic [ref=e648]: Remote
+                      - contentinfo "Easy Apply" [ref=e651]:
+                        - generic [ref=e652]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e653]:
+                        - generic [ref=e654]: IMG Academy has been nationally recognized by organizations including Sports Business Journal, USA Today, and the Best and Brightest Companies to Work For for…&hellip;
+                        - generic [ref=e655]: "Skills: Order management system, SOAP, OOP, Scalability, AI"
+                      - link "Senior Salesforce Engineer Remote NCSA College Recruiting Logo NCSA College Recruiting 3.1":
+                        - /url: /partner/jobListing.htm?pos=117&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_2b4859c0&cb=1777851811304&jobListingId=1010119183058&jrtk=5-yul1-0-1jno3jgslk8gu800-2aae5671079c9f88
+                      - button "Discover more" [ref=e657]:
+                        - generic [ref=e658]: Discover more
+                        - img [ref=e659]
+                    - generic [ref=e661]: 3d
+                  - button "Save" [ref=e663]:
+                    - generic:
+                      - img
+              - listitem [ref=e664]:
+                - generic [ref=e666] [cursor=pointer]:
+                  - generic [ref=e667]:
+                    - generic [ref=e668]:
+                      - generic [ref=e669]:
+                        - img "Nutanix Logo" [ref=e672]
+                        - generic [ref=e674]:
+                          - generic [ref=e675]: Nutanix
+                          - meter [ref=e676]:
+                            - text: "3.8"
+                            - img [ref=e677]
+                      - link "Senior Salesforce Developer":
+                        - /url: https://www.glassdoor.com/job-listing/senior-salesforce-developer-nutanix-JV_KO0,27_KE28,35.htm?jl=1010082155167
+                      - generic [ref=e679]: Remote
+                      - generic [ref=e680]: $143K - $286K (Employer provided)
+                      - generic [ref=e681]:
+                        - generic [ref=e682]: Participate in technical design discussions, develop technical solution documentation that is aligned with business objectives.&hellip;
+                        - generic [ref=e683]: "Skills: System design, SOAP, Release management, Continuous integration, GitHub"
+                      - link "Senior Salesforce Developer $143K - $286K (Employer provided) Remote Nutanix Logo Nutanix 3.8":
+                        - /url: /partner/jobListing.htm?pos=118&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_34b68128&cb=1777851811305&jobListingId=1010082155167&jrtk=5-yul1-0-1jno3jgslk8gu800-aff7e44b4782f10b
+                      - button "Discover more" [ref=e685]:
+                        - generic [ref=e686]: Discover more
+                        - img [ref=e687]
+                    - generic [ref=e689]: 30d+
+                  - button "Save" [ref=e691]:
+                    - generic:
+                      - img
+              - listitem [ref=e692]:
+                - generic [ref=e694] [cursor=pointer]:
+                  - generic [ref=e695]:
+                    - generic [ref=e696]:
+                      - generic [ref=e697]:
+                        - img "Wasserman Logo" [ref=e700]
+                        - generic [ref=e702]:
+                          - generic [ref=e703]: Wasserman
+                          - meter [ref=e704]:
+                            - text: "3.9"
+                            - img [ref=e705]
+                      - link "Business Systems Analyst - Enterprise Apps, Salesforce & AI":
+                        - /url: https://www.glassdoor.com/job-listing/business-systems-analyst-enterprise-apps-salesforce-ai-wasserman-JV_IC1146821_KO0,54_KE55,64.htm?jl=1010024641944
+                      - generic [ref=e707]: Los Angeles, CA
+                      - generic [ref=e708]: $120K - $130K (Employer provided)
+                      - generic [ref=e709]:
+                        - generic [ref=e710]: Document current and future-state business processes and systems integrations. Help design end-to-end workflows that span Salesforce, custom applications, and…&hellip;
+                        - generic [ref=e711]: "Skills: Business intelligence, ERP systems, Business analysis, Application support, AI"
+                      - link "Business Systems Analyst - Enterprise Apps, Salesforce & AI $120K - $130K (Employer provided) Los Angeles, CA Wasserman Logo Wasserman 3.9":
+                        - /url: /partner/jobListing.htm?pos=119&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_97e0b549&cb=1777851811304&jobListingId=1010024641944&jrtk=5-yul1-0-1jno3jgslk8gu800-b597c58ce76df67c
+                      - button "Discover more" [ref=e713]:
+                        - generic [ref=e714]: Discover more
+                        - img [ref=e715]
+                    - generic [ref=e717]: 30d+
+                  - button "Save" [ref=e719]:
+                    - generic:
+                      - img
+              - listitem [ref=e720]:
+                - generic [ref=e722] [cursor=pointer]:
+                  - generic [ref=e723]:
+                    - generic [ref=e724]:
+                      - generic [ref=e725]:
+                        - img "Info Origin Logo" [ref=e728]
+                        - generic [ref=e730]:
+                          - generic [ref=e731]: Info Origin
+                          - meter [ref=e732]:
+                            - text: "3.5"
+                            - img [ref=e733]
+                      - link "Salesforce Developer || Los Angeles, CA || Hybrid":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-developer-los-angeles-ca-hybrid-info-origin-JV_IC1146821_KO0,42_KE43,54.htm?jl=1010121395456
+                      - generic [ref=e735]: Los Angeles, CA
+                      - generic [ref=e736]: $45.00 - $50.00 Per Hour (Employer provided)
+                      - contentinfo "Easy Apply" [ref=e739]:
+                        - generic [ref=e740]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e741]:
+                        - generic [ref=e742]: Experience with CI/CD and DevOps tools. Work with stakeholders to gather and implement requirements. Develop applications using Apex, Visualforce, and Lightning…&hellip;
+                        - generic [ref=e743]: "Skills: Data modeling, Software testing, Requirements gathering"
+                      - link "Salesforce Developer || Los Angeles, CA || Hybrid $45.00 - $50.00 Per Hour (Employer provided) Los Angeles, CA Info Origin Logo Info Origin 3.5":
+                        - /url: /partner/jobListing.htm?pos=120&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_bb82e9d3&cb=1777851811305&jobListingId=1010121395456&jrtk=5-yul1-0-1jno3jgslk8gu800-247976d30d3ec96b
+                      - button "Discover more" [ref=e745]:
+                        - generic [ref=e746]: Discover more
+                        - img [ref=e747]
+                    - generic [ref=e749]: 24h
+                  - button "Save" [ref=e751]:
+                    - generic:
+                      - img
+              - listitem [ref=e752]:
+                - generic [ref=e754] [cursor=pointer]:
+                  - generic [ref=e755]:
+                    - generic [ref=e756]:
+                      - generic [ref=e757]:
+                        - img "IMA Financial Group Logo" [ref=e760]
+                        - generic [ref=e762]:
+                          - generic [ref=e763]: IMA Financial Group
+                          - meter [ref=e764]:
+                            - text: "3.7"
+                            - img [ref=e765]
+                      - link "Salesforce Administrator":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-administrator-ima-financial-group-JV_IC1151614_KO0,24_KE25,44.htm?jl=1010109393134
+                      - generic [ref=e767]: Portland, OR
+                      - generic [ref=e768]: $80K - $90K (Employer provided)
+                      - contentinfo "Easy Apply" [ref=e771]:
+                        - generic [ref=e772]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e773]:
+                        - generic [ref=e774]: Experience with content management and sales tools. Experience with content management and sales tools, preferably in a financial or insurance organization.&hellip;
+                        - generic [ref=e775]: "Skills: Content management systems, Process improvement, Requirements analysis, Content management, Communication skills"
+                      - link "Salesforce Administrator $80K - $90K (Employer provided) Portland, OR IMA Financial Group Logo IMA Financial Group 3.7":
+                        - /url: /partner/jobListing.htm?pos=121&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_78235069&cb=1777851811305&jobListingId=1010109393134&jrtk=5-yul1-0-1jno3jgslk8gu800-0d82874267ada65a
+                      - button "Discover more" [ref=e777]:
+                        - generic [ref=e778]: Discover more
+                        - img [ref=e779]
+                    - generic [ref=e781]: 11d
+                  - button "Save" [ref=e783]:
+                    - generic:
+                      - img
+              - listitem [ref=e784]:
+                - generic [ref=e786] [cursor=pointer]:
+                  - generic [ref=e787]:
+                    - generic [ref=e788]:
+                      - generic [ref=e789]:
+                        - img "NS IT Solutions Logo" [ref=e792]
+                        - generic [ref=e794]:
+                          - generic [ref=e795]: NS IT Solutions
+                          - meter [ref=e796]:
+                            - text: "3.9"
+                            - img [ref=e797]
+                      - link "Salesforce Service Cloud (CRM) (W2 Only)":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-service-cloud-crm-w2-only-ns-it-solutions-JV_IC1147401_KO0,36_KE37,52.htm?jl=1010095360603
+                      - generic [ref=e799]: San Francisco, CA
+                      - generic [ref=e800]: $54.00 Per Hour (Employer provided)
+                      - contentinfo "Easy Apply" [ref=e803]:
+                        - generic [ref=e804]:
+                          - generic:
+                            - img
+                          - generic: Easy Apply
+                      - generic [ref=e805]:
+                        - generic [ref=e806]: 6-9 years of experience in Salesforce Service Cloud (functional/technical). This role combines Salesforce functional expertise with program management and…&hellip;
+                        - generic [ref=e807]: "Skills: Salesforce Marketing Cloud, Program management, Operations management, Incident management, Process improvement"
+                      - link "Salesforce Service Cloud (CRM) (W2 Only) $54.00 Per Hour (Employer provided) San Francisco, CA NS IT Solutions Logo NS IT Solutions 3.9":
+                        - /url: /partner/jobListing.htm?pos=122&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&ea=1&cs=1_3f33523c&cb=1777851811306&jobListingId=1010095360603&jrtk=5-yul1-0-1jno3jgslk8gu800-7113579a0712c8b8
+                      - button "Discover more" [ref=e809]:
+                        - generic [ref=e810]: Discover more
+                        - img [ref=e811]
+                    - generic [ref=e813]: 24d
+                  - button "Save" [ref=e815]:
+                    - generic:
+                      - img
+              - listitem [ref=e816]:
+                - generic [ref=e818] [cursor=pointer]:
+                  - generic [ref=e819]:
+                    - generic [ref=e820]:
+                      - generic [ref=e821]:
+                        - img "Vanta Logo" [ref=e824]
+                        - generic [ref=e826]:
+                          - generic [ref=e827]: Vanta
+                          - meter [ref=e828]:
+                            - text: "3.3"
+                            - img [ref=e829]
+                      - link "Senior Salesforce Administrator, Channel":
+                        - /url: https://www.glassdoor.com/job-listing/senior-salesforce-administrator-channel-vanta-JV_KO0,39_KE40,45.htm?jl=1010061467091
+                      - generic [ref=e831]: Remote
+                      - generic [ref=e832]: $128K - $151K (Employer provided)
+                      - generic [ref=e833]:
+                        - generic [ref=e834]: Salesforce Administrator certification preferred; Advanced Admin or Platform App Builder certifications a plus. Industry-competitive salary and equity.&hellip;
+                        - generic [ref=e835]: "Skills: System architecture, Analysis skills, Release management, Relationship management, Scalability"
+                      - link "Senior Salesforce Administrator, Channel $128K - $151K (Employer provided) Remote Vanta Logo Vanta 3.3":
+                        - /url: /partner/jobListing.htm?pos=123&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_b1566bb3&cb=1777851811306&jobListingId=1010061467091&jrtk=5-yul1-0-1jno3jgslk8gu800-a868ed158b59d278
+                      - button "Discover more" [ref=e837]:
+                        - generic [ref=e838]: Discover more
+                        - img [ref=e839]
+                    - generic [ref=e841]: 30d+
+                  - button "Save" [ref=e843]:
+                    - generic:
+                      - img
+              - listitem [ref=e844]:
+                - generic [ref=e846] [cursor=pointer]:
+                  - generic [ref=e847]:
+                    - generic [ref=e848]:
+                      - generic [ref=e849]:
+                        - img "Meritage Homes Logo" [ref=e852]
+                        - generic [ref=e854]:
+                          - generic [ref=e855]: Meritage Homes
+                          - meter [ref=e856]:
+                            - text: "3.9"
+                            - img [ref=e857]
+                      - link "Salesforce Administrator":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-administrator-meritage-homes-JV_IC1133911_KO0,24_KE25,39.htm?jl=1010111836230
+                      - generic [ref=e859]: Scottsdale, AZ
+                      - generic [ref=e860]: $60K - $84K (Glassdoor est.)
+                      - generic [ref=e861]:
+                        - generic [ref=e862]: 3+ years of experience administering Salesforce platforms, including configuration and user management. Configure workflows, reports, dashboards, fields,…&hellip;
+                        - generic [ref=e863]: "Skills: Computer science, Salesforce Marketing Cloud, Communication skills"
+                      - link "Salesforce Administrator $60K - $84K (Glassdoor est.) Scottsdale, AZ Meritage Homes Logo Meritage Homes 3.9":
+                        - /url: /partner/jobListing.htm?pos=124&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_9979e5aa&cb=1777851811306&jobListingId=1010111836230&jrtk=5-yul1-0-1jno3jgslk8gu800-c443ab84a477816f
+                      - button "Discover more" [ref=e865]:
+                        - generic [ref=e866]: Discover more
+                        - img [ref=e867]
+                    - generic [ref=e869]: 9d
+                  - button "Save" [ref=e871]:
+                    - generic:
+                      - img
+              - listitem [ref=e872]:
+                - generic [ref=e874] [cursor=pointer]:
+                  - generic [ref=e875]:
+                    - generic [ref=e876]:
+                      - generic [ref=e877]:
+                        - img "Inclusion Cloud Logo" [ref=e880]
+                        - generic [ref=e882]:
+                          - generic [ref=e883]: Inclusion Cloud
+                          - meter [ref=e884]:
+                            - text: "4.3"
+                            - img [ref=e885]
+                      - link "Salesforce Functional Lead (Marketing Cloud) - USA Remote Work":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-functional-lead-marketing-cloud-usa-remote-work-inclusion-cloud-JV_IC1139977_KO0,58_KE59,74.htm?jl=1009537925252
+                      - generic [ref=e887]: Dallas, TX
+                      - generic [ref=e888]: $94K - $137K (Glassdoor est.)
+                      - generic [ref=e889]:
+                        - generic [ref=e890]: "Candidates must have good conversational English skills to participate in Agile ceremonies. They are looking for a Salesforce Functional Lead: Marketing Cloud…&hellip;"
+                        - generic [ref=e891]: "Skills: FTP, Salesforce Marketing Cloud, English, SOAP, Agile"
+                      - link "Salesforce Functional Lead (Marketing Cloud) - USA Remote Work $94K - $137K (Glassdoor est.) Dallas, TX Inclusion Cloud Logo Inclusion Cloud 4.3":
+                        - /url: /partner/jobListing.htm?pos=125&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_84dbf25c&cb=1777851811306&jobListingId=1009537925252&jrtk=5-yul1-0-1jno3jgslk8gu800-65889fd9cbab0da5
+                      - button "Discover more" [ref=e893]:
+                        - generic [ref=e894]: Discover more
+                        - img [ref=e895]
+                    - generic [ref=e897]: 30d+
+                  - button "Save" [ref=e899]:
+                    - generic:
+                      - img
+              - listitem [ref=e900]:
+                - generic [ref=e902] [cursor=pointer]:
+                  - generic [ref=e903]:
+                    - generic [ref=e904]:
+                      - generic [ref=e905]:
+                        - img "Inclusion Cloud Logo" [ref=e908]
+                        - generic [ref=e910]:
+                          - generic [ref=e911]: Inclusion Cloud
+                          - meter [ref=e912]:
+                            - text: "4.3"
+                            - img [ref=e913]
+                      - link "Salesforce Administrator":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-administrator-inclusion-cloud-JV_IC1139977_KO0,24_KE25,40.htm?jl=1009998011967
+                      - generic [ref=e915]: Dallas, TX
+                      - generic [ref=e916]: $68K - $106K (Glassdoor est.)
+                      - generic [ref=e917]:
+                        - generic [ref=e918]: Salesforce Administrator certification (ADM-201 or equivalent). Experience with system integrations and external tools.&hellip;
+                        - generic [ref=e919]: "Skills: System administration, English, Analysis skills, Continuous improvement, Scalability"
+                      - link "Salesforce Administrator $68K - $106K (Glassdoor est.) Dallas, TX Inclusion Cloud Logo Inclusion Cloud 4.3":
+                        - /url: /partner/jobListing.htm?pos=126&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_eb7a060c&cb=1777851811306&jobListingId=1009998011967&jrtk=5-yul1-0-1jno3jgslk8gu800-363fd9bae3fe35d3
+                      - button "Discover more" [ref=e921]:
+                        - generic [ref=e922]: Discover more
+                        - img [ref=e923]
+                    - generic [ref=e925]: 30d+
+                  - button "Save" [ref=e927]:
+                    - generic:
+                      - img
+              - listitem [ref=e928]:
+                - generic [ref=e930] [cursor=pointer]:
+                  - generic [ref=e931]:
+                    - generic [ref=e932]:
+                      - generic [ref=e933]:
+                        - img "Inclusion Cloud Logo" [ref=e936]
+                        - generic [ref=e938]:
+                          - generic [ref=e939]: Inclusion Cloud
+                          - meter [ref=e940]:
+                            - text: "4.3"
+                            - img [ref=e941]
+                      - link "Senior Salesforce Administrator - USA REMOTE WOR":
+                        - /url: https://www.glassdoor.com/job-listing/senior-salesforce-administrator-usa-remote-wor-inclusion-cloud-JV_IC1139977_KO0,46_KE47,62.htm?jl=1009537925265
+                      - generic [ref=e943]: Dallas, TX
+                      - generic [ref=e944]: $83K - $122K (Glassdoor est.)
+                      - generic [ref=e945]:
+                        - generic [ref=e946]: Maintain and own responsibility for a Salesforce-driven organization. Familiar with the latest Salesforce tools and features such as Salesforce CLI, Scratch…&hellip;
+                        - generic [ref=e947]: "Skills: Ant, Software deployment, Organizational skills, Metadata, Communication skills"
+                      - link "Senior Salesforce Administrator - USA REMOTE WOR $83K - $122K (Glassdoor est.) Dallas, TX Inclusion Cloud Logo Inclusion Cloud 4.3":
+                        - /url: /partner/jobListing.htm?pos=127&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_cd9de74d&cb=1777851811307&jobListingId=1009537925265&jrtk=5-yul1-0-1jno3jgslk8gu800-9dfd19a8e09c25f1
+                      - button "Discover more" [ref=e949]:
+                        - generic [ref=e950]: Discover more
+                        - img [ref=e951]
+                    - generic [ref=e953]: 30d+
+                  - button "Save" [ref=e955]:
+                    - generic:
+                      - img
+              - listitem [ref=e956]:
+                - generic [ref=e958] [cursor=pointer]:
+                  - generic [ref=e959]:
+                    - generic [ref=e960]:
+                      - generic [ref=e961]:
+                        - img "Penumbra Logo" [ref=e964]
+                        - generic [ref=e966]:
+                          - generic [ref=e967]: Penumbra
+                          - meter [ref=e968]:
+                            - text: "2.9"
+                            - img [ref=e969]
+                      - link "Sales Ops Salesforce Business Analyst":
+                        - /url: https://www.glassdoor.com/job-listing/sales-ops-salesforce-business-analyst-penumbra-JV_IC1147323_KO0,37_KE38,46.htm?jl=1009895824805
+                      - generic [ref=e971]: Alameda, CA
+                      - generic [ref=e972]: $105K - $135K (Employer provided)
+                      - generic [ref=e973]:
+                        - generic [ref=e974]: Bachelor’s degree in business, Information Systems, Computer Science, or a related field with 5+ years of experience, or equivalent combination of education and…&hellip;
+                        - generic [ref=e975]: "Skills: Power BI, Sales analysis, Business analysis, Process improvement, Tableau"
+                      - link "Sales Ops Salesforce Business Analyst $105K - $135K (Employer provided) Alameda, CA Penumbra Logo Penumbra 2.9":
+                        - /url: /partner/jobListing.htm?pos=128&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_551e08b1&cb=1777851811307&jobListingId=1009895824805&jrtk=5-yul1-0-1jno3jgslk8gu800-7c682f3ff6c26a69
+                      - button "Discover more" [ref=e977]:
+                        - generic [ref=e978]: Discover more
+                        - img [ref=e979]
+                    - generic [ref=e981]: 30d+
+                  - button "Save" [ref=e983]:
+                    - generic:
+                      - img
+              - listitem [ref=e984]:
+                - generic [ref=e986] [cursor=pointer]:
+                  - generic [ref=e987]:
+                    - generic [ref=e988]:
+                      - generic [ref=e989]:
+                        - img "Ascendion Logo" [ref=e992]
+                        - generic [ref=e994]:
+                          - generic [ref=e995]: Ascendion
+                          - meter [ref=e996]:
+                            - text: "3.9"
+                            - img [ref=e997]
+                      - link "Salesforce Developer":
+                        - /url: https://www.glassdoor.com/job-listing/salesforce-developer-ascendion-JV_IC1140045_KO0,20_KE21,30.htm?jl=1010095431288
+                      - generic [ref=e999]: Plano, TX
+                      - generic [ref=e1000]: $130K - $135K (Employer provided)
+                      - generic [ref=e1001]:
+                        - generic [ref=e1002]: Our engineering, cloud, data, experience design, and talent solution capabilities accelerate transformation and impact for enterprise clients.&hellip;
+                        - generic [ref=e1003]: "Skills: Salesforce, Scalability, AI, Leadership"
+                      - link "Salesforce Developer $130K - $135K (Employer provided) Plano, TX Ascendion Logo Ascendion 3.9":
+                        - /url: /partner/jobListing.htm?pos=129&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_b1bde8a5&cb=1777851811307&jobListingId=1010095431288&jrtk=5-yul1-0-1jno3jgslk8gu800-703fa40c96472b45
+                      - button "Discover more" [ref=e1005]:
+                        - generic [ref=e1006]: Discover more
+                        - img [ref=e1007]
+                    - generic [ref=e1009]: 24d
+                  - button "Save" [ref=e1011]:
+                    - generic:
+                      - img
+              - listitem [ref=e1012]:
+                - generic [ref=e1014] [cursor=pointer]:
+                  - generic [ref=e1015]:
+                    - generic [ref=e1016]:
+                      - generic [ref=e1017]:
+                        - img "Aflac Logo" [ref=e1020]
+                        - generic [ref=e1022]:
+                          - generic [ref=e1023]: Aflac
+                          - meter [ref=e1024]:
+                            - text: "3.8"
+                            - img [ref=e1025]
+                      - link "Platform Engineer III (Salesforce Admin)":
+                        - /url: https://www.glassdoor.com/job-listing/platform-engineer-iii-salesforce-admin-aflac-JV_KO0,38_KE39,44.htm?jl=1010116499120
+                      - generic [ref=e1027]: Remote
+                      - generic [ref=e1028]: $95K - $145K (Employer provided)
+                      - generic [ref=e1029]:
+                        - generic [ref=e1030]: On an annual basis, you’ll also be offered 11 paid holidays, up to 20 days PTO to be used for any reason, and, if eligible, state-mandated sick leave (…&hellip;
+                        - generic [ref=e1031]: "Skills: Computer science, IT, Business requirements, SaaS, Identity & access management"
+                      - link "Platform Engineer III (Salesforce Admin) $95K - $145K (Employer provided) Remote Aflac Logo Aflac 3.8":
+                        - /url: /partner/jobListing.htm?pos=130&ao=1136043&s=58&guid=0000019df039c36797377c86ef7849bd&src=GD_JOB_AD&t=SR&vt=w&cs=1_fdc5f702&cb=1777851811307&jobListingId=1010116499120&jrtk=5-yul1-0-1jno3jgslk8gu800-3439bfbc8dd6c6ea
+                      - button "Discover more" [ref=e1033]:
+                        - generic [ref=e1034]: Discover more
+                        - img [ref=e1035]
+                    - generic [ref=e1037]: 4d
+                  - button "Save" [ref=e1039]:
+                    - generic:
+                      - img
+            - button "Show more jobs" [ref=e1042]:
+              - generic: Show more jobs
+        - generic [ref=e1046]:
+          - generic [ref=e1047]:
+            - banner [ref=e1048]:
+              - generic [ref=e1049]:
+                - generic [ref=e1050]:
+                  - link "Move Concierge Logo Move Concierge 3.9" [ref=e1051] [cursor=pointer]:
+                    - /url: /Overview/Working-at-Move-Concierge-EI_IE502144.11,25.htm
+                    - img "Move Concierge Logo" [ref=e1054]
+                    - generic [ref=e1056]:
+                      - heading "Move Concierge" [level=4] [ref=e1058]
+                      - meter [ref=e1059]:
+                        - text: "3.9"
+                        - img [ref=e1060]
+                  - heading "Account Executive" [level=1] [ref=e1063]
+                - button "More options" [ref=e1067] [cursor=pointer]:
+                  - img [ref=e1068]
+              - generic [ref=e1072]: Farmers Branch, TX
+              - generic [ref=e1073]:
+                - button "Sign in to apply" [ref=e1077]:
+                  - generic:
+                    - generic:
+                      - img
+                      - text: Sign in to apply
+                - button "Save" [ref=e1078]:
+                  - generic:
+                    - img
+            - generic [ref=e1080]:
+              - button "Save" [ref=e1081]:
+                - generic:
+                  - img
+              - button "Sign in to apply" [ref=e1084]:
+                - generic:
+                  - generic:
+                    - img
+                    - text: Sign in to apply
+          - generic [ref=e1086]:
+            - generic [ref=e1087]: Is your resume a good match?
+            - generic [ref=e1088]: Use AI to find out how well the skills on your resume fit this job description.
+            - button "Upload your resume" [ref=e1092]:
+              - generic:
+                - generic:
+                  - img
+                  - text: Upload your resume
+          - generic [ref=e1093]:
+            - generic [ref=e1094]:
+              - generic [ref=e1097]:
+                - generic [ref=e1099]:
+                  - paragraph [ref=e1100]: Onsite to Start | Hybrid Potential | OTE Year 1 $80K–$100K | Uncapped Commission
+                  - paragraph [ref=e1101]: This position has expanded to support our ongoing growth and record-breaking success. As demand for our services continues to surge, we’re expanding our sales team to reach new markets and support a rapidly growing customer base. It’s an exciting time at Move Concierge—we’re not only exceeding our sales targets, we’re setting new company records and accelerating our momentum in meaningful ways.
+                  - paragraph
+                  - paragraph [ref=e1102]: If you're a driven, goal-oriented professional looking to be part of a high-performing team, we’d love to hear from you. Apply today and help us shape the future of moving nationwide!
+                  - paragraph
+                  - paragraph [ref=e1103]: At Move Concierge, we’re not just facilitating moves we are transforming the relocation experience. Since 2009, we’ve been committed to bringing order and peace of mind to what is often considered one of life’s most stressful events. Our innovative approach and customer-first philosophy have redefined industry standards. We’ve built a workplace where people love what they do, feel supported, and are empowered to make a real impact. Our success is driven by a strong, values-based culture and a team that’s passionate about helping others—inside and outside the company.
+                  - paragraph
+                  - paragraph [ref=e1104]: What will you do?
+                  - list [ref=e1105]:
+                    - listitem [ref=e1106]:
+                      - paragraph [ref=e1107]: Proactively engage with new and existing customers through outbound calls
+                    - listitem [ref=e1108]:
+                      - paragraph [ref=e1109]: Educate customers on available home services, guiding them to make informed decisions tailored to their needs
+                    - listitem [ref=e1110]:
+                      - paragraph [ref=e1111]: Build meaningful relationships and establish trust to deliver value-driven solutions
+                    - listitem [ref=e1112]:
+                      - paragraph [ref=e1113]: Consistently meet and exceed individual sales targets and key performance metrics
+                    - listitem [ref=e1114]:
+                      - paragraph [ref=e1115]: Accurately document customer interactions and call notes in Salesforce
+                    - listitem [ref=e1116]:
+                      - paragraph [ref=e1117]: Collaborate with teammates and sales leadership to continuously refine strategies and improve outcomes
+                  - paragraph [ref=e1118]: What we are looking for
+                  - list [ref=e1119]:
+                    - listitem [ref=e1120]:
+                      - paragraph [ref=e1121]: A motivated, goal-driven professional with a passion for helping others
+                    - listitem [ref=e1122]:
+                      - paragraph [ref=e1123]: Excellent verbal communication skills with a confident, friendly, and professional phone presence
+                    - listitem [ref=e1124]:
+                      - paragraph [ref=e1125]: Strong listening skills and the ability to ask insightful questions and effectively address objections
+                    - listitem [ref=e1126]:
+                      - paragraph [ref=e1127]: Proficient typing and computer navigation abilities across multiple systems and platforms
+                    - listitem [ref=e1128]:
+                      - paragraph [ref=e1129]: A growth mindset—open to feedback, eager to learn, and committed to continuous improvement
+                    - listitem [ref=e1130]:
+                      - paragraph [ref=e1131]: Strong time management and organizational skills, with the ability to thrive in a fast-paced, performance-oriented environment
+                  - paragraph
+                  - paragraph [ref=e1132]: Nice to Have (But Not Required)
+                  - list [ref=e1133]:
+                    - listitem [ref=e1134]:
+                      - paragraph [ref=e1135]: Sales or customer service experience
+                    - listitem [ref=e1136]:
+                      - paragraph [ref=e1137]: Experience using Salesforce or another CRM
+                    - listitem [ref=e1138]:
+                      - paragraph [ref=e1139]: Spanish-speaking abilities
+                  - paragraph
+                  - paragraph [ref=e1140]: Compensation and Benefits
+                  - list [ref=e1141]:
+                    - listitem [ref=e1142]:
+                      - paragraph [ref=e1143]: Base salary + uncapped commission
+                    - listitem [ref=e1144]:
+                      - paragraph [ref=e1145]: Warm leads provided—no cold calling
+                    - listitem [ref=e1146]:
+                      - paragraph [ref=e1147]: Short sales cycle (most close in under 5 days)
+                    - listitem [ref=e1148]:
+                      - paragraph [ref=e1149]: Paid training (9 classroom days + ramp-up coaching over 3-6 months)
+                    - listitem [ref=e1150]:
+                      - paragraph [ref=e1151]: Medical, dental, and vision insurance – 70% employer funded
+                    - listitem [ref=e1152]:
+                      - paragraph [ref=e1153]: Generous PTO and Holiday Package – up to 21 days in your first year!
+                    - listitem [ref=e1154]:
+                      - paragraph [ref=e1155]: 401(k) with 100% employer match
+                  - paragraph
+                  - paragraph [ref=e1156]:
+                    - text: Ready to be part of something exciting?
+                    - text: We’re growing fast and looking for team members who want to grow with us. If this sounds like the right next step in your sales career, apply now and let’s talk.
+                - generic [ref=e1157]:
+                  - button "Show more" [ref=e1158] [cursor=pointer]:
+                    - generic [ref=e1159]: Show more
+                    - img [ref=e1160]
+                  - generic [ref=e1162] [cursor=pointer]:
+                    - generic [ref=e1163]: See company reviews
+                    - img [ref=e1164]
+              - button "Is my resume a good match?" [ref=e1170]:
+                - generic:
+                  - generic:
+                    - img
+                    - text: Is my resume a good match?
+            - generic [ref=e1174]:
+              - generic [ref=e1175]:
+                - heading "Conversations @Move Concierge" [level=2] [ref=e1176]
+                - generic [ref=e1177]: Kick off the conversation by asking about salaries, interviews or anything else @Move Concierge.
+              - generic [ref=e1178]:
+                - generic [ref=e1179]: See what other Account Executive are saying
+                - generic [ref=e1180]:
+                  - link "Interview Tips 804K members" [ref=e1181] [cursor=pointer]:
+                    - /url: /Community/interview-tips
+                    - generic [ref=e1183]:
+                      - heading "Interview Tips" [level=3] [ref=e1184]
+                      - generic [ref=e1185]: 804K members
+                  - link "Salary Negotiations 774K members" [ref=e1186] [cursor=pointer]:
+                    - /url: /Community/salary-negotiations-dvf8-5
+                    - generic [ref=e1188]:
+                      - heading "Salary Negotiations" [level=3] [ref=e1189]
+                      - generic [ref=e1190]: 774K members
+              - link "Explore more Bowls" [ref=e1192] [cursor=pointer]:
+                - /url: /Community/search/bowls
+                - generic [ref=e1193]: Explore more Bowls
+                - img [ref=e1194]
+            - generic [ref=e1198]:
+              - generic [ref=e1199]:
+                - heading "Working here doesn’t have to be a secret" [level=3] [ref=e1200]
+                - paragraph [ref=e1201]: Sign in to browse authentic reviews, anonymous ratings and salary data before you apply.
+                - button "Sign in" [ref=e1203]:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: Sign in
+              - generic [ref=e1206]:
+                - generic [ref=e1207]:
+                  - generic [ref=e1208]: "3.9"
+                  - img "3.9 stars out of 5" [ref=e1209]:
+                    - status [ref=e1210]:
+                      - img [ref=e1212]
+                      - img [ref=e1215]
+                      - img [ref=e1218]
+                      - generic [ref=e1220]:
+                        - img [ref=e1221]
+                        - img [ref=e1223]
+                      - generic [ref=e1225]:
+                        - img [ref=e1226]
+                        - img [ref=e1228]
+                - list "Company Ratings" [ref=e1230]:
+                  - listitem [ref=e1231]:
+                    - img [ref=e1233]:
+                      - generic [ref=e1237]: 70 %
+                    - generic [ref=e1238]: Recommend to a friend
+                  - listitem [ref=e1239]:
+                    - img [ref=e1241]:
+                      - generic [ref=e1245]: 87 %
+                    - generic [ref=e1246]: Approve of CEO
+                  - listitem [ref=e1247]:
+                    - img "CEO Gabe Abshire" [ref=e1250]
+                    - generic [ref=e1251]:
+                      - generic [ref=e1252]: "CEO: Gabe Abshire"
+                      - generic [ref=e1253]: 107 Ratings
+  - generic: ", , , ,"
+  - alert [ref=e1255]

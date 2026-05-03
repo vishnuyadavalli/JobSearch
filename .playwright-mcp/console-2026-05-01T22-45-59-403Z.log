@@ -1,0 +1,15 @@
+[    1748ms] [WARNING] [GPT] PubAdsService.disableInitialLoad is deprecated, use googletag.setConfig({disableInitialLoad: ...}) instead.
+https://goo.gle/gpt-message#170 @ :57
+[    1770ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ :57
+[    1790ms] [WARNING] [GPT] Div ID passed to googletag.display() does not match any defined slots: vagas_mobile_busca_358x180.
+https://goo.gle/gpt-message#26 @ :57
+[    3960ms] [WARNING] [GPT] Ignoring the setConfig.singleRequest() call since the service is already enabled.
+https://goo.gle/gpt-message#60 @ :57
+[    3967ms] [LOG] batch sticky @ :57
+[    4110ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ :57
+[    6616ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ :57
+[    9754ms] [INFO] Powered by AMP ⚡ HTML – Version 2603032146000 https://70c2da61c766bb594e5e727cf40a0901.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html @ :57
+[   10883ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.id5-sync.com/analytics/event:0

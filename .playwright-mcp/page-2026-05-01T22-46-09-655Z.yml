@@ -1,0 +1,518 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic:
+      - link "Pular para o conteúdo" [ref=e3] [cursor=pointer]:
+        - /url: "#cv-corpo"
+        - generic [ref=e4]: Pular para o conteúdo
+      - banner [ref=e5]:
+        - generic [ref=e6]:
+          - link "Vagas.com" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e10]:
+            - link "Pesquise no campo de busca" [ref=e11] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e12]: 
+            - text: 
+            - generic [ref=e13]:
+              - link "Cadastre-se gratuitamente" [ref=e14] [cursor=pointer]:
+                - /url: /cadastro-de-curriculo
+              - link "Entrar" [ref=e15] [cursor=pointer]:
+                - /url: /login-candidatos
+              - link " Ajuda" [ref=e16] [cursor=pointer]:
+                - /url: /ajuda-candidatos
+                - generic [ref=e17]: 
+                - generic [ref=e18]: Ajuda
+        - generic [ref=e21]:
+          - text: 
+          - generic [ref=e22]:
+            - textbox "Digite um cargo, cidade ou estado" [ref=e23]: desenvolvedor backend
+            - button "Pesquise no campo de busca" [ref=e24] [cursor=pointer]:
+              - generic [ref=e25]: 
+    - list [ref=e28]:
+      - listitem [ref=e29]:
+        - link "Página inicial" [ref=e30] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e31]:
+        - text: /
+        - strong [ref=e32]: Pesquisa de vagas
+    - text: 
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "7 vagas de emprego para desenvolvedor backend" [level=1] [ref=e37]
+        - generic "Mais relevantes" [ref=e40] [cursor=pointer]:
+          - link "Mais relevantes":
+            - /url: /vagas-de-desenvolvedor-backend?ordenar_por=mais_relevantes
+          - generic [ref=e41]: 
+      - generic [ref=e42]:
+        - complementary [ref=e43]:
+          - generic [ref=e44]: Refine sua busca
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - generic [ref=e48] [cursor=pointer]: Local de Trabalho
+              - list [ref=e49]:
+                - listitem [ref=e50]:
+                  - link "100% Home Office (4)" [ref=e51] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?m%5B%5D=100%25+Home+Office
+                    - text: 100% Home Office (4)
+                - listitem [ref=e53]:
+                  - link "Na empresa e Home Office (2)" [ref=e54] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?m%5B%5D=Empresa+e+Home+Office
+                    - text: Na empresa e Home Office (2)
+                - listitem [ref=e56]:
+                  - link "Na empresa (1)" [ref=e57] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?m%5B%5D=Na+empresa
+                    - text: Na empresa (1)
+            - generic [ref=e59]:
+              - generic [ref=e60] [cursor=pointer]: Tipo de Contratação
+              - list [ref=e61]:
+                - listitem [ref=e62]:
+                  - link "Regime CLT (4)" [ref=e63] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?mo%5B%5D=Regime+CLT
+                    - text: Regime CLT (4)
+                - listitem [ref=e65]:
+                  - link "Pessoa Jurídica (2)" [ref=e66] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?mo%5B%5D=Pessoa+Jur%C3%ADdica
+                    - text: Pessoa Jurídica (2)
+                - listitem [ref=e68]:
+                  - link "Temporário (1)" [ref=e69] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?mo%5B%5D=Tempor%C3%A1rio
+                    - text: Temporário (1)
+            - generic [ref=e71]:
+              - generic [ref=e72] [cursor=pointer]: Para Todo País
+              - list [ref=e73]:
+                - listitem [ref=e74]:
+                  - link "Brasil (7)" [ref=e75] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?p%5B%5D=Brasil
+                    - text: Brasil (7)
+            - generic [ref=e77]:
+              - generic [ref=e78] [cursor=pointer]: Estado
+              - list [ref=e79]:
+                - listitem [ref=e80]:
+                  - link "São Paulo (5)" [ref=e81] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?e%5B%5D=S%C3%A3o+Paulo
+                    - text: São Paulo (5)
+                - listitem [ref=e83]:
+                  - link "Rio de Janeiro (2)" [ref=e84] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?e%5B%5D=Rio+de+Janeiro
+                    - text: Rio de Janeiro (2)
+            - generic [ref=e86]:
+              - generic [ref=e87] [cursor=pointer]: Cidade
+              - list [ref=e88]:
+                - listitem [ref=e89]:
+                  - link "São Paulo / SP (4)" [ref=e90] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend-em-sao-paulo
+                    - text: São Paulo / SP (4)
+                - listitem [ref=e92]:
+                  - link "Rio de Janeiro / RJ (2)" [ref=e93] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend-em-rio-de-janeiro
+                    - text: Rio de Janeiro / RJ (2)
+                - listitem [ref=e95]:
+                  - link "Valinhos / SP (1)" [ref=e96] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend-em-valinhos
+                    - text: Valinhos / SP (1)
+            - generic [ref=e98]:
+              - generic [ref=e99] [cursor=pointer]: Benefícios
+              - list [ref=e100]:
+                - listitem [ref=e101]:
+                  - link "Assistência médica (4)" [ref=e102] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?b%5B%5D=Assist%C3%AAncia+m%C3%A9dica
+                    - text: Assistência médica (4)
+                - listitem [ref=e104]:
+                  - link "Vale-refeição (4)" [ref=e105] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?b%5B%5D=Vale-refei%C3%A7%C3%A3o
+                    - text: Vale-refeição (4)
+                - listitem [ref=e107]:
+                  - link "Assistência odontológica (3)" [ref=e108] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?b%5B%5D=Assist%C3%AAncia+odontol%C3%B3gica
+                    - text: Assistência odontológica (3)
+                - listitem [ref=e110]:
+                  - link "Vale-transporte (3)" [ref=e111] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?b%5B%5D=Vale-transporte
+                    - text: Vale-transporte (3)
+                - listitem [ref=e113]:
+                  - link "Seguro de vida (3)" [ref=e114] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?b%5B%5D=Seguro+de+vida
+                    - text: Seguro de vida (3)
+              - generic [ref=e116] [cursor=pointer]: + (mais)
+            - generic [ref=e117]:
+              - generic [ref=e118] [cursor=pointer]: Áreas
+              - list [ref=e119]:
+                - listitem [ref=e120]:
+                  - link "Informática/T.I." [ref=e121] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?a%5B%5D=24
+                    - text: Informática/T.I.
+                - listitem [ref=e123]:
+                  - link "Engenharia - Outras" [ref=e124] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?a%5B%5D=17
+                    - text: Engenharia - Outras
+                - listitem [ref=e126]:
+                  - link "Engenharia Eletrotécnica" [ref=e127] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?a%5B%5D=71
+                    - text: Engenharia Eletrotécnica
+                - listitem [ref=e129]:
+                  - link "Serviços Técnicos - Eletrônicos" [ref=e130] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?a%5B%5D=131
+                    - text: Serviços Técnicos - Eletrônicos
+            - generic [ref=e132]:
+              - generic [ref=e133] [cursor=pointer]: Nível
+              - list [ref=e134]:
+                - listitem [ref=e135]:
+                  - link "Sênior (3)" [ref=e136] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?h%5B%5D=50
+                    - text: Sênior (3)
+                - listitem [ref=e138]:
+                  - link "Júnior/Trainee (2)" [ref=e139] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?h%5B%5D=30
+                    - text: Júnior/Trainee (2)
+                - listitem [ref=e141]:
+                  - link "Pleno (2)" [ref=e142] [cursor=pointer]:
+                    - /url: /vagas-de-desenvolvedor-backend?h%5B%5D=40
+                    - text: Pleno (2)
+          - iframe [ref=e147]:
+            - iframe [ref=f17e5]:
+              - generic [ref=f27e3]:
+                - link [ref=f27e4] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=CQcXrMC31afaFK6Wr6tkP_fKbkQOt_fi2ggHe48bbtBPN0Yvz0AIQASDE05qjAWDJvuqM5KTAE6AB9pWx-APIAQLgAgCoAwHIAwiqBJcCT9DhInTTX1KK7ott37OIjsjAVy2s7gnKrO51nWeQBaknEK__mA69kI0iZh1WwAuApCtrDlmBMF3j2ECpuKAoSvOuiWWP9-rwgx-pSQlLm_0Y4MCvnnw9-8wPtS4tkDXlGCVKODGPYqgEH9bwqnYy7ICda4vPKDXbZBTsVEZNXSdanJjojZg51maJFcygd9fdJacfvHcDQEUcfTl2ssvfbXfcOJXqQVokndMGL4x1JUj-JA2j046pchWpcEYNFnB6I9ZiF6xUPAI-qa2rNaKtT6ORYywvrAMII64z3Qz8rtAGg7AKT5QVfthrQf5ZSC8pUGoD6sOcow9BGRkWv1qxjhpws2DCarRjt2HQlULaNIrGDIDVwlk7wAS0leOnxwTgBAGIBbny6vVLoAYCgAfy6c4HqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggwCIBhEAEYHTIIioKAgICAgAg6D4BAgMCAgICAqIACqIOQEEi9_cE6WMX-r8aVmZQDsQkkdlIWtms0eoAKA5gLAcgLAaIMA5ABAaoNAlVTyA0B4g0TCNjAsMaVmZQDFaWVOgUdffkmMuoNEwiBp7HGlZmUAxWllToFHX35JjLwDQKIDv___________wHYEwzQFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgo0MjY4MDgxNjM4UAa6FwI4AaoYFwkAAAAA6LMTQRIKNDI2ODA4MTYzOBgBshgJEgL6UxgCIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9t2xxpWZlAMVpZU6BR19-SYyEAEYASAAEgK5ufD_BwE&num=1&cid=CAQSvgEABaugffWC7l4iAZW88Avxd2CpOtpW0NN_0JWPIA_TkHFAtc_pH5xNkUfCTYkj3PFYA_4nFL2IQrvlVr_tEYM3mgJw7LxFan8Mj8redBbwnLWYm1tpJomB_3Vu0tyf41GOWi7bz9-57mB2eh8lKObS19tT3_gDrW-DS54h6UaaM6s6aK1pGWMoCswMMsJuicMDAGYoAHliEmKWX_FRj4t8Nbgqrps-eoNrOzDRymR0WGqZE7O8x9dpz7fufVyKGAE&sig=AOD64_3rgqX8lilnp_2Fy1uwoZCWDeHf3A&client=ca-pub-7739024688444240&rf=5&nx=CLICK_X&ny=CLICK_Y&uap=UACH(platform)&uapv=UACH(platformVersion)&uaa=UACH(architecture)&uam=UACH(model)&uafv=UACH(uaFullVersion)&uab=UACH(bitness)&uaw=UACH(wow64)&uafvl=UACH(fullVersionList)&nb=2&adurl=https://www.flexjobs.com/lp/remote-jobs1%3Futm_source%3Dgoogle%26utm_medium%3Ddisplay%26utm_campaign%3D20379777337%26utm_term%3D%26network%3Dd%26device%3Dc%26adposition%3D%26adgroupid%3D156581284532%26placement%3Dsafeframe.googlesyndication.com%26adid%3D734089417341%26gad_source%3D5%26gad_campaignid%3D20379777337%26gclid%3DEAIaIQobChMI9t2xxpWZlAMVpZU6BR19-SYyEAEYASAAEgK5ufD_BwE
+                - generic [ref=f27e6]:
+                  - link [ref=f27e8] [cursor=pointer]:
+                    - /url: https://adssettings.google.com/whythisad?source=display&reasons=AXhJPLJEizn5No9AsaXuj164F6VU9q6GAVhtnB9Fx1HJEdvUnJNsD36SHFMD81SmTJQT6IMyPYqB6-5Rx0KsTv4RfHcLpbrEMu11c6vt-0tqbR4xwZZhZqBsLRXG01gqOmFGWXh9JSt8QQEJpPLfNVPx2fR2y43IXZ9uwgK022lAcjwNFoo0zGRU680F2ZBAkt1DZjUijzNLm4pJEpO_e6IxvtZsyu6vXgj1k2NzsCngJ509Hlh2ehuNxElhRx-wwmhEKSltkJxnP-hqr4d6i1ENYOCaJLE4mZXXT1q4M_YjY6EIOgpLcP1dOewxtYUsDT3RZA3YjANlEhifH54KbkKZ_jqD0rERvk9vSEJ9quKQZmeum4-NKynQhxnHRkTokeORYvyBhOKz4yYsnnj7LgtO9s0t2XzXQpGrvY9TpV2O6WblWx9iQgm6wWvRQFliMahGoznNMrzNDHpEb8kvfDPDTbwmAfJDwvhRyOq6ZXLXKcRsyZMyh7sFSimrXJRxeGcZzUhgi1dloYZGE4Pw4M6KyxjuAkTVnoztJqGdSIOUbA4dcYbw7g0-y12TZNMSWigWoR97vNPOBBsGg8sLbKNiJXzSHFuZUUNohHR6O9ISExfsDTEirpr2yA5zUuC6CFGu0c0LTCRSABy-4E4W8uGFOyieRYe9Z5kjfdWuBQ7uF1MvE7X9nJY3xY0VwlnxpGZTtA2y7GmYBGjy0GnLMqoUUI7t7vcowYw-H6bfLYAW0cPhh86t-5Rpk_L0bG2hQtnS7RdEXWtXHC9XubLhINnuD4uNvMshUBNj9PB87XZSBHrbRvfVDtsE-hfwgItJmSJvvshM8geefCLEH4oZBCfjbM49DdZh8obs9yrkTgojy6TjC9UUqaVf602HsgLfjPWlgJD9U2oUwpMzKFNpRK7ocbaaJg4Njuy7F6I1Td7AHXuE-5Y3BJcFhkUyVllzFdcMkdOaAeeVGkQfuj_49RuO2HedX2dKpIEA0r___DHalOeYN8M8d2FyooSLKDQqoTOeZnGqixE0-tCejhZHigy5nN2naPVXR5_iWFcpHhZSR1AScZREiWLYohyoLG92YHeGwfwRjre97K978ZOoC5fdqaWqtYzXkPYsLIE6pjiUSKZn-JvXNaveKdMn-UBLgNI9IlYRCO5OIgvgyReQaQFelDrfL2AwTrOeF676U2icYMmCXHLlQi62GMl9Nl4imrxSBM_NCOuW-LvtxCuVkvhjOCKeWB7TdOwEA7J9Vrq118-nBdHjwJZVdNzAsCOUvn6WXq9KGeGDQC7fUwAE_UnZbadn8SbnvfckV8y4AppVmMtQ50coDTt-QGhiR4pwk3X1_V483yX94ezvNX3i8NhNpOO_bQu7t4d5xEC6ar3xE8t1pP5cLsLxCXyNt6AszqAHVcHyRGtn4ciHj4w-6nNlw2Gk-r1hVjR9jAhDFxmPq_zQ4_JYqIJDzLr0y4pk4ygrnwRMsJf1jMJeEovCH3lWMJhs_TpTyEnhd-yGBDJGVRNG-j4jUmhopqkLnBVfELMwmzDHJlXbfsZotYsxqQLaVgSlkAI3wDf5CnCOOiqtAfnzlP8VGw1r5BWUpBaVoERUK9A9Qqw0L7Zw79ZctlEGxtAtqw99mUeCQwduPWPp872Psj0SD98q36rHqHnEZ8GPD_fNmiwYGhKue9S4AD_qmjuKfezxWmnxBjKtdMgs6J4Qjiv05qVwunxHI3z5KBNc-t8xVXw1fYV3v4kb6hfMvu0fLFPyVi6RMzkY3Qey7Yz8IXW0y2hZqI67IAbEMNrl0zIm9u8dpXvJn-UYCVmk52DBZZBq40nS1aI-siOXwx7wMOz_z2Dia1HCe6n2No6H4lniSnHcCmQbRTd8SOSwv1uikyc02sQHXYYdw5S7jN7PPGDcu218W_U2Lb4gJaqXG1PeWxP7Erw3c-7Ot96MT08dAqH8ysWABkXu8u6yX_5iKjDO8XwZi_jxiiqPK0P5yZvOZveuVW5xmHt71i9vAt3emNBugzsf7bClhwFLzCcdcECd1NnBJCddxzE1qHSSyEYLoXlJ3exzllGBSHUp8xVQEDUNCt58w5oq8htVWe4zAWBtVs2qZmLq1eccUGrPMBsSbXABArj6lp_Rotno7k0YfEE3mEXeiIK6zlqzTAYV929YZ1xfE42-n7l2drfZmstO61t9GtCUyr1c8F7k6iS9px0TViUB0FLlsydWttFeHd6gqwEKRrnnC0OkDodCGD611o16YEgMBVZg9i7pOlKDakMeOIDVVuKwjGmarzkEw4wycwEYn8S_Wcg2sTcCDGq0DCJIyAJmvdGq2e4QuCdLQ_3RLgUiO9q5ba_FUcSbVXK3yLs6AUuM_NiKVzXcH_9WDN0PhEJpWlaNu48vqBKOsNqvhg7yhwdvImo_97kr-oLoQBOm75PyTiIzNzPhqsogqUGeq8qNLmpn74dzUI_YCpFdaW-6uZwIseL1yWeSnU3u-GJ7wHPFbWwaUYov6bvfShI&opi=122715837
+                    - img [ref=f27e10]
+                  - link [ref=f27e12] [cursor=pointer]:
+                    - /url: https://adssettings.google.com/whythisad?source=display&reasons=AXhJPLJEizn5No9AsaXuj164F6VU9q6GAVhtnB9Fx1HJEdvUnJNsD36SHFMD81SmTJQT6IMyPYqB6-5Rx0KsTv4RfHcLpbrEMu11c6vt-0tqbR4xwZZhZqBsLRXG01gqOmFGWXh9JSt8QQEJpPLfNVPx2fR2y43IXZ9uwgK022lAcjwNFoo0zGRU680F2ZBAkt1DZjUijzNLm4pJEpO_e6IxvtZsyu6vXgj1k2NzsCngJ509Hlh2ehuNxElhRx-wwmhEKSltkJxnP-hqr4d6i1ENYOCaJLE4mZXXT1q4M_YjY6EIOgpLcP1dOewxtYUsDT3RZA3YjANlEhifH54KbkKZ_jqD0rERvk9vSEJ9quKQZmeum4-NKynQhxnHRkTokeORYvyBhOKz4yYsnnj7LgtO9s0t2XzXQpGrvY9TpV2O6WblWx9iQgm6wWvRQFliMahGoznNMrzNDHpEb8kvfDPDTbwmAfJDwvhRyOq6ZXLXKcRsyZMyh7sFSimrXJRxeGcZzUhgi1dloYZGE4Pw4M6KyxjuAkTVnoztJqGdSIOUbA4dcYbw7g0-y12TZNMSWigWoR97vNPOBBsGg8sLbKNiJXzSHFuZUUNohHR6O9ISExfsDTEirpr2yA5zUuC6CFGu0c0LTCRSABy-4E4W8uGFOyieRYe9Z5kjfdWuBQ7uF1MvE7X9nJY3xY0VwlnxpGZTtA2y7GmYBGjy0GnLMqoUUI7t7vcowYw-H6bfLYAW0cPhh86t-5Rpk_L0bG2hQtnS7RdEXWtXHC9XubLhINnuD4uNvMshUBNj9PB87XZSBHrbRvfVDtsE-hfwgItJmSJvvshM8geefCLEH4oZBCfjbM49DdZh8obs9yrkTgojy6TjC9UUqaVf602HsgLfjPWlgJD9U2oUwpMzKFNpRK7ocbaaJg4Njuy7F6I1Td7AHXuE-5Y3BJcFhkUyVllzFdcMkdOaAeeVGkQfuj_49RuO2HedX2dKpIEA0r___DHalOeYN8M8d2FyooSLKDQqoTOeZnGqixE0-tCejhZHigy5nN2naPVXR5_iWFcpHhZSR1AScZREiWLYohyoLG92YHeGwfwRjre97K978ZOoC5fdqaWqtYzXkPYsLIE6pjiUSKZn-JvXNaveKdMn-UBLgNI9IlYRCO5OIgvgyReQaQFelDrfL2AwTrOeF676U2icYMmCXHLlQi62GMl9Nl4imrxSBM_NCOuW-LvtxCuVkvhjOCKeWB7TdOwEA7J9Vrq118-nBdHjwJZVdNzAsCOUvn6WXq9KGeGDQC7fUwAE_UnZbadn8SbnvfckV8y4AppVmMtQ50coDTt-QGhiR4pwk3X1_V483yX94ezvNX3i8NhNpOO_bQu7t4d5xEC6ar3xE8t1pP5cLsLxCXyNt6AszqAHVcHyRGtn4ciHj4w-6nNlw2Gk-r1hVjR9jAhDFxmPq_zQ4_JYqIJDzLr0y4pk4ygrnwRMsJf1jMJeEovCH3lWMJhs_TpTyEnhd-yGBDJGVRNG-j4jUmhopqkLnBVfELMwmzDHJlXbfsZotYsxqQLaVgSlkAI3wDf5CnCOOiqtAfnzlP8VGw1r5BWUpBaVoERUK9A9Qqw0L7Zw79ZctlEGxtAtqw99mUeCQwduPWPp872Psj0SD98q36rHqHnEZ8GPD_fNmiwYGhKue9S4AD_qmjuKfezxWmnxBjKtdMgs6J4Qjiv05qVwunxHI3z5KBNc-t8xVXw1fYV3v4kb6hfMvu0fLFPyVi6RMzkY3Qey7Yz8IXW0y2hZqI67IAbEMNrl0zIm9u8dpXvJn-UYCVmk52DBZZBq40nS1aI-siOXwx7wMOz_z2Dia1HCe6n2No6H4lniSnHcCmQbRTd8SOSwv1uikyc02sQHXYYdw5S7jN7PPGDcu218W_U2Lb4gJaqXG1PeWxP7Erw3c-7Ot96MT08dAqH8ysWABkXu8u6yX_5iKjDO8XwZi_jxiiqPK0P5yZvOZveuVW5xmHt71i9vAt3emNBugzsf7bClhwFLzCcdcECd1NnBJCddxzE1qHSSyEYLoXlJ3exzllGBSHUp8xVQEDUNCt58w5oq8htVWe4zAWBtVs2qZmLq1eccUGrPMBsSbXABArj6lp_Rotno7k0YfEE3mEXeiIK6zlqzTAYV929YZ1xfE42-n7l2drfZmstO61t9GtCUyr1c8F7k6iS9px0TViUB0FLlsydWttFeHd6gqwEKRrnnC0OkDodCGD611o16YEgMBVZg9i7pOlKDakMeOIDVVuKwjGmarzkEw4wycwEYn8S_Wcg2sTcCDGq0DCJIyAJmvdGq2e4QuCdLQ_3RLgUiO9q5ba_FUcSbVXK3yLs6AUuM_NiKVzXcH_9WDN0PhEJpWlaNu48vqBKOsNqvhg7yhwdvImo_97kr-oLoQBOm75PyTiIzNzPhqsogqUGeq8qNLmpn74dzUI_YCpFdaW-6uZwIseL1yWeSnU3u-GJ7wHPFbWwaUYov6bvfShI&opi=122715837
+                    - img [ref=f27e14]
+                - img [ref=f27e17] [cursor=pointer]
+                - generic [ref=f27e27]:
+                  - generic [ref=f27e30] [cursor=pointer]: Ad covered content
+                  - generic [ref=f27e33] [cursor=pointer]: Not interested in this ad
+                  - generic [ref=f27e36] [cursor=pointer]: Ad was inappropriate
+                  - generic [ref=f27e39] [cursor=pointer]: Seen this ad multiple times
+        - list [ref=e151]:
+          - listitem
+          - listitem [ref=e152]:
+            - generic [ref=e153]:
+              - figure [ref=e155]:
+                - img "Logo da empresa Talent Group" [ref=e156]
+              - generic [ref=e157]:
+                - heading "11213 - Desenvolvedor Python" [level=2] [ref=e158]:
+                  - link "11213 - Desenvolvedor Python" [ref=e159] [cursor=pointer]:
+                    - /url: /vagas/v2807847/11213-desenvolvedor-python
+                    - text: 11213 -
+                    - mark [ref=e160]: Desenvolvedor
+                    - text: Python
+                - generic [ref=e161]: Talent Group
+                - generic [ref=e162]: Sênior
+            - paragraph [ref=e164]:
+              - text: O que você vai fazer:• Desenvolver e evoluir aplicações
+              - mark [ref=e165]: backend
+              - text: em Python• Atuar em soluções distribuídas
+            - generic [ref=e166]:
+              - generic [ref=e167]:
+                - generic [ref=e168]: 
+                - text: 100% Home Office
+              - generic [ref=e169]:
+                - generic [ref=e170]: 
+                - text: 14/04/2026
+          - listitem [ref=e171]:
+            - generic [ref=e172]:
+              - figure [ref=e174]:
+                - img "Logo da empresa Petronect" [ref=e175]
+              - generic [ref=e176]:
+                - heading "Desenvolvedor Fullstack" [level=2] [ref=e177]:
+                  - link "Desenvolvedor Fullstack" [ref=e178] [cursor=pointer]:
+                    - /url: /vagas/v2811883/desenvolvedor-fullstack
+                    - mark [ref=e179]: Desenvolvedor
+                    - text: Fullstack
+                - generic [ref=e180]: Petronect
+                - generic [ref=e181]: Júnior/Trainee
+            - paragraph [ref=e183]:
+              - text: "Descrição: Buscamos um(a)"
+              - mark [ref=e184]: Desenvolvedor
+              - text: "(a) Fullstack com perfil hands-on, que atuará no desenvolvimento robustas e escaláveisAtuar na integração com tecnologias SAP (ex: SRM, S/4)Colaborar com designers e"
+              - mark [ref=e185]: desenvolvedores
+              - text: "código (Git/GitHub)Conhecimentos técnicosLinguagens: HTML, CSS, JavaScript e pelo menos uma linguagem"
+              - mark [ref=e186]: backend
+            - generic [ref=e187]:
+              - generic [ref=e188]:
+                - generic [ref=e189]: 
+                - text: Rio de Janeiro / RJ
+                - tooltip "A empresa aceita candidaturas de Rio de Janeiro e cidades próximas" [ref=e190]:
+                  - generic [ref=e191]: 
+              - generic [ref=e192]:
+                - generic [ref=e193]: 
+                - text: Ontem
+          - listitem [ref=e194]:
+            - generic [ref=e195]: Publicidade
+          - listitem [ref=e196]:
+            - generic [ref=e197]:
+              - figure [ref=e199]:
+                - generic [ref=e201]: 
+              - generic [ref=e202]:
+                - heading "Desenvolvedor Frontend" [level=2] [ref=e203]:
+                  - link "Desenvolvedor Frontend" [ref=e204] [cursor=pointer]:
+                    - /url: /vagas/v2806703/desenvolvedor-frontend
+                    - mark [ref=e205]: Desenvolvedor
+                    - text: Frontend
+                - generic [ref=e206]: TO Brasil Consultoria em Tecnologia da Informação
+                - generic [ref=e207]: Pleno
+            - paragraph [ref=e209]:
+              - text: frontend com conteúdos e serviços da Adobe Experience Cloud.Trabalhar em conjunto com equipes de UX/UI,
+              - mark [ref=e210]: backend
+            - generic [ref=e211]:
+              - generic [ref=e212]:
+                - generic [ref=e213]: 
+                - text: 100% Home Office
+              - generic [ref=e214]:
+                - generic [ref=e215]: 
+                - text: 09/04/2026
+          - listitem [ref=e216]:
+            - generic [ref=e217]:
+              - figure [ref=e219]:
+                - img "Logo da empresa Inspirali" [ref=e220]
+              - generic [ref=e221]:
+                - heading "Desenvolvedor Full Stack" [level=2] [ref=e222]:
+                  - link "Desenvolvedor Full Stack" [ref=e223] [cursor=pointer]:
+                    - /url: /vagas/v2810179/desenvolvedor-full-stack
+                    - mark [ref=e224]: Desenvolvedor
+                    - text: Full Stack
+                - generic [ref=e225]: Inspirali
+                - generic [ref=e226]: Pleno
+            - paragraph [ref=e228]:
+              - text: Next.js, garantindo performance e boa experiência do usuário.Criar, evoluir e sustentar APIs e serviços
+              - mark [ref=e229]: backend
+              - text: multidisciplinares (produto, design, QA) ao longo do ciclo de desenvolvimento.Requisitos Experiência comprovada como
+              - mark [ref=e230]: desenvolvedor
+              - text: similares.Experiência com desenvolvimento frontend utilizando React e Next.js.Experiência com desenvolvimento
+              - mark [ref=e231]: backend
+            - generic [ref=e232]:
+              - generic [ref=e233]:
+                - generic [ref=e234]: 
+                - text: 100% Home Office
+              - generic [ref=e235]:
+                - generic [ref=e236]: 
+                - text: Há 7 dias
+          - listitem [ref=e237]:
+            - generic [ref=e238]:
+              - figure [ref=e240]:
+                - generic [ref=e242]: 
+              - generic [ref=e243]:
+                - heading "Desenvolvedor Dot Net Sênior" [level=2] [ref=e244]:
+                  - link "Desenvolvedor Dot Net Sênior" [ref=e245] [cursor=pointer]:
+                    - /url: /vagas/v2805251/desenvolvedor-dot-net-senior
+                    - mark [ref=e246]: Desenvolvedor
+                    - text: Dot Net Sênior
+                - generic [ref=e247]: TO Brasil Consultoria em Tecnologia da Informação
+                - generic [ref=e248]: Sênior
+            - paragraph [ref=e250]:
+              - text: "Descrição: Atividades:Atuar no desenvolvimento de soluções completas ("
+              - mark [ref=e251]: backend
+              - text: e frontend).Construir e
+            - generic [ref=e252]:
+              - generic [ref=e253]:
+                - generic [ref=e254]: 
+                - text: São Paulo / SP
+                - tooltip "A empresa aceita candidaturas de Rio de Janeiro e cidades próximas" [ref=e255]:
+                  - generic [ref=e256]: 
+              - generic [ref=e257]:
+                - generic [ref=e258]: 
+                - text: 02/04/2026
+          - listitem [ref=e259]:
+            - generic [ref=e260]:
+              - figure [ref=e262]:
+                - img "Logo da empresa Ânima" [ref=e263]
+              - generic [ref=e264]:
+                - heading "Desenvolvedor de Sistemas I_ânima Holding" [level=2] [ref=e265]:
+                  - link "Desenvolvedor de Sistemas I_ânima Holding" [ref=e266] [cursor=pointer]:
+                    - /url: /vagas/v2809918/desenvolvedor-de-sistemas-i_anima-holding
+                    - mark [ref=e267]: Desenvolvedor
+                    - text: de Sistemas I_ânima Holding
+                - generic [ref=e268]: Ânima
+                - generic [ref=e269]: Júnior/Trainee
+            - paragraph [ref=e271]:
+              - mark [ref=e272]: Desenvolvedor
+              - text: de Sistemas IEssa posição é para atuar na Ânima, o maior e o mais inovador ecossistema REST.Familiaridade com C# (.NET Core) e/ou PHP (Laravel);Noções de testes de software voltados a frontend e
+              - mark [ref=e273]: backend
+              - text: O profissional também terá contato com o
+              - mark [ref=e274]: backend
+              - text: ", apoiando funcionalidades de integração e persistência de dados sob orientação de"
+              - mark [ref=e275]: dese...
+            - generic [ref=e276]:
+              - generic [ref=e277]:
+                - generic [ref=e278]: 
+                - text: 100% Home Office
+              - generic [ref=e279]:
+                - generic [ref=e280]: 
+                - text: 23/04/2026
+          - listitem [ref=e281]:
+            - generic [ref=e282]:
+              - figure [ref=e284]:
+                - img "Logo da empresa Vitabe Group" [ref=e285]
+              - generic [ref=e286]:
+                - heading "Desenvolvedor Back End Sênior - Tech Lead" [level=2] [ref=e287]:
+                  - link "Desenvolvedor Back End Sênior - Tech Lead" [ref=e288] [cursor=pointer]:
+                    - /url: /vagas/v2811487/desenvolvedor-back-end-senior-tech-lead
+                    - mark [ref=e289]: Desenvolvedor
+                    - text: Back End Sênior - Tech Lead
+                - generic [ref=e290]: Vitabe Group
+                - generic [ref=e291]: Sênior
+            - paragraph [ref=e293]:
+              - text: "Descrição: 🚀 Estamos em busca de um"
+              - mark [ref=e294]: Desenvolvedor
+              - text: Back End Sênior / Tech Lead para integrar nosso time.Sua práticas e direcionamento técnico dos projetos.💻 Principais atividades:• Desenvolver e manter aplicações
+              - mark [ref=e295]: backend
+              - text: organizado de branches);• Liderar tecnicamente o time de desenvolvimento;• Apoiar e orientar tecnicamente os
+              - mark [ref=e296]: desenvolvedores
+            - generic [ref=e297]:
+              - generic [ref=e298]:
+                - generic [ref=e299]: 
+                - text: Valinhos / SP
+                - tooltip "A empresa aceita candidaturas de Rio de Janeiro e cidades próximas" [ref=e300]:
+                  - generic [ref=e301]: 
+              - generic [ref=e302]:
+                - generic [ref=e303]: 
+                - text: Há 2 dias
+    - contentinfo [ref=e304]:
+      - generic [ref=e306]:
+        - paragraph [ref=e307]:
+          - link "VAGAS" [ref=e308] [cursor=pointer]:
+            - /url: https://www.vagas.com.br/
+            - img [ref=e310]
+        - generic [ref=e317]:
+          - button "português" [ref=e319] [cursor=pointer]:
+            - text: português
+            - img [ref=e321]
+          - list [ref=e323]:
+            - listitem [ref=e324]:
+              - link "" [ref=e325] [cursor=pointer]:
+                - /url: https://facebook.com/VAGAScom/
+                - generic [ref=e326]: 
+            - listitem [ref=e327]:
+              - link "" [ref=e328] [cursor=pointer]:
+                - /url: https://www.instagram.com/vagascom/?hl=pt-br
+                - generic [ref=e329]: 
+            - listitem [ref=e330]:
+              - link "" [ref=e331] [cursor=pointer]:
+                - /url: https://twitter.com/vagas
+                - generic [ref=e332]: 
+            - listitem [ref=e333]:
+              - link "" [ref=e334] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/VAGAStecnologia
+                - generic [ref=e335]: 
+            - listitem [ref=e336]:
+              - link "" [ref=e337] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/vagascom
+                - generic [ref=e338]: 
+      - generic [ref=e339]:
+        - generic [ref=e340]:
+          - generic [ref=e341]:
+            - text: 
+            - link "Institucional" [ref=e343] [cursor=pointer]:
+              - /url: https://vagas.com.br/institucional/quem-somos
+            - list [ref=e344]:
+              - listitem [ref=e345]:
+                - link "Quem somos" [ref=e346] [cursor=pointer]:
+                  - /url: https://vagas.com.br/institucional/quem-somos
+              - listitem [ref=e347]:
+                - link "Gestão horizontal" [ref=e348] [cursor=pointer]:
+                  - /url: https://vagas.com.br/institucional/gestao-horizontal
+              - listitem [ref=e349]:
+                - link "Nosso negócio" [ref=e350] [cursor=pointer]:
+                  - /url: https://trabalheconosco.vagas.com.br/vagas/nosso-negocio
+              - listitem [ref=e351]:
+                - link "Diversidade" [ref=e352] [cursor=pointer]:
+                  - /url: https://vagas.com.br/institucional/diversidade
+              - listitem [ref=e353]:
+                - link "Trabalhe conosco" [ref=e354] [cursor=pointer]:
+                  - /url: https://trabalheconosco.vagas.com.br/vagas
+              - listitem [ref=e355]:
+                - link "Imprensa" [ref=e356] [cursor=pointer]:
+                  - /url: https://info.vagas.com.br/imprensa/
+          - generic [ref=e357]:
+            - text: 
+            - link "Empresas" [ref=e359] [cursor=pointer]:
+              - /url: https://forbusiness.vagas.com.br
+            - list [ref=e360]:
+              - listitem [ref=e361]:
+                - link "Vagas For Business" [ref=e362] [cursor=pointer]:
+                  - /url: https://forbusiness.vagas.com.br
+              - listitem [ref=e363]:
+                - link "Ferramentas" [ref=e364] [cursor=pointer]:
+                  - /url: https://forbusiness.vagas.com.br/ferramentas-recrutamento-e-selecao/
+              - listitem [ref=e365]:
+                - link "Diversidade e Inclusão" [ref=e366] [cursor=pointer]:
+                  - /url: https://forbusiness.vagas.com.br/diversidade-inclusao-empresas
+              - listitem [ref=e367]:
+                - link "Contato" [ref=e368] [cursor=pointer]:
+                  - /url: https://forbusiness.vagas.com.br/software-recrutamento-selecao
+              - listitem [ref=e369]:
+                - link "Blog" [ref=e370] [cursor=pointer]:
+                  - /url: https://forbusiness.vagas.com.br/blog/
+              - listitem [ref=e371]:
+                - link "Acesso ao Vagas Redes" [ref=e372] [cursor=pointer]:
+                  - /url: https://redes.vagas.com.br
+          - generic [ref=e373]:
+            - text: 
+            - link "Candidatos" [ref=e375] [cursor=pointer]:
+              - /url: /
+            - list [ref=e376]:
+              - listitem [ref=e377]:
+                - link "O que faz cada cargo?" [ref=e378] [cursor=pointer]:
+                  - /url: https://www.vagas.com.br/cargo
+              - listitem [ref=e379]:
+                - link "Aplicativo Vagas de Emprego" [ref=e380] [cursor=pointer]:
+                  - /url: https://www.vagas.com.br/aplicativo
+              - listitem [ref=e381]:
+                - link "Vagas para profissionais da saúde" [ref=e382] [cursor=pointer]:
+                  - /url: https://info.vagas.com.br/coronavirus-emprego-hospitais/
+              - listitem [ref=e383]:
+                - link "Vagas de tecnologia" [ref=e384] [cursor=pointer]:
+                  - /url: https://tecnologia.vagas.com.br/
+              - listitem [ref=e385]:
+                - link "Serviços gratuitos para candidatos" [ref=e386] [cursor=pointer]:
+                  - /url: /servicos-gratuitos-candidatos
+              - listitem [ref=e387]:
+                - link "Empresas contratando" [ref=e388] [cursor=pointer]:
+                  - /url: /empresas-contratando
+              - listitem [ref=e389]:
+                - link "Como funciona" [ref=e390] [cursor=pointer]:
+                  - /url: /como-funciona
+              - listitem [ref=e391]:
+                - link "Vagas Profissões" [ref=e392] [cursor=pointer]:
+                  - /url: https://www.vagas.com.br/profissoes
+              - listitem [ref=e393]:
+                - link "Mapa Vagas de Carreiras" [ref=e394] [cursor=pointer]:
+                  - /url: https://www.vagas.com.br/mapa-de-carreiras/sobre
+              - listitem [ref=e395]:
+                - link "Ajuda" [ref=e396] [cursor=pointer]:
+                  - /url: https://www.vagas.com.br/ajuda-candidatos/
+              - listitem [ref=e397]:
+                - link "Segurança e Privacidade" [ref=e398] [cursor=pointer]:
+                  - /url: https://www.vagas.com.br/seguranca-privacidade
+          - generic [ref=e399]:
+            - text: 
+            - generic [ref=e400]: Aplicativo Vagas
+            - list [ref=e401]:
+              - listitem [ref=e402]:
+                - button "Baixar o App Android" [ref=e403] [cursor=pointer]:
+                  - figure [ref=e404]:
+                    - img "Baixar o App Android" [ref=e405]
+              - listitem [ref=e406]:
+                - button "Baixar App IOS" [ref=e407] [cursor=pointer]:
+                  - figure [ref=e408]:
+                    - img "Baixar o App IOS" [ref=e409]
+        - generic [ref=e410]:
+          - text:     
+          - generic [ref=e411]:
+            - text: Copyright © 2026 Vagas Tecnologia. Todos os direitos reservados.
+            - link "Termos de Uso" [ref=e412] [cursor=pointer]:
+              - /url: https://www.vagas.com.br/candidatos/termos-de-uso
+            - link "Política de Privacidade" [ref=e413] [cursor=pointer]:
+              - /url: https://www.vagas.com.br/politica-privacidade
+  - button "Do Not Sell or Share My Personal Information" [ref=e418] [cursor=pointer]:
+    - paragraph [ref=e420]: Do Not Sell or Share My Personal Information
+  - generic:
+    - generic [ref=e424]:
+      - paragraph [ref=e426]: Clicando em "Aceitar", você concorda com o armazenamento de cookies no seu dispositivo para melhorar a experiência e navegação no site.
+      - generic [ref=e427]:
+        - generic [ref=e428] [cursor=pointer]: Gerenciar
+        - generic [ref=e429] [cursor=pointer]: Aceitar
+    - text: ×

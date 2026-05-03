@@ -1,0 +1,4 @@
+[     -22ms] [ERROR] Error: Request failed with status code 404
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57

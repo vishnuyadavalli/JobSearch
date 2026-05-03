@@ -1,0 +1,231 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - banner [ref=e5]:
+        - navigation [ref=e6]:
+          - link "Go to careers page" [ref=e7] [cursor=pointer]:
+            - img [ref=e9]
+            - text: Go to careers page
+          - generic [ref=e11]:
+            - link "Apply" [ref=e12] [cursor=pointer]:
+              - /url: /candidates/jobs/11169649/apply?jobBoardSource=gupy_portal
+            - generic [ref=e13]:
+              - button "User menu" [ref=e14] [cursor=pointer]:
+                - button [ref=e16]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button:
+                        - generic:
+                          - img
+                  - generic:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://login.gupy.io/candidates/signin
+                          - button: Login
+                      - separator
+                      - button:
+                        - text: Mentorship
+                        - img
+                      - button:
+                        - text: Interview Simulator
+                        - img
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img
+                          - generic:
+                            - paragraph: Find new job openings
+                            - paragraph: Access our portal to find a new opportunity.
+                        - button: Access portal
+                      - separator
+                      - generic:
+                        - button: Candidate Support
+                        - generic:
+                          - img
+                      - list:
+                        - listitem:
+                          - link:
+                            - /url: https://www.gupy.io/termos-de-uso-recrutamento-e-selecao-candidatos
+                            - text: Gupy’s Terms of Use
+                        - listitem:
+                          - link:
+                            - /url: /candidates/gupy-privacy
+                            - text: Gupy’s Privacy Notice
+        - img "Company cover image" [ref=e18]
+      - main [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e22]:
+            - generic [ref=e23]:
+              - generic [ref=e24]:
+                - heading "Backend Developer Semi Senior – Java (BFF & Microservicios)" [level=1] [ref=e25]
+                - button "Copy job link" [ref=e28]:
+                  - button "Copy link" [ref=e29] [cursor=pointer]:
+                    - img [ref=e31]
+                    - text: Copy link
+              - generic [ref=e33]:
+                - paragraph [ref=e34]: Published on APRIL 22, 2026
+                - paragraph [ref=e35]: Applications open until JUNE 20, 2026
+            - generic [ref=e36]:
+              - separator [ref=e38]
+              - generic [ref=e39]:
+                - paragraph [ref=e40]:
+                  - generic [ref=e41]: "Job type: Full-time employee"
+                  - img [ref=e42]
+                  - generic [ref=e43]: Full-time employee
+                - paragraph [ref=e44]:
+                  - generic [ref=e45]: "Work model: Remote"
+                  - img [ref=e46]
+                  - generic [ref=e47]: Remote
+                - paragraph [ref=e48]:
+                  - paragraph [ref=e49]: Also for PwD
+                  - img [ref=e50]
+                  - generic [ref=e51]: Also for PwD
+              - separator [ref=e52]
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - heading "Job description" [level=2] [ref=e55]
+              - paragraph [ref=e57]: ¡Sé parte de Stefanini! En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.
+            - generic [ref=e58]:
+              - heading "Responsibilities and assignments" [level=2] [ref=e59]
+              - generic [ref=e60]:
+                - paragraph [ref=e61]:
+                  - text: Buscamos un desarrollador backend semi senior para construir y evolucionar un
+                  - strong [ref=e62]: BFF (Backend for Frontend)
+                  - text: dentro de un ecosistema de microservicios. Participará en tareas de refactorización, integración con servicios externos y mejoras en la arquitectura existente.
+                - heading "Experiencia específica requerida" [level=3] [ref=e63]:
+                  - strong [ref=e64]: Experiencia específica requerida
+                - list [ref=e65]:
+                  - listitem [ref=e66]: Integración con sistemas de autenticación (OAuth, JWT, etc.)
+                  - listitem [ref=e67]: Consumo e integración con CMS (headless o tradicional)
+                  - listitem [ref=e68]:
+                    - text: Uso de sistemas de
+                    - strong [ref=e69]: feature flags
+                    - text: para despliegues progresivos
+                  - listitem [ref=e70]: Manejo de comunicación entre microservicios (REST o mensajería)
+            - generic [ref=e71]:
+              - heading "Requirements and qualifications" [level=2] [ref=e72]
+              - generic [ref=e73]:
+                - paragraph
+                - heading "Requisitos clave" [level=3] [ref=e74]:
+                  - strong [ref=e75]: Requisitos clave
+                - list [ref=e76]:
+                  - listitem [ref=e77]: 2–4 años de experiencia en desarrollo backend con Java
+                  - listitem [ref=e78]: Experiencia trabajando con arquitecturas de microservicios
+                  - listitem [ref=e79]: Conocimiento en desarrollo de APIs REST
+                  - listitem [ref=e80]: Experiencia usando Spring Boot o frameworks similares
+                  - listitem [ref=e81]: Entendimiento del patrón Backend for Frontend
+                  - listitem [ref=e82]:
+                    - text: Experiencia básica en procesos de
+                    - strong [ref=e83]: refactorización de código
+                  - listitem [ref=e84]:
+                    - strong [ref=e85]: Manejo de control de versiones (Git)
+                  - listitem [ref=e86]:
+                    - strong [ref=e87]: Experiencia en metodologías ágiles como Scrum
+                - paragraph
+            - generic [ref=e88]:
+              - heading "Additional information" [level=2] [ref=e89]
+              - generic [ref=e90]:
+                - paragraph
+                - heading "Responsabilidades" [level=3] [ref=e91]:
+                  - strong [ref=e92]: Responsabilidades
+                - list [ref=e93]:
+                  - listitem [ref=e94]: Desarrollar y mantener el BFF en Java
+                  - listitem [ref=e95]: Orquestar llamadas a múltiples microservicios
+                  - listitem [ref=e96]: Participar en refactorización de servicios existentes
+                  - listitem [ref=e97]: Integrar autenticación, CMS y feature flags
+                  - listitem [ref=e98]: Asegurar calidad, performance y estabilidad de APIs
+                  - listitem [ref=e99]: Colaborar con frontend y otros equipos backend
+                - heading [level=3] [ref=e100]
+                - paragraph
+            - generic [ref=e101]:
+              - heading "Process stages" [level=2] [ref=e102]
+              - list [ref=e103]:
+                - listitem [ref=e104]:
+                  - generic [ref=e105]: "Step 1: Registration"
+                  - generic [ref=e106]: "1"
+                  - generic [ref=e107]: Registration
+                - listitem [ref=e108]:
+                  - generic [ref=e109]: "Step 2: Entrevistas"
+                  - generic [ref=e110]: "2"
+                  - generic [ref=e111]: Entrevistas
+                - listitem [ref=e112]:
+                  - generic [ref=e113]: "Step 3: Confirmación de candidato"
+                  - generic [ref=e114]: "3"
+                  - generic [ref=e115]: Confirmación de candidato
+                - listitem [ref=e116]:
+                  - generic [ref=e117]: "Step 4: Onboarding"
+                  - generic [ref=e118]: "4"
+                  - generic [ref=e119]: Onboarding
+                - listitem [ref=e120]:
+                  - generic [ref=e121]: "Step 5: Hiring"
+                  - generic [ref=e122]: "5"
+                  - generic [ref=e123]: Hiring
+            - generic [ref=e124]:
+              - heading "Creer para co-crear" [level=2] [ref=e125]
+              - generic [ref=e126]:
+                - paragraph [ref=e127]: ¿Buscas un lugar donde tus ideas brillen?
+                - paragraph [ref=e128]: Con más de 38 años y una presencia global, en Stefanini transformamos el mañana juntos. Aquí, cada acción cuenta y cada idea puede marcar la diferencia. Únete a un equipo que valora la innovación, el respeto y el compromiso.
+                - paragraph [ref=e129]: Si eres una persona disruptiva, te mantienes en aprendizaje continuo y la innovación está en tu ADN, entonces somos lo que buscas. ¡Ven y construyamos juntos un futuro mejor!
+          - separator [ref=e130]
+          - region "Company links section" [ref=e131]:
+            - heading "Conoce más sobre nosotros" [level=2] [ref=e132]
+            - list "List of links" [ref=e133]:
+              - listitem [ref=e134]:
+                - link "Website" [ref=e135] [cursor=pointer]:
+                  - /url: https://stefanini.com/es
+                  - img [ref=e136]
+                  - text: Website
+              - listitem [ref=e138]:
+                - link "LinkedIn" [ref=e139] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/stefaninilatam/
+                  - img [ref=e140]
+                  - text: LinkedIn
+              - listitem [ref=e142]:
+                - link "Facebook" [ref=e143] [cursor=pointer]:
+                  - /url: https://www.facebook.com/StefaniniLATAM/
+                  - img [ref=e144]
+                  - text: Facebook
+              - listitem [ref=e146]:
+                - link "Instagram" [ref=e147] [cursor=pointer]:
+                  - /url: https://www.instagram.com/stefaninilatam/
+                  - img [ref=e148]
+                  - text: Instagram
+              - listitem [ref=e150]:
+                - link "Glassdoor" [ref=e151] [cursor=pointer]:
+                  - /url: https://www.glassdoor.com.ar/Descripci%C3%B3n-general/Trabajar-en-Grupo-Stefanini-EI_IE2486542.12,27.htm
+                  - img [ref=e152]
+                  - text: Glassdoor
+          - separator [ref=e154]
+          - generic [ref=e155]:
+            - link "Apply" [ref=e157] [cursor=pointer]:
+              - /url: /candidates/jobs/11169649/apply?jobBoardSource=gupy_portal
+            - button "Copy job link" [ref=e160]:
+              - button "Copy link" [ref=e161] [cursor=pointer]:
+                - img [ref=e163]
+                - text: Copy link
+      - contentinfo [ref=e165]: Powered by Gupy 2026. All rights reserved.
+  - alert [ref=e166]
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e167]:
+        - button "Dismiss cookie message" [ref=e168] [cursor=pointer]: ×
+        - generic [ref=e169]:
+          - generic [ref=e171]:
+            - text: By clicking “Accept cookies,” you agree to the storing of cookies on your device to improve site navigation, analyze site usage, and assist in our marketing efforts.
+            - link "Cookie Notice" [ref=e172] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Privacy Notice" [ref=e173] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-privacidade-site
+          - generic [ref=e174]:
+            - generic "Reject All" [ref=e176] [cursor=pointer]:
+              - generic "Reject" [ref=e177]: Reject All
+            - generic "Accept Cookies" [ref=e178] [cursor=pointer]:
+              - generic "Accept" [ref=e179]: Accept Cookies
+            - generic "Cookie Settings" [ref=e181] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"

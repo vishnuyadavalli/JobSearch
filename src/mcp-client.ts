@@ -3,8 +3,8 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 
 let mcpClient: Client | null = null;
 
-export async function conectarPlaywrightMCP(cdpEndpoint: string): Promise<Client> {
-  console.log(`[MCP] Conectando ao Playwright MCP via CDP: ${cdpEndpoint}`);
+export async function connectPlaywrightMCP(cdpEndpoint: string): Promise<Client> {
+  console.log(`[MCP] Connecting to Playwright MCP via CDP: ${cdpEndpoint}`);
 
   const transport = new StdioClientTransport({
     command: 'npx',
@@ -22,25 +22,25 @@ export async function conectarPlaywrightMCP(cdpEndpoint: string): Promise<Client
 
   await mcpClient.connect(transport);
 
-  console.log('[MCP] Conectado com sucesso ao Playwright MCP!');
+  console.log('[MCP] Successfully connected to Playwright MCP!');
 
   const { tools } = await mcpClient.listTools();
-  console.log(`[MCP] ${tools.length} tools disponiveis: ${tools.map(t => t.name).join(', ')}`);
+  console.log(`[MCP] ${tools.length} tools available: ${tools.map(t => t.name).join(', ')}`);
 
   return mcpClient;
 }
 
-export async function desconectarMCP(): Promise<void> {
+export async function disconnectMCP(): Promise<void> {
   if (mcpClient) {
     await mcpClient.close();
     mcpClient = null;
-    console.log('[MCP] Desconectado.');
+    console.log('[MCP] Disconnected.');
   }
 }
 
 export function getMCPClient(): Client {
   if (!mcpClient) {
-    throw new Error('MCP Client nao inicializado. Chame conectarPlaywrightMCP() primeiro.');
+    throw new Error('MCP Client not initialized. Call connectPlaywrightMCP() first.');
   }
   return mcpClient;
 }

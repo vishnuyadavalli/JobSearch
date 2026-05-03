@@ -1,44 +1,44 @@
 import { log } from './logger.js';
 
 // ============================================================
-// AGENDAMENTO (CRON)
-// Desativado por padrão. Para ativar:
-// 1. No .env, defina: CRON_ATIVO=true
-// 2. Configure o horário: CRON_HORARIO=09:00 (formato HH:MM)
-// 3. O bot executará automaticamente no horário configurado
+// SCHEDULING (CRON)
+// Disabled by default. To enable:
+// 1. In .env, set: CRON_ACTIVE=true
+// 2. Set the time: CRON_TIME=09:00 (HH:MM format)
+// 3. The bot will execute automatically at the configured time
 // ============================================================
 
 let cronTimer: ReturnType<typeof setInterval> | null = null;
 
-export function iniciarCron(horario: string, executar: () => Promise<void>): void {
-  const [hora, minuto] = horario.split(':').map(Number);
+export function startCron(time: string, execute: () => Promise<void>): void {
+  const [hour, minute] = time.split(':').map(Number);
 
-  if (isNaN(hora) || isNaN(minuto) || hora < 0 || hora > 23 || minuto < 0 || minuto > 59) {
-    log('ERRO', `Cron: Horário inválido "${horario}". Use formato HH:MM (ex: 09:00)`);
+  if (isNaN(hour) || isNaN(minute) || hour < 0 || hour > 23 || minute < 0 || minute > 59) {
+    log('ERROR', `Cron: Invalid time "${time}". Use HH:MM format (e.g., 09:00)`);
     return;
   }
 
-  log('INFO', `Cron: Agendado para executar diariamente às ${horario}`);
+  log('INFO', `Cron: Scheduled to run daily at ${time}`);
 
-  // Verifica a cada minuto se é hora de executar
+  // Checks every minute if it's time to execute
   cronTimer = setInterval(async () => {
-    const agora = new Date();
-    if (agora.getHours() === hora && agora.getMinutes() === minuto) {
-      log('INFO', 'Cron: Iniciando execução agendada...');
+    const now = new Date();
+    if (now.getHours() === hour && now.getMinutes() === minute) {
+      log('INFO', 'Cron: Starting scheduled execution...');
       try {
-        await executar();
+        await execute();
       } catch (error) {
         const msg = error instanceof Error ? error.message : String(error);
-        log('ERRO', `Cron: Erro na execução agendada — ${msg}`);
+        log('ERROR', `Cron: Error in scheduled execution — ${msg}`);
       }
     }
-  }, 60_000); // Verifica a cada 60 segundos
+  }, 60_000); // Check every 60 seconds
 }
 
-export function pararCron(): void {
+export function stopCron(): void {
   if (cronTimer) {
     clearInterval(cronTimer);
     cronTimer = null;
-    log('INFO', 'Cron: Agendamento parado.');
+    log('INFO', 'Cron: Scheduling stopped.');
   }
 }

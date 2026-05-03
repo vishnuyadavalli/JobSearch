@@ -1,0 +1,17 @@
+[    1120ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://employability-portal.gupy.io/api/autocomplete/Salesforce%20Developer:0
+[    1123ms] [ERROR] Error: Request failed with status code 404
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ https://portal.gupy.io/_next/static/chunks/pages/_app-1f27c96381aab751.js:0
+[    1124ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/authentication/candidate/account/current?q=0.05707377247197587:0
+[    1125ms] [ERROR] Error: Request failed with status code 401
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ https://portal.gupy.io/_next/static/chunks/pages/_app-1f27c96381aab751.js:0
+[    1593ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/authentication/candidate/account/current?q=0.8275342516233808:0
+[    1595ms] [ERROR] Error: Request failed with status code 401
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ https://portal.gupy.io/_next/static/chunks/pages/_app-1f27c96381aab751.js:0
+[    1690ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://portal.gupy.io/_next/image?url=https%3A%2F%2Fattachments.gupy.io%2Fproduction%2Fcompanies%2F39703%2Fcareer%2F122341%2Fimages%2F2022-12-21_22-53_companyLogoUrl.png&w=32&q=75:0
+[    3718ms] [WARNING] Datadog Browser SDK: No storage available for session. We will not send any data. @ https://portal.gupy.io/_next/static/chunks/216.bcc3fe332cc47f24.js:0

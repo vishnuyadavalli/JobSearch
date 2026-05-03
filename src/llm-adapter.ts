@@ -1,22 +1,10 @@
-// Multi-LLM Adapter Pattern — adaptado do AIHawk (6 providers).
-//
-// O AIHawk usa LangChain como abstração. Nós usamos uma interface leve
-// sem dependências extras: fetch nativo para Ollama e OpenAI-compatible,
-// SDK nativo para Gemini.
-//
-// Arquitetura:
-// - Agente principal: sempre Gemini (precisa de tool calling + MCP)
-// - Módulos auxiliares (cover letter, currículo, mensagem): usam o provider
-//   configurado em LLM_AUX_PROVIDER (pode ser Ollama = custo zero)
-//
-// Providers suportados:
-// - gemini: Google Gemini via @google/genai (padrão)
-// - ollama: Modelos locais via Ollama REST API (custo zero)
-// - openai: OpenAI ou qualquer API compatível (ex: Together, Groq)
+// Multi-LLM Adapter Pattern.
+// Uses a lightweight interface without extra dependencies: native fetch for Ollama 
+// and OpenAI-compatible, native SDK for Gemini.
 
 import { GoogleGenAI } from '@google/genai';
 import { log } from './logger.js';
-import { registrarUsoTokens, type UsageMetadata } from './token-tracker.js';
+import { registerTokenUsage, type UsageMetadata } from './token-tracker.js';
 
 // ========== INTERFACE ==========
 
@@ -26,14 +14,14 @@ export interface LLMResponse {
 }
 
 export interface LLMProvider {
-  readonly nome: string;
+  readonly name: string;
   generate(prompt: string): Promise<LLMResponse>;
 }
 
 // ========== GEMINI PROVIDER ==========
 
 class GeminiProvider implements LLMProvider {
-  readonly nome = 'gemini';
+  readonly name = 'gemini';
   private ai: GoogleGenAI;
 
   constructor(private apiKey: string, private model: string) {
@@ -54,12 +42,9 @@ class GeminiProvider implements LLMProvider {
 }
 
 // ========== OLLAMA PROVIDER ==========
-// Usa a REST API nativa do Ollama (sem dependências extras).
-// Endpoint: POST /api/chat
-// O Ollama retorna prompt_eval_count e eval_count para tracking de tokens.
 
 class OllamaProvider implements LLMProvider {
-  readonly nome = 'ollama';
+  readonly name = 'ollama';
 
   constructor(private model: string, private baseUrl: string) {}
 
@@ -78,7 +63,7 @@ class OllamaProvider implements LLMProvider {
 
     if (!response.ok) {
       const body = await response.text();
-      throw new Error(`Ollama erro ${response.status}: ${body}`);
+      throw new Error(`Ollama error ${response.status}: ${body}`);
     }
 
     const data = await response.json() as {
@@ -102,11 +87,9 @@ class OllamaProvider implements LLMProvider {
 }
 
 // ========== OPENAI-COMPATIBLE PROVIDER ==========
-// Funciona com: OpenAI, Together AI, Groq, Mistral, vLLM, etc.
-// Também funciona com Ollama via endpoint /v1/chat/completions.
 
 class OpenAICompatProvider implements LLMProvider {
-  readonly nome = 'openai';
+  readonly name = 'openai';
 
   constructor(
     private model: string,
@@ -132,7 +115,7 @@ class OpenAICompatProvider implements LLMProvider {
 
     if (!response.ok) {
       const body = await response.text();
-      throw new Error(`OpenAI-compat erro ${response.status}: ${body}`);
+      throw new Error(`OpenAI-compat error ${response.status}: ${body}`);
     }
 
     const data = await response.json() as {
@@ -153,14 +136,13 @@ class OpenAICompatProvider implements LLMProvider {
 
 // ========== FACTORY + SINGLETON ==========
 
-let providerAux: LLMProvider | null = null;
-let providerFallback: LLMProvider | null = null;
+let auxProvider: LLMProvider | null = null;
+let fallbackProvider: LLMProvider | null = null;
 
 /**
- * Configura o provider auxiliar (usado por cover letter, currículo, mensagem recrutador).
- * Chamar uma vez no index.ts após carregar as env vars.
+ * Configures the auxiliary provider.
  */
-export function configurarLLMAux(config: {
+export function configureAuxLLM(config: {
   provider: string;
   model: string;
   geminiApiKey?: string;
@@ -169,7 +151,7 @@ export function configurarLLMAux(config: {
   openaiApiKey?: string;
   openaiBaseUrl?: string;
 }): void {
-  providerAux = criarProvider(
+  auxProvider = createProvider(
     config.provider,
     config.model,
     config.geminiApiKey,
@@ -178,25 +160,24 @@ export function configurarLLMAux(config: {
     config.openaiBaseUrl,
   );
 
-  // Fallback: sempre Gemini (se disponível e não for o provider principal)
   if (config.provider !== 'gemini' && config.geminiApiKey) {
-    providerFallback = new GeminiProvider(config.geminiApiKey, config.geminiModel || 'gemini-2.5-pro');
+    fallbackProvider = new GeminiProvider(config.geminiApiKey, config.geminiModel || 'gemini-1.5-flash');
   }
 
-  log('INFO', `LLM auxiliar: ${providerAux.nome} (${config.model})${providerFallback ? ` — fallback: ${providerFallback.nome}` : ''}`);
+  log('INFO', `Auxiliary LLM: ${auxProvider.name} (${config.model})${fallbackProvider ? ` — fallback: ${fallbackProvider.name}` : ''}`);
 }
 
-function criarProvider(
-  tipo: string,
+function createProvider(
+  type: string,
   model: string,
   geminiApiKey?: string,
   ollamaUrl?: string,
   openaiApiKey?: string,
   openaiBaseUrl?: string,
 ): LLMProvider {
-  switch (tipo) {
+  switch (type) {
     case 'gemini':
-      if (!geminiApiKey) throw new Error('GEMINI_API_KEY necessária para provider gemini');
+      if (!geminiApiKey) throw new Error('GEMINI_API_KEY required for gemini provider');
       return new GeminiProvider(geminiApiKey, model);
 
     case 'ollama':
@@ -210,43 +191,41 @@ function criarProvider(
       );
 
     default:
-      throw new Error(`Provider LLM desconhecido: "${tipo}". Use: gemini, ollama, ou openai.`);
+      throw new Error(`Unknown LLM provider: "${type}". Use: gemini, ollama, or openai.`);
   }
 }
 
 /**
- * Gera texto usando o provider auxiliar configurado.
- * Se falhar e houver fallback, tenta o fallback.
- *
- * @param prompt - Texto do prompt
- * @param contexto - Identificador para tracking de tokens (ex: 'cover_letter')
- * @returns Texto gerado
+ * Generates text using the configured auxiliary provider.
+ * 
+ * @param prompt - Prompt text
+ * @param context - Identifier for token tracking
+ * @returns Generated text
  */
-export async function gerarTextoAux(prompt: string, contexto: string): Promise<LLMResponse> {
-  if (!providerAux) {
-    throw new Error('LLM auxiliar não configurado. Chame configurarLLMAux() primeiro.');
+export async function generateTextAux(prompt: string, context: string): Promise<LLMResponse> {
+  if (!auxProvider) {
+    throw new Error('Auxiliary LLM not configured. Call configureAuxLLM() first.');
   }
 
   try {
-    const response = await providerAux.generate(prompt);
-    registrarUsoTokens(
-      `${providerAux.nome}:aux`,
+    const response = await auxProvider.generate(prompt);
+    registerTokenUsage(
+      `${auxProvider.name}:aux`,
       response.usageMetadata,
-      contexto,
+      context,
     );
     return response;
   } catch (error) {
     const msg = error instanceof Error ? error.message : String(error);
-    log('WARN', `LLM auxiliar (${providerAux.nome}) falhou: ${msg}`);
+    log('WARN', `Auxiliary LLM (${auxProvider.name}) failed: ${msg}`);
 
-    // Tenta fallback
-    if (providerFallback) {
-      log('INFO', `Tentando fallback: ${providerFallback.nome}...`);
-      const response = await providerFallback.generate(prompt);
-      registrarUsoTokens(
-        `${providerFallback.nome}:fallback`,
+    if (fallbackProvider) {
+      log('INFO', `Trying fallback: ${fallbackProvider.name}...`);
+      const response = await fallbackProvider.generate(prompt);
+      registerTokenUsage(
+        `${fallbackProvider.name}:fallback`,
         response.usageMetadata,
-        `${contexto}_fallback`,
+        `${context}_fallback`,
       );
       return response;
     }
@@ -256,8 +235,8 @@ export async function gerarTextoAux(prompt: string, contexto: string): Promise<L
 }
 
 /**
- * Retorna o nome do provider auxiliar atual.
+ * Returns the name of the current auxiliary provider.
  */
-export function obterNomeProviderAux(): string {
-  return providerAux?.nome ?? 'nao_configurado';
+export function getAuxProviderName(): string {
+  return auxProvider?.name ?? 'not_configured';
 }

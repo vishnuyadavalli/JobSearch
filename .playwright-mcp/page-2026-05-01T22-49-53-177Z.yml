@@ -1,0 +1,161 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - banner [ref=e5]:
+        - navigation [ref=e6]:
+          - link "Go to careers page" [ref=e7] [cursor=pointer]:
+            - img [ref=e9]
+            - text: Go to careers page
+          - generic [ref=e11]:
+            - link "Apply" [ref=e12] [cursor=pointer]:
+              - /url: /candidates/jobs/11203879/apply?jobBoardSource=gupy_portal
+            - generic [ref=e13]:
+              - button "User menu" [ref=e14] [cursor=pointer]:
+                - button [ref=e16]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button:
+                        - generic:
+                          - img
+                  - generic:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://login.gupy.io/candidates/signin
+                          - button: Login
+                      - separator
+                      - button:
+                        - text: Mentorship
+                        - img
+                      - button:
+                        - text: Interview Simulator
+                        - img
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img
+                          - generic:
+                            - paragraph: Find new job openings
+                            - paragraph: Access our portal to find a new opportunity.
+                        - button: Access portal
+                      - separator
+                      - generic:
+                        - button: Candidate Support
+                        - generic:
+                          - img
+                      - list:
+                        - listitem:
+                          - link:
+                            - /url: https://www.gupy.io/termos-de-uso-recrutamento-e-selecao-candidatos
+                            - text: Gupy’s Terms of Use
+                        - listitem:
+                          - link:
+                            - /url: /candidates/gupy-privacy
+                            - text: Gupy’s Privacy Notice
+        - img "Company cover image" [ref=e18]
+      - main [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e22]:
+            - generic [ref=e23]:
+              - generic [ref=e24]:
+                - heading "Analista Desenvolvedor Salesforce Sênior [MM|AL|46699-11203879]" [level=1] [ref=e25]
+                - button "Copy job link" [ref=e28]:
+                  - button "Copy link" [ref=e29] [cursor=pointer]:
+                    - img [ref=e31]
+                    - text: Copy link
+              - generic [ref=e33]:
+                - paragraph [ref=e34]: Published on APRIL 27, 2026
+                - paragraph [ref=e35]: Applications open until JUNE 26, 2026
+            - generic [ref=e36]:
+              - separator [ref=e38]
+              - generic [ref=e39]:
+                - paragraph [ref=e40]:
+                  - generic [ref=e41]: "Job type: Full-time employee"
+                  - img [ref=e42]
+                  - generic [ref=e43]: Full-time employee
+                - paragraph [ref=e44]:
+                  - generic [ref=e45]: "Work model: Remote"
+                  - img [ref=e46]
+                  - generic [ref=e47]: Remote
+              - separator [ref=e48]
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - heading "Job description" [level=2] [ref=e51]
+              - generic [ref=e52]:
+                - paragraph [ref=e53]:
+                  - text: A
+                  - strong [ref=e54]: Everymind
+                  - text: ", fundada em novembro de 2014, é parceira oficial da"
+                  - strong [ref=e55]: Salesforce
+                  - text: desde 2015 e especialista multicloud. Desenvolvemos soluções que transformam negócios de todos os portes e setores, unindo visão 360°, expertise tecnológica e uma mentalidade de inovação pioneira.
+                - paragraph [ref=e56]:
+                  - text: Somos parte da
+                  - strong [ref=e57]: AI/R
+                  - text: ", a AI Revolution Company. Uma conexão estratégica de componentes revolucionários que incorporam a Inteligência Artificial por completo."
+                - paragraph [ref=e58]:
+                  - text: Você gosta de um
+                  - strong [ref=e59]: desafio
+                  - text: "? Junte-se a nós, venha ser um"
+                  - strong [ref=e60]: Everyminder!
+            - generic [ref=e61]:
+              - heading "Responsibilities and assignments" [level=2] [ref=e62]
+              - generic [ref=e63]:
+                - paragraph
+                - list [ref=e64]:
+                  - listitem [ref=e65]: Conhecimentos avançados em Salesforce B2B Commerce e Order Management.
+                  - listitem [ref=e66]: Desenvolvimento avançado em Apex e LWC.
+                  - listitem [ref=e67]: Construção de integrações REST/SOAP e consumo de APIs.
+                  - listitem [ref=e68]: Modelagem de dados e otimização de performance.
+                  - listitem [ref=e69]: Implementação de boas práticas de segurança.
+                  - listitem [ref=e70]: Troubleshooting técnico complexo.
+                  - listitem [ref=e71]: Participação na definição de soluções técnicas.
+                  - listitem [ref=e72]: Apoio técnico a desenvolvedores juniores.
+                - paragraph
+            - generic [ref=e73]:
+              - heading "Requirements and qualifications" [level=2] [ref=e74]
+              - generic [ref=e75]:
+                - paragraph
+                - list [ref=e76]:
+                  - listitem [ref=e77]: Experiência consolidada em projetos Salesforce Commerce e OMS.
+                  - listitem [ref=e78]: Forte domínio de Apex, LWC e SOQL.
+                  - listitem [ref=e79]: Experiência com integrações complexas.
+                  - listitem [ref=e80]: Conhecimento de governança e limites da plataforma.
+                  - listitem [ref=e81]: Experiência com CI/CD.
+                - paragraph
+            - generic [ref=e82]:
+              - heading "Process stages" [level=2] [ref=e83]
+              - list [ref=e84]:
+                - listitem [ref=e85]:
+                  - generic [ref=e86]: "Step 1: Registration"
+                  - generic [ref=e87]: "1"
+                  - generic [ref=e88]: Registration
+                - listitem [ref=e89]:
+                  - generic [ref=e90]: "Step 2: Fit cultural"
+                  - generic [ref=e91]: "2"
+                  - generic [ref=e92]: Fit cultural
+                - listitem [ref=e93]:
+                  - generic [ref=e94]: "Step 3: Entrevista técnica"
+                  - generic [ref=e95]: "3"
+                  - generic [ref=e96]: Entrevista técnica
+                - listitem [ref=e97]:
+                  - generic [ref=e98]: "Step 4: Offer"
+                  - generic [ref=e99]: "4"
+                  - generic [ref=e100]: Offer
+                - listitem [ref=e101]:
+                  - generic [ref=e102]: "Step 5: Hiring"
+                  - generic [ref=e103]: "5"
+                  - generic [ref=e104]: Hiring
+          - generic [ref=e105]:
+            - link "Apply" [ref=e107] [cursor=pointer]:
+              - /url: /candidates/jobs/11203879/apply?jobBoardSource=gupy_portal
+            - button "Copy job link" [ref=e110]:
+              - button "Copy link" [ref=e111] [cursor=pointer]:
+                - img [ref=e113]
+                - text: Copy link
+      - contentinfo [ref=e115]: Powered by Gupy 2026. All rights reserved.
+  - alert [ref=e116]

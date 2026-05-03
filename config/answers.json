@@ -1,0 +1,26 @@
+{
+  "_comment": "Pre-defined answers for common questions in application forms. The agent will use these answers as a base, varying the way they are written.",
+
+  "salary_expectation": "Negotiable",
+  "start_availability": "Immediate",
+  "how_did_you_hear_about_us": "I found the vacancy during my active search for opportunities in the Salesforce ecosystem.",
+
+  "why_work_here": "I am looking for a company where I can contribute my experience in Salesforce development and at the same time continue to evolve technically. The job proposal aligns well with my professional profile and expertise.",
+
+  "strengths": "Ability to learn quickly, focus on delivering solutions that work, and practical experience with multiple technologies in the Salesforce ecosystem (Apex, LWC, Admin).",
+
+  "weaknesses": "Sometimes I delve too deep into technical details before moving forward. I have been working to balance quality with delivery speed.",
+
+  "career_expectation": "I want to consolidate myself as a Senior Salesforce Administrator/Developer, deepening my knowledge of system architecture and software engineering best practices.",
+
+  "teamwork": "I work in a team daily, participating in code reviews, technical alignments, and collaborating on the definition of solutions within the CRM environment.",
+
+  "_todo_fill": {
+    "_warning": "Fill in the fields below with your real information:",
+    "has_disability": "No",
+    "accept_travel": "Yes, for occasional travel",
+    "has_vehicle": "",
+    "marital_status": "",
+    "date_of_birth": ""
+  }
+}

@@ -1,0 +1,13 @@
+[     977ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://employability-portal.gupy.io/api/autocomplete/backend%20developer:0
+[     980ms] [ERROR] Error: Request failed with status code 404
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[     982ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/authentication/candidate/account/current?q=0.5380149207474935:0
+[     984ms] [ERROR] Error: Request failed with status code 401
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[    1521ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://portal.gupy.io/_next/image?url=https%3A%2F%2Fattachments.gupy.io%2Fproduction%2Fcompanies%2F54256%2Fcareer%2F114440%2Fimages%2F2025-06-18_21-01_companyLogoUrl.png&w=64&q=75:0
+[    2536ms] [WARNING] Datadog Browser SDK: No storage available for session. We will not send any data. @ :57
+[    6534ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://portal.gupy.io/_next/image?url=https%3A%2F%2Fattachments.gupy.io%2Fproduction%2Fcompanies%2F34423%2Fcareer%2F79903%2Fimages%2F2024-12-10_13-26_companyLogoUrl.png&w=64&q=75:0

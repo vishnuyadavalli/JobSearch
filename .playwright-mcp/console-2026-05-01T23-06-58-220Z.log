@@ -1,0 +1,19 @@
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'battery'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'execution-while-not-rendered'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'execution-while-out-of-viewport'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'navigation-override'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'conversion-measurement'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'focus-without-user-activation'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'sync-script'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'trust-token-redemption'. @ :0
+[     128ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'vertical-scroll'. @ :0
+[     129ms] [ERROR] Unrecognized Content-Security-Policy directive 'prefetch-src'. @ https://gaugecarreiras.gupy.io/candidates/jobs/10953943/apply?jobBoardSource=gupy_portal:0
+[     354ms] [ERROR] Access to manifest at 'https://gupy.gupy.io/candidates/manifest.json' from origin 'https://gaugecarreiras.gupy.io' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://gaugecarreiras.gupy.io/candidates/jobs/10953943/apply?jobBoardSource=gupy_portal:0
+[     354ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://gupy.gupy.io/candidates/manifest.json:0
+[    2087ms] [ERROR] Access to manifest at 'https://gupy.gupy.io/candidates/manifest.json' from origin 'https://gaugecarreiras.gupy.io' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://gaugecarreiras.gupy.io/candidates/signin:0
+[    2088ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://gupy.gupy.io/candidates/manifest.json:0
+[    2106ms] [ERROR] Unrecognized Content-Security-Policy directive 'prefetch-src'. @ https://script.hotjar.com/modules.6a0f3932cb1341a35c18.js:3
+[    2107ms] [ERROR] Unrecognized Content-Security-Policy directive 'prefetch-src'. @ https://script.hotjar.com/modules.6a0f3932cb1341a35c18.js:3

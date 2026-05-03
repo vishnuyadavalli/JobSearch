@@ -1,0 +1,74 @@
+[    3288ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ :57
+[    3958ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ :57
+[    3963ms] [LOG] batch sticky @ :57
+[    6665ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ :57
+[    6691ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ :57
+[    7693ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ :57
+[    7719ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.id5-sync.com/analytics/event:0
+[   11382ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[   11382ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[   11382ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[   11623ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://eb2.3lift.com/getuid?gdpr=0&gdpr_consent=&redir=https%3A%2F%2Fvisitor.us-west1.gcp.omnitagjs.com%2Fvisitor%2Fsync%3Fgdpr%3D0%26gdpr_consent%3D%26is_cookie_sync_uid%3D1%26name%3DTRIPLELIFT_cookie_sync%26ttl%3D720%26uid%3D771bebe2d6221e9ca65e16ebf8d2f6f3%26visitor%3D%24UID:0
+[   11676ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://eb2.3lift.com/getuid?gdpr=0&redir=https%3A%2F%2Fsync.missena.io%2Ftriplelift%2F%24UID:0
+[   11382ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[   13027ms] Failed to read a named property 'document' from 'Window': Blocked a frame with origin "https://447d9603ac9c899947db4129a0657967.safeframe.googlesyndication.com" from accessing a frame with origin "https://www.vagas.com.br". Protocols, domains, and ports must match.
+[   13921ms] [ERROR] Failed to load resource: the server responded with a status of 422 () @ https://match.sharethrough.com/FGMrCMMc/v1?redirectUri=https%3A%2F%2Fsync.sparteo.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Dsharethrough%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D%26gpp%3D%26gpp_sid%3D%26f%3Di%26uid%3D%24UID&gdpr=0&gdpr_consent=&us_privacy=:0
+[   11676ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://eb2.3lift.com/getuid?gdpr=0&redir=https%3A%2F%2Fsync.missena.io%2Ftriplelift%2F%24UID:0
+[   14457ms] [ERROR] Failed to load resource: net::ERR_TOO_MANY_REDIRECTS @ https://match.adsrvr.org/track/cmf/generic?ttd_pid=liveramp&ttd_tpi=1:0
+[   14729ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ https://js.ad-score.com/score.min.js?pid=1000925&tt=g:1
+[   30803ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://tags.fulllab.com.br/scripts/produto_vagasads.js:0
+[   33305ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://cs.iqzone.com/570908b7e92df631fee32098aa272f7b.gif?puid=EnNNyWn2ViSfH5VqRGyp8A%3D%3D&gdpr=&gdpr_consent=&ccpa=&coppa=&redir=https%3A%2F%2Fssc-cms.33across.com%2Fps%2F%3Fxi%3D145%26ts%3D1777751588579.6%26us_privacy%3D%26xu%3D%5BUID%5D%26gpp_sid%3D%26gpp%3D:0
+[   33553ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://cs.iqzone.com/570908b7e92df631fee32098aa272f7b.gif?puid=EnNNyWn2ViSfH5VqRGyp8A%3D%3D&gdpr=&gdpr_consent=&ccpa=&coppa=&redir=https%3A%2F%2Fssc-cms.33across.com%2Fps%2F%3Fxi%3D145%26ts%3D1777751588754.6%26us_privacy%3D%26xu%3D%5BUID%5D%26gpp_sid%3D%26gpp%3D:0
+[   43042ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.id5-sync.com/analytics/event:0
+[   43689ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.id5-sync.com/analytics/event:0
+[   44137ms] [ERROR] Failed to load resource: net::ERR_HTTP2_SERVER_REFUSED_STREAM @ https://cs.admanmedia.com/73c1e1bfc3bde354d60b80e601ae3914.gif?puid=[UID]&redir=https%3A%2F%2Fonetag-sys.com%2Fmatch%2F%3Fint_id%3D164%26gdpr%3D0%26gdpr_consent%3D%26uid%3D%5BUID%5D&gdpr=0&gdpr_consent=&ccpa=&coppa=:0
+[   33305ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://cs.iqzone.com/570908b7e92df631fee32098aa272f7b.gif?puid=EnNNyWn2ViSfH5VqRGyp8A%3D%3D&gdpr=&gdpr_consent=&ccpa=&coppa=&redir=https%3A%2F%2Fssc-cms.33across.com%2Fps%2F%3Fxi%3D145%26ts%3D1777751588579.6%26us_privacy%3D%26xu%3D%5BUID%5D%26gpp_sid%3D%26gpp%3D:0
+[   33553ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://cs.iqzone.com/570908b7e92df631fee32098aa272f7b.gif?puid=EnNNyWn2ViSfH5VqRGyp8A%3D%3D&gdpr=&gdpr_consent=&ccpa=&coppa=&redir=https%3A%2F%2Fssc-cms.33across.com%2Fps%2F%3Fxi%3D145%26ts%3D1777751588754.6%26us_privacy%3D%26xu%3D%5BUID%5D%26gpp_sid%3D%26gpp%3D:0
+[   46725ms] [LOG] [ABD] adding bait node to DOM @ :57
+[   46847ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   46847ms] [LOG] [ABD] found adblock zero attr: offsetWidth @ :57
+[   46848ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   46849ms] [LOG] [ABD] found adblock zero attr: clientHeight @ :57
+[   46849ms] [LOG] [ABD] found adblock zero attr: clientWidth @ :57
+[   46864ms] [LOG] %cnobeta%c formats preparagraph,ft color: darkslategray; background-color: sandybrown; padding:1px 3px; border-radius: 3px; margin-right: 7px  @ :57
+[   46904ms] Uncaught TypeError: _nbtframeads.setAlertScrollMin is not a function
+    at <anonymous> (https://api.nobeta.com.br/nobetaads&id=vagas.inter:219:17)
+[   46916ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   46917ms] [LOG] [ABD] found adblock zero attr: offsetWidth @ :57
+[   46917ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   46918ms] [LOG] [ABD] found adblock zero attr: clientHeight @ :57
+[   46919ms] [LOG] [ABD] found adblock zero attr: clientWidth @ :57
+[   47030ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   47031ms] [LOG] [ABD] found adblock zero attr: offsetWidth @ :57
+[   47031ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   47031ms] [LOG] [ABD] found adblock zero attr: clientHeight @ :57
+[   47032ms] [LOG] [ABD] found adblock zero attr: clientWidth @ :57
+[   47181ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   47182ms] [LOG] [ABD] found adblock zero attr: offsetWidth @ :57
+[   47182ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   47183ms] [LOG] [ABD] found adblock zero attr: clientHeight @ :57
+[   47183ms] [LOG] [ABD] found adblock zero attr: clientWidth @ :57
+[   47537ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   47541ms] [LOG] [ABD] found adblock zero attr: offsetWidth @ :57
+[   47542ms] [LOG] [ABD] found adblock zero attr: offsetHeight @ :57
+[   47542ms] [LOG] [ABD] found adblock zero attr: clientHeight @ :57
+[   47542ms] [LOG] [ABD] found adblock zero attr: clientWidth @ :57
+[   47553ms] [LOG] [ABD] exiting test loop - value: false @ :57
+[   47554ms] [LOG] [ADB Disabled] @ :57
+[   48527ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ https://tpc.googlesyndication.com/sodar/H0ZEmIz7.html:0
+[   48527ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ about:srcdoc:0
+[   48528ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[   48528ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools (id=google_ads_iframe_/15748617,1721836/Vagascombr/Vagascombr-Desktop-Pushup_0;url=) @ https://www.vagas.com.br/vagas-de-Salesforce-Administrator:0
+[   48527ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ https://imasdk.googleapis.com/js/core/bridge3.761.0_en.html#deid=%22%22&eventfe_experiment_ids=%5B%5D&fid=%22goog_1883801884%22&genotype_experiment_data=%7B%22experimentStateProto%22%3A%22%5B%5B%5B45713128%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C745150931%2Cnull%2C%5Bnull%2C1%5D%5D%2C%5Bnull%2C749060184%2Cnull%2C%5Bnull%2C128%5D%5D%2C%5B841585769%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45761044%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45722344%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45706017%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45774999%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45776042%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45668885%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45685340%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45765927%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45734716%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45735891%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45663239%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45715032%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45661356%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B839547366%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45676441%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C45645574%2Cnull%2C%5B%5D%5D%2C%5B45688859%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45656766%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45710689%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45710688%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45685601%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5Bnull%2C500%5D%5D%2C%5Bnull%2C45767902%2Cnull%2C%5Bnull%2C500%5D%5D%2C%5B45756824%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45747172%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B775241416%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107959%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107958%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B792614055%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107957%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45729602%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45753603%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45753604%2Cnull%2Cnull%2C%5B%5D%5D%5D%2C%5B%5B16%2C%5B%5B1%2C%5B%5B31089630%5D%2C%5B31089631%2C%5B%5B45668885%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B1000%2C%5B%5B95332046%5D%5D%5D%2C%5Bnull%2C%5B%5B95332047%5D%5D%5D%2C%5B10%2C%5B%5B95338769%2C%5B%5Bnull%2C45645574%2Cnull%2C%5Bnull%2C1%5D%5D%5D%5D%2C%5B95338770%2C%5B%5Bnull%2C45645574%2Cnull%2C%5Bnull%2C2%5D%5D%5D%5D%5D%5D%2C%5B50%2C%5B%5B95345206%5D%2C%5B95345207%2C%5B%5B45661356%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B1%2C%5B%5B95351425%5D%2C%5B95351426%2C%5B%5B45676441%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B1%2C%5B%5B95373378%2C%5B%5B792614055%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95373379%2C%5B%5B45747172%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B781107959%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B792614055%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B781107957%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B10%2C%5B%5B95378629%5D%2C%5B95378630%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95381582%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45753603%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95381583%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45753604%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B50%2C%5B%5B95382403%5D%2C%5B95386528%2C%5B%5Bnull%2C45767902%2Cnull%2C%5B%5D%5D%2C%5B45756824%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5Bnull%2C%5B%5B95385193%5D%2C%5B95385194%2C%5B%5B45765927%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B50%2C%5B%5B95387816%5D%2C%5B95387817%2C%5B%5B45774999%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B10%2C%5B%5B95388078%5D%2C%5B95388079%2C%5B%5B45776042%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B10%2C%5B%5B95389581%5D%2C%5B95389582%2C%5B%5B635466687%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%5D%5D%5D%2Cnull%2Cnull%2C%5Bnull%2C1000%2C1%2C1000%5D%5D%22%7D&imalib_experiments=%5B95334215%2C95322027%2C95331589%2C95332046%5D&is_eap_loader=false&managed_js_experiment_id=0&page_correlator=2174423706279941&pvsid=3947316258054319&top_accessible_page_url=%22https%3A%2F%2Fwww.vagas.com.br%2Fvagas-de-Salesforce-Administrator%22:0
+[   48529ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ about:srcdoc:0
+[   48529ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ https://www.vagas.com.br/vagas-de-Salesforce-Administrator:0
+[   48529ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ about:srcdoc:0
+[   48532ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ about:srcdoc:0
+[   48532ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ about:blank:0
+[   48533ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ about:blank:0
+[   48533ms] [ERROR] Ad was removed because its network usage exceeded the limit. See https://www.chromestatus.com/feature/4800491902992384?utm_source=devtools @ about:blank:0

@@ -1,0 +1,46 @@
+[ -196879ms] [WARNING] document.domain mutation is ignored because the surrounding agent cluster is origin-keyed. @ https://medium.com/@hc.sale/augment-code-ai-vs-cursor-ide-which-one-fits-your-needs-the-best-7b1008eb1643:41
+[-100163649ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/authentication/candidate/account/current?q=0.41911937668697197:0
+[ -195923ms] [ERROR] Not signed in with the identity provider. @ https://medium.com/@hc.sale/augment-code-ai-vs-cursor-ide-which-one-fits-your-needs-the-best-7b1008eb1643:0
+[-100163646ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/talent-pool/shared-talent-pool/opt?version=2:0
+[ -196582ms] [LOG] 
+    :#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*:
+   :#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+
+  #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+
+  %@@@@@@@@@#-:::::::%@@@@@@@@@@@@@@-::::::=#@@@@@@@@@+
+  %@@@@@@@@@@@:.    .:@@@@@@@@@@@@@+..    -@@@@@@@@@@@+
+  %@@@@@@@@@@@:...   .-@@@@@@@@@@@#.-.    =@@@@@@@@@@@+
+  %@@@@@@@@@@@:=-..   .*@@@@@@@@@@:=+.    =@@@@@@@@@@%+
+  %@@@@@@@@@@@:=@:..   .%@@@@@@@@::@+.    =@@@@@@*:.:-:
+  %@@@@@@@@@@@:=@@..    .@@@@@@@=.@@*.    =@@@@=...%@@+
+  %@@@@@@@@@@@:=@@#..   .:@@@@@*.%@@*.    =@@@:...*@@@+
+  %@@@@@@@@@@@:=@@@+.    .=@@@%.*@@@*.    =@@=....@@@@+
+  %@@@@@@@@@@@:=@@@@-..   .*@@:=@@@@*.   .=@@.. ..++++-
+  %@@@@@@@@@@@:=@@@@@:..   .%-:@@@@@*.   .=@#.   -@@@@+
+  %@@@@@@@@@@@:=@@@@@%..     .@@@@@@*.   .=@#.. ..%@@@+
+  %@@@@@@@@@@@:=@@@@@@*..   .%@@@@@@*.   .=@@:.  .:@@@+
+  %@@@@@@@@@@@:=@@@@@@@=.. .*@@@@@@@*.   .=@@+... ..+@+
+  %@@@@@@@@@@@:=@@@@@@@@:..-@@@@@@@@*.   .=@@@=..   ...
+  %@@@@@@@@@@#.:%@@@@@@@@.:@@@@@@@@@-.....:%@@@*:.... 
+  %@@@@@@@@@*****#@@@@@@@%@@@@@@@@#+++++++++*@@@@%+-:::
+  #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+
+  *@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@=
+     :#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*:
+ @ https://cdn-client.medium.com/lite/static/js/main.58bca11c.js:1
+[-100163429ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/authentication/candidate/account/current?q=0.8649780596975986:0
+[ -196582ms] [LOG] We're hiring! https://medium.com/jobs-at-medium/work-at-medium-959d1a85284e @ https://cdn-client.medium.com/lite/static/js/main.58bca11c.js:1
+[-100163647ms] [ERROR] Error: Request failed with status code 401
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[ -195929ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:84
+[-100163646ms] [ERROR] Error: Request failed with status code 401
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[ -185834ms] [LOG] Download the Apollo DevTools for a better development experience: %s https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm @ https://cdn-client.medium.com/lite/static/js/2746.261ecfe2.js:1
+[-100163428ms] [ERROR] Error: Request failed with status code 401
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[ -185463ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://cdn-client.medium.com/lite/static/js/2746.261ecfe2.js:1
+[-100163372ms] [WARNING] Datadog Browser SDK: No storage available for session. We will not send any data. @ :57

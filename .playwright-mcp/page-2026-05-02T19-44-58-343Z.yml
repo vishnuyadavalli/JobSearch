@@ -1,0 +1,165 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "Gupy Visit the Gupy's job portal homepage" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img "Gupy Visit the Gupy's job portal homepage" [ref=e8]
+          - search [ref=e12]:
+            - generic [ref=e13]: Enter a job title
+            - searchbox "Enter a job title" [ref=e14]: Salesforce Administrator
+            - button "Search jobs" [ref=e15] [cursor=pointer]:
+              - img [ref=e17]
+          - button "Logged out user Open user menu" [ref=e23]:
+            - img [ref=e28] [cursor=pointer]
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - button "Filter" [ref=e33] [cursor=pointer]:
+              - img [ref=e35]
+              - text: Filter
+            - generic [ref=e37]: "2"
+          - generic [ref=e40]:
+            - button "Sort by" [ref=e41] [cursor=pointer]:
+              - text: Sort by
+              - img [ref=e43]
+            - button "Work location" [ref=e45] [cursor=pointer]:
+              - text: Work location
+              - img [ref=e47]
+            - button "Work Model" [ref=e49] [cursor=pointer]:
+              - text: Work Model
+              - img [ref=e51]
+            - button "Company" [ref=e53] [cursor=pointer]:
+              - text: Company
+              - img [ref=e55]
+            - paragraph [ref=e58]: "Show jobs:"
+            - button "Companies with feedback badge" [ref=e59] [cursor=pointer]:
+              - generic [ref=e60]: Companies with feedback badge
+            - button "Affirmative action for PWD" [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: Affirmative action for PWD
+    - generic [ref=e64]:
+      - heading "Apply for Salesforce Administrator Remote, Hybrid Jobs" [level=1] [ref=e65]
+      - paragraph [ref=e66]: 0 result
+    - main [ref=e69]:
+      - generic [ref=e71]:
+        - heading "No results were found" [level=3] [ref=e72]
+        - paragraph [ref=e73]: "Tips to improve your search:"
+        - list [ref=e74]:
+          - listitem [ref=e75]:
+            - paragraph [ref=e76]: Avoid using abbreviations;
+          - listitem [ref=e77]:
+            - paragraph [ref=e78]: Make sure the words are spelled correctly;
+          - listitem [ref=e79]:
+            - paragraph [ref=e80]: Try using a more generic term or removing the filters from your search.
+    - contentinfo [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - button "Ver mais" [ref=e85] [cursor=pointer]:
+              - text: Jobs by Region
+              - img [ref=e86]
+            - navigation [ref=e88]:
+              - link "Acre" [ref=e89] [cursor=pointer]:
+                - /url: /job-search/state=Acre
+              - link "Alagoas" [ref=e90] [cursor=pointer]:
+                - /url: /job-search/state=Alagoas
+              - link "Amapá" [ref=e91] [cursor=pointer]:
+                - /url: /job-search/state=Amap%C3%A1
+              - link "Amazonas" [ref=e92] [cursor=pointer]:
+                - /url: /job-search/state=Amazonas
+              - link "Bahia" [ref=e93] [cursor=pointer]:
+                - /url: /job-search/state=Bahia
+              - link "Ceará" [ref=e94] [cursor=pointer]:
+                - /url: /job-search/state=Cear%C3%A1
+              - link "Distrito Federal" [ref=e95] [cursor=pointer]:
+                - /url: /job-search/state=Distrito%20Federal
+              - link "Espírito Santo" [ref=e96] [cursor=pointer]:
+                - /url: /job-search/state=Esp%C3%ADrito%20Santo
+          - generic [ref=e97]:
+            - button "Ver mais" [ref=e98] [cursor=pointer]:
+              - text: Most searched cities
+              - img [ref=e99]
+            - navigation [ref=e101]:
+              - link "São Paulo - SP" [ref=e102] [cursor=pointer]:
+                - /url: /job-search/state=S%C3%A3o%20Paulo&city%5B%5D=S%C3%A3o%20Paulo
+              - link "Recife - PE" [ref=e103] [cursor=pointer]:
+                - /url: /job-search/state=Pernambuco&city%5B%5D=Recife
+            - button "Ver mais" [ref=e104] [cursor=pointer]:
+              - text: Most searched roles
+              - img [ref=e105]
+            - navigation [ref=e107]:
+              - link "Enfermeiro" [ref=e108] [cursor=pointer]:
+                - /url: /job-search/term=Enfermeiro
+              - link "Auxiliar" [ref=e109] [cursor=pointer]:
+                - /url: /job-search/term=Auxiliar
+            - button "Ver mais" [ref=e110] [cursor=pointer]:
+              - text: Top searches
+              - img [ref=e111]
+            - navigation [ref=e113]:
+              - link "Home office" [ref=e114] [cursor=pointer]:
+                - /url: /job-search/workplaceTypes%5B%5D=remote
+              - link "Jovem aprendiz" [ref=e115] [cursor=pointer]:
+                - /url: /job-search/jobTypes%5B%5D=vacancy_type_apprentice
+          - generic [ref=e116]:
+            - paragraph [ref=e117]: Social Media
+            - navigation [ref=e118]:
+              - link [ref=e119] [cursor=pointer]:
+                - /url: https://www.instagram.com/portaldevagas.gupy/
+                - img [ref=e120]
+              - link "TikTok Portal de Vagas Gupy" [ref=e122] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@portaldevagas.gupy
+                - img "TikTok Portal de Vagas Gupy" [ref=e123]
+              - link [ref=e125] [cursor=pointer]:
+                - /url: https://www.youtube.com/@canaldagupy
+                - img [ref=e126]
+              - link [ref=e128] [cursor=pointer]:
+                - /url: https://www.linkedin.com/newsletters/7052275367725662208/
+                - img [ref=e129]
+            - navigation [ref=e131]:
+              - paragraph [ref=e132]: About Gupy
+              - link "About Gupy" [ref=e133] [cursor=pointer]:
+                - /url: https://www.gupy.io/sobre-a-gupy?_gl=1*szj8hu*_gcl_au*ODU1NzY5NjM0LjE3MjQ2OTU2MTA.
+              - link "For candidates" [ref=e134] [cursor=pointer]:
+                - /url: https://www.gupy.io/manifesto-experiencia-pessoa-candidata
+              - link "Understand Gupys Artificial Intelligence" [ref=e135] [cursor=pointer]:
+                - /url: https://www.gupy.io/inteligencia-artificial
+                - text: Learn about Gupy IA Agents
+              - link "Feedback Seal" [ref=e136] [cursor=pointer]:
+                - /url: https://pravoce.gupy.io/pt/como-a-gupy-incentiva-o-feedback-das-empresas?role=s_QKIrThDW7923%3Bs_vbDskKHs15288%3Bs_iWtQKQeI15046%3Bs_icuLmVfh15597
+              - link "News" [ref=e137] [cursor=pointer]:
+                - /url: https://pravoce.gupy.io/pt
+              - link "Help Center" [ref=e138] [cursor=pointer]:
+                - /url: https://suporte-candidatos.gupy.io/s/?language=en_US
+              - link "Contact Support" [ref=e139] [cursor=pointer]:
+                - /url: https://suporte-candidatos.gupy.io/s/suporte?language=en_US
+        - generic [ref=e140]:
+          - img "Gupy logo in the footer" [ref=e142]
+          - generic [ref=e143]: ©2015-2026 Gupy. All rights reserved.
+          - list [ref=e144]:
+            - listitem [ref=e145]:
+              - link "Terms of use" [ref=e146] [cursor=pointer]:
+                - /url: https://login.gupy.io/candidates/gupy-terms
+            - listitem [ref=e147]:
+              - link "Privacy Policy" [ref=e148] [cursor=pointer]:
+                - /url: https://login.gupy.io/candidates/gupy-privacy
+  - alert [ref=e149]
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e150]:
+        - button "Fechar banner de cookies" [ref=e151] [cursor=pointer]: ×
+        - generic [ref=e152]:
+          - generic [ref=e154]:
+            - text: Ao clicar em “Aceitar todos os cookies”, você concorda com o armazenamento de cookies no seu dispositivo para melhorar a navegação no site, analisar o uso do site e ajudar em nossos esforços de marketing.
+            - link "Aviso de Cookies" [ref=e155] [cursor=pointer]:
+              - /url: https://www.gupy.io/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Aviso de Privacidade" [ref=e156] [cursor=pointer]:
+              - /url: https://www.gupy.io/aviso-de-privacidade-site
+          - generic [ref=e157]:
+            - button "Rejeitar Todos" [ref=e159] [cursor=pointer]:
+              - generic "Rejeitar" [ref=e160]: Rejeitar Todos
+            - button "Aceitar Cookies" [ref=e161] [cursor=pointer]:
+              - generic "Aceitar" [ref=e162]: Aceitar Cookies
+            - button "Configurar Cookies" [ref=e164] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"

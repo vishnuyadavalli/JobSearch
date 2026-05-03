@@ -1,0 +1,57 @@
+{
+  "name": "Your Full Name",
+  "email": "your-email@gmail.com",
+  "phone": "(00) 99999-9999",
+  "linkedin": "https://linkedin.com/in/your-profile",
+  "github": "https://github.com/your-username",
+  "portfolio": "https://your-portfolio.com",
+  "resume_path": "./assets/resume.pdf",
+  "professional_title": "Full Stack Developer",
+  "years_experience": 2,
+  "main_stack": [
+    "Java",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Docker"
+  ],
+  "professional_summary": "Describe your professional summary here in 2-3 lines. Ex: Developer with experience in Java and React, focused on performance and best practices.",
+  "salary_expectation": "Negotiable",
+  "work_model": [
+    "remote",
+    "hybrid",
+    "on-site"
+  ],
+  "city": "Your City, State",
+  "location_rule": "Describe your location rule. Ex: If the job is in my city, accept any model. If it is in another city, accept only remote.",
+  "availability": "Immediate",
+  "search_keywords": [
+    "Backend Developer",
+    "Full Stack Developer",
+    "Java Developer",
+    "Software Engineer"
+  ],
+  "experiences": [
+    {
+      "company": "Example Company",
+      "role": "Full Stack Developer",
+      "period": "01/2024 - Present",
+      "description": "Describe your responsibilities and achievements at this company."
+    }
+  ],
+  "databases": [
+    "PostgreSQL",
+    "MongoDB",
+    "MySQL"
+  ],
+  "methodologies": [
+    "Scrum",
+    "Kanban"
+  ],
+  "extra_info": {
+    "education": "Your academic background",
+    "languages": "Native Portuguese, Intermediate English",
+    "certifications": "Your certifications",
+    "differentiator": "Describe your differentiators"
+  }
+}

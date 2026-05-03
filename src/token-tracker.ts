@@ -1,12 +1,12 @@
-// Tracking de custo de tokens das chamadas ao Gemini.
-// Adaptado do beatwad/AIHawk: registra input/output tokens de cada chamada,
-// calcula custo em USD e exibe resumo ao final da execução.
+// Token cost tracking for Gemini calls.
+// Records input/output tokens for each call, calculates cost in USD,
+// and displays a summary at the end of execution.
 //
-// Pricing: Gemini 2.5 Pro (standard tier ≤ 200K context)
+// Pricing: Gemini 1.5 Pro (standard tier ≤ 200K context)
 // - Input:  $1.25 / 1M tokens
 // - Output: $10.00 / 1M tokens
 // - Cached: $0.125 / 1M tokens
-// Fonte: https://ai.google.dev/gemini-api/docs/pricing
+// Source: https://ai.google.dev/gemini-api/docs/pricing
 
 import { log } from './logger.js';
 
@@ -19,12 +19,12 @@ interface ModelPricing {
 }
 
 const PRICING: Record<string, ModelPricing> = {
-  'gemini-2.5-pro': {
+  'gemini-1.5-pro': {
     inputPer1M: 1.25,
     outputPer1M: 10.00,
     cachedPer1M: 0.125,
   },
-  'gemini-2.5-flash': {
+  'gemini-1.5-flash': {
     inputPer1M: 0.15,
     outputPer1M: 0.60,
     cachedPer1M: 0.0375,
@@ -36,16 +36,16 @@ const PRICING: Record<string, ModelPricing> = {
   },
 };
 
-// Fallback para modelos não listados (usa pricing do 2.5 pro)
+// Fallback for models not listed (uses 1.5 Pro pricing)
 const PRICING_FALLBACK: ModelPricing = {
   inputPer1M: 1.25,
   outputPer1M: 10.00,
   cachedPer1M: 0.125,
 };
 
-// ========== TIPOS ==========
+// ========== TYPES ==========
 
-// Campos que o SDK do Gemini retorna em response.usageMetadata
+// Fields returned by Gemini SDK in response.usageMetadata
 export interface UsageMetadata {
   promptTokenCount?: number;
   candidatesTokenCount?: number;
@@ -54,166 +54,164 @@ export interface UsageMetadata {
   thoughtsTokenCount?: number;
 }
 
-interface RegistroUso {
+interface UsageRecord {
   timestamp: string;
-  modelo: string;
-  contexto: string;
+  model: string;
+  context: string;
   inputTokens: number;
   outputTokens: number;
   cachedTokens: number;
   totalTokens: number;
-  custoUSD: number;
+  costUSD: number;
 }
 
 // ========== TRACKER (SINGLETON) ==========
 
-const registros: RegistroUso[] = [];
-let custoTotal = 0;
-let tokensTotal = 0;
+const records: UsageRecord[] = [];
+let totalCost = 0;
+let totalTokens = 0;
 
-function getPricing(modelo: string): ModelPricing {
-  // Busca pelo nome exato ou por prefixo
-  if (PRICING[modelo]) return PRICING[modelo];
+function getPricing(model: string): ModelPricing {
+  if (PRICING[model]) return PRICING[model];
   for (const [key, pricing] of Object.entries(PRICING)) {
-    if (modelo.startsWith(key)) return pricing;
+    if (model.startsWith(key)) return pricing;
   }
   return PRICING_FALLBACK;
 }
 
-function calcularCusto(
-  modelo: string,
+function calculateCost(
+  model: string,
   inputTokens: number,
   outputTokens: number,
   cachedTokens: number,
 ): number {
-  const pricing = getPricing(modelo);
+  const pricing = getPricing(model);
   const newInputTokens = inputTokens - cachedTokens;
 
-  const custoInput = (newInputTokens / 1_000_000) * pricing.inputPer1M;
-  const custoCached = (cachedTokens / 1_000_000) * pricing.cachedPer1M;
-  const custoOutput = (outputTokens / 1_000_000) * pricing.outputPer1M;
+  const costInput = (newInputTokens / 1_000_000) * pricing.inputPer1M;
+  const costCached = (cachedTokens / 1_000_000) * pricing.cachedPer1M;
+  const costOutput = (outputTokens / 1_000_000) * pricing.outputPer1M;
 
-  return custoInput + custoCached + custoOutput;
+  return costInput + costCached + costOutput;
 }
 
 /**
- * Registra o uso de tokens de uma chamada ao Gemini.
- * Chamar após cada response do modelo.
- *
- * @param modelo - Nome do modelo (ex: 'gemini-2.5-pro')
- * @param usage - usageMetadata da resposta do Gemini
- * @param contexto - Identificador do contexto (ex: 'agente', 'cover_letter', 'curriculo_tailored')
+ * Records token usage from a model call.
+ * 
+ * @param model - Model name
+ * @param usage - usageMetadata from model response
+ * @param context - Context identifier
  */
-export function registrarUsoTokens(
-  modelo: string,
+export function registerTokenUsage(
+  model: string,
   usage: UsageMetadata | undefined | null,
-  contexto: string,
+  context: string,
 ): void {
   if (!usage) return;
 
   const inputTokens = usage.promptTokenCount ?? 0;
   const outputTokens = (usage.candidatesTokenCount ?? 0) + (usage.thoughtsTokenCount ?? 0);
   const cachedTokens = usage.cachedContentTokenCount ?? 0;
-  const totalTokens = usage.totalTokenCount ?? (inputTokens + outputTokens);
+  const totalTokensVal = usage.totalTokenCount ?? (inputTokens + outputTokens);
 
-  const custoUSD = calcularCusto(modelo, inputTokens, outputTokens, cachedTokens);
+  const costUSD = calculateCost(model, inputTokens, outputTokens, cachedTokens);
 
-  registros.push({
+  records.push({
     timestamp: new Date().toISOString(),
-    modelo,
-    contexto,
+    model,
+    context,
     inputTokens,
     outputTokens,
     cachedTokens,
-    totalTokens,
-    custoUSD,
+    totalTokens: totalTokensVal,
+    costUSD,
   });
 
-  custoTotal += custoUSD;
-  tokensTotal += totalTokens;
+  totalCost += costUSD;
+  totalTokens += totalTokensVal;
 }
 
 /**
- * Retorna o custo total acumulado em USD.
+ * Returns the total accumulated cost in USD.
  */
-export function obterCustoTotal(): number {
-  return custoTotal;
+export function getTotalCost(): number {
+  return totalCost;
 }
 
 /**
- * Retorna o total de tokens consumidos.
+ * Returns the total tokens consumed.
  */
-export function obterTokensTotal(): number {
-  return tokensTotal;
+export function getTotalTokens(): number {
+  return totalTokens;
 }
 
 /**
- * Retorna o total de chamadas registradas.
+ * Returns the total number of recorded calls.
  */
-export function obterTotalChamadas(): number {
-  return registros.length;
+export function getTotalCalls(): number {
+  return records.length;
 }
 
 /**
- * Retorna resumo agrupado por contexto.
+ * Returns a summary grouped by context.
  */
-export function obterResumoPorContexto(): Record<string, { chamadas: number; tokens: number; custoUSD: number }> {
-  const porContexto: Record<string, { chamadas: number; tokens: number; custoUSD: number }> = {};
+export function getSummaryByContext(): Record<string, { calls: number; tokens: number; costUSD: number }> {
+  const byContext: Record<string, { calls: number; tokens: number; costUSD: number }> = {};
 
-  for (const r of registros) {
-    if (!porContexto[r.contexto]) {
-      porContexto[r.contexto] = { chamadas: 0, tokens: 0, custoUSD: 0 };
+  for (const r of records) {
+    if (!byContext[r.context]) {
+      byContext[r.context] = { calls: 0, tokens: 0, costUSD: 0 };
     }
-    porContexto[r.contexto].chamadas++;
-    porContexto[r.contexto].tokens += r.totalTokens;
-    porContexto[r.contexto].custoUSD += r.custoUSD;
+    byContext[r.context].calls++;
+    byContext[r.context].tokens += r.totalTokens;
+    byContext[r.context].costUSD += r.costUSD;
   }
 
-  return porContexto;
+  return byContext;
 }
 
 /**
- * Exibe resumo formatado no log.
+ * Displays a formatted summary in the log.
  */
-export function exibirResumoTokens(): void {
-  if (registros.length === 0) {
-    log('INFO', 'Tokens: Nenhuma chamada registrada.');
+export function displayTokenSummary(): void {
+  if (records.length === 0) {
+    log('INFO', 'Tokens: No calls recorded.');
     return;
   }
 
-  const porContexto = obterResumoPorContexto();
+  const byContext = getSummaryByContext();
 
   log('INFO', '='.repeat(60));
-  log('INFO', '  CUSTO DE TOKENS');
+  log('INFO', '  TOKEN COST SUMMARY');
   log('INFO', '='.repeat(60));
-  log('INFO', `  Total de chamadas: ${registros.length}`);
-  log('INFO', `  Total de tokens:   ${tokensTotal.toLocaleString('pt-BR')}`);
-  log('INFO', `  Custo total:       $${custoTotal.toFixed(4)} USD`);
+  log('INFO', `  Total calls:   ${records.length}`);
+  log('INFO', `  Total tokens:  ${totalTokens.toLocaleString('en-US')}`);
+  log('INFO', `  Total cost:    $${totalCost.toFixed(4)} USD`);
 
-  if (registros.length > 0) {
-    log('INFO', `  Media por chamada: $${(custoTotal / registros.length).toFixed(6)} USD`);
+  if (records.length > 0) {
+    log('INFO', `  Avg per call:  $${(totalCost / records.length).toFixed(6)} USD`);
   }
 
   log('INFO', '  ---');
-  log('INFO', '  Por contexto:');
+  log('INFO', '  By context:');
 
-  for (const [ctx, dados] of Object.entries(porContexto)) {
-    log('INFO', `    ${ctx}: ${dados.chamadas} chamada(s), ${dados.tokens.toLocaleString('pt-BR')} tokens, $${dados.custoUSD.toFixed(4)}`);
+  for (const [ctx, data] of Object.entries(byContext)) {
+    log('INFO', `    ${ctx}: ${data.calls} call(s), ${data.tokens.toLocaleString('en-US')} tokens, $${data.costUSD.toFixed(4)}`);
   }
 }
 
 /**
- * Retorna os dados brutos para persistência no banco.
+ * Returns raw data for database persistence.
  */
-export function obterRegistros(): RegistroUso[] {
-  return [...registros];
+export function getRecords(): UsageRecord[] {
+  return [...records];
 }
 
 /**
- * Reseta o tracker (para uso entre execuções no modo cron).
+ * Resets the tracker.
  */
-export function resetarTracker(): void {
-  registros.length = 0;
-  custoTotal = 0;
-  tokensTotal = 0;
+export function resetTracker(): void {
+  records.length = 0;
+  totalCost = 0;
+  totalTokens = 0;
 }

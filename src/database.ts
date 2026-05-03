@@ -1,118 +1,119 @@
 import Database from 'better-sqlite3';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import type { Candidatura } from './types.js';
+import type { Application } from './types.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DB_PATH = path.resolve(__dirname, '..', 'data', 'candidaturas.db');
+const DB_PATH = path.resolve(__dirname, '..', 'data', 'applications.db');
 
 let db: Database.Database;
 
-export function inicializarBanco(): Database.Database {
+export function initializeDatabase(): Database.Database {
   db = new Database(DB_PATH);
 
   db.pragma('journal_mode = WAL');
 
   db.exec(`
-    CREATE TABLE IF NOT EXISTS candidaturas (
+    CREATE TABLE IF NOT EXISTS applications (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
-      plataforma TEXT NOT NULL,
-      titulo_vaga TEXT NOT NULL,
-      empresa TEXT NOT NULL,
+      platform TEXT NOT NULL,
+      job_title TEXT NOT NULL,
+      company TEXT NOT NULL,
       url TEXT UNIQUE NOT NULL,
-      data_aplicacao TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
-      mensagem_enviada INTEGER DEFAULT 0,
-      status TEXT DEFAULT 'aplicado',
-      score INTEGER DEFAULT 0
+      application_date TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
+      message_sent INTEGER DEFAULT 0,
+      status TEXT DEFAULT 'applied',
+      score INTEGER DEFAULT 0,
+      screenshot_path TEXT
     )
   `);
 
-  // Migracoes (adicionar colunas novas em bancos existentes)
-  const migracoes = [
-    'ALTER TABLE candidaturas ADD COLUMN score INTEGER DEFAULT 0',
-    'ALTER TABLE candidaturas ADD COLUMN screenshot_path TEXT',
+  // Migrations (add new columns to existing databases)
+  const migrations = [
+    'ALTER TABLE applications ADD COLUMN score INTEGER DEFAULT 0',
+    'ALTER TABLE applications ADD COLUMN screenshot_path TEXT',
   ];
-  for (const sql of migracoes) {
-    try { db.exec(sql); } catch { /* Coluna ja existe */ }
+  for (const sql of migrations) {
+    try { db.exec(sql); } catch { /* Column already exists */ }
   }
 
   db.exec(`
-    CREATE TABLE IF NOT EXISTS vagas_vistas (
+    CREATE TABLE IF NOT EXISTS jobs_seen (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       url TEXT UNIQUE NOT NULL,
-      titulo_vaga TEXT,
-      empresa TEXT,
-      plataforma TEXT,
+      job_title TEXT,
+      company TEXT,
+      platform TEXT,
       score INTEGER DEFAULT 0,
-      motivo_pulo TEXT,
-      data_vista TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
+      skip_reason TEXT,
+      date_seen TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
     )
   `);
 
   db.exec(`
-    CREATE TABLE IF NOT EXISTS cache_respostas (
+    CREATE TABLE IF NOT EXISTS answer_cache (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
-      tipo_campo TEXT NOT NULL,
-      pergunta_sanitizada TEXT NOT NULL,
-      resposta TEXT NOT NULL,
-      vezes_usada INTEGER DEFAULT 1,
-      data_criacao TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
-      data_ultimo_uso TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
+      field_type TEXT NOT NULL,
+      sanitized_question TEXT NOT NULL,
+      answer TEXT NOT NULL,
+      times_used INTEGER DEFAULT 1,
+      created_at TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
+      last_used_at TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
     )
   `);
 
   db.exec(`
-    CREATE INDEX IF NOT EXISTS idx_cache_pergunta ON cache_respostas(pergunta_sanitizada);
+    CREATE INDEX IF NOT EXISTS idx_cache_question ON answer_cache(sanitized_question);
   `);
 
   db.exec(`
-    CREATE TABLE IF NOT EXISTS mensagens_recrutadores (
+    CREATE TABLE IF NOT EXISTS recruiter_messages (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
-      nome_recrutador TEXT NOT NULL,
-      cargo_recrutador TEXT,
-      empresa TEXT NOT NULL,
-      url_perfil TEXT UNIQUE NOT NULL,
-      url_vaga TEXT,
-      titulo_vaga TEXT,
-      mensagem TEXT NOT NULL,
-      plataforma TEXT DEFAULT 'linkedin',
-      score_vaga INTEGER DEFAULT 0,
-      data_envio TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
+      recruiter_name TEXT NOT NULL,
+      recruiter_role TEXT,
+      company TEXT NOT NULL,
+      profile_url TEXT UNIQUE NOT NULL,
+      job_url TEXT,
+      job_title TEXT,
+      message TEXT NOT NULL,
+      platform TEXT DEFAULT 'linkedin',
+      job_score INTEGER DEFAULT 0,
+      sent_at TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
     )
   `);
 
   db.exec(`
-    CREATE TABLE IF NOT EXISTS log_execucoes (
+    CREATE TABLE IF NOT EXISTS execution_logs (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
-      data_execucao TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
-      total_candidaturas INTEGER DEFAULT 0,
-      sites_processados TEXT,
-      erros TEXT
+      execution_date TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
+      total_applications INTEGER DEFAULT 0,
+      sites_processed TEXT,
+      errors TEXT
     )
   `);
 
   return db;
 }
 
-export function verificarJaAplicou(url: string): boolean {
-  const row = db.prepare('SELECT id FROM candidaturas WHERE url = ?').get(url);
+export function verifyAlreadyApplied(url: string): boolean {
+  const row = db.prepare('SELECT id FROM applications WHERE url = ?').get(url);
   return !!row;
 }
 
-export function registrarCandidatura(candidatura: Omit<Candidatura, 'id' | 'data_aplicacao'>): boolean {
+export function registerApplication(application: Omit<Application, 'id' | 'application_date'>): boolean {
   try {
     db.prepare(`
-      INSERT OR IGNORE INTO candidaturas (plataforma, titulo_vaga, empresa, url, mensagem_enviada, status, score, screenshot_path)
+      INSERT OR IGNORE INTO applications (platform, job_title, company, url, message_sent, status, score, screenshot_path)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?)
     `).run(
-      candidatura.plataforma,
-      candidatura.titulo_vaga,
-      candidatura.empresa,
-      candidatura.url,
-      candidatura.mensagem_enviada,
-      candidatura.status,
-      candidatura.score ?? 0,
-      candidatura.screenshot_path ?? null
+      application.platform,
+      application.job_title,
+      application.company,
+      application.url,
+      application.message_sent,
+      application.status,
+      application.score ?? 0,
+      application.screenshot_path ?? null
     );
     return true;
   } catch {
@@ -120,25 +121,25 @@ export function registrarCandidatura(candidatura: Omit<Candidatura, 'id' | 'data
   }
 }
 
-export function registrarVagaVista(dados: {
+export function registerJobSeen(data: {
   url: string;
-  titulo_vaga?: string;
-  empresa?: string;
-  plataforma?: string;
+  job_title?: string;
+  company?: string;
+  platform?: string;
   score?: number;
-  motivo_pulo?: string;
+  skip_reason?: string;
 }): boolean {
   try {
     db.prepare(`
-      INSERT OR IGNORE INTO vagas_vistas (url, titulo_vaga, empresa, plataforma, score, motivo_pulo)
+      INSERT OR IGNORE INTO jobs_seen (url, job_title, company, platform, score, skip_reason)
       VALUES (?, ?, ?, ?, ?, ?)
     `).run(
-      dados.url,
-      dados.titulo_vaga ?? null,
-      dados.empresa ?? null,
-      dados.plataforma ?? null,
-      dados.score ?? 0,
-      dados.motivo_pulo ?? null
+      data.url,
+      data.job_title ?? null,
+      data.company ?? null,
+      data.platform ?? null,
+      data.score ?? 0,
+      data.skip_reason ?? null
     );
     return true;
   } catch {
@@ -146,90 +147,90 @@ export function registrarVagaVista(dados: {
   }
 }
 
-export function verificarVagaJaVista(url: string): boolean {
-  const row = db.prepare('SELECT id FROM vagas_vistas WHERE url = ?').get(url);
+export function verifyJobAlreadySeen(url: string): boolean {
+  const row = db.prepare('SELECT id FROM jobs_seen WHERE url = ?').get(url);
   return !!row;
 }
 
-export function atualizarScreenshot(url: string, screenshotPath: string): void {
-  db.prepare('UPDATE candidaturas SET screenshot_path = ? WHERE url = ?').run(screenshotPath, url);
+export function updateScreenshot(url: string, screenshotPath: string): void {
+  db.prepare('UPDATE applications SET screenshot_path = ? WHERE url = ?').run(screenshotPath, url);
 }
 
-export function obterEstatisticas() {
-  const hoje = db.prepare(`
-    SELECT COUNT(*) as total, AVG(score) as score_medio
-    FROM candidaturas WHERE date(data_aplicacao) = date('now', 'localtime')
-  `).get() as { total: number; score_medio: number | null };
+export function getStatistics() {
+  const today = db.prepare(`
+    SELECT COUNT(*) as total, AVG(score) as average_score
+    FROM applications WHERE date(application_date) = date('now', 'localtime')
+  `).get() as { total: number; average_score: number | null };
 
-  const total = db.prepare('SELECT COUNT(*) as total FROM candidaturas').get() as { total: number };
+  const total = db.prepare('SELECT COUNT(*) as total FROM applications').get() as { total: number };
 
-  const porPlataforma = db.prepare(`
-    SELECT plataforma, COUNT(*) as total, AVG(score) as score_medio
-    FROM candidaturas GROUP BY plataforma ORDER BY total DESC
-  `).all() as Array<{ plataforma: string; total: number; score_medio: number | null }>;
+  const byPlatform = db.prepare(`
+    SELECT platform, COUNT(*) as total, AVG(score) as average_score
+    FROM applications GROUP BY platform ORDER BY total DESC
+  `).all() as Array<{ platform: string; total: number; average_score: number | null }>;
 
-  const porStatus = db.prepare(`
+  const byStatus = db.prepare(`
     SELECT status, COUNT(*) as total
-    FROM candidaturas GROUP BY status
+    FROM applications GROUP BY status
   `).all() as Array<{ status: string; total: number }>;
 
-  return { hoje, total: total.total, porPlataforma, porStatus };
+  return { today, total: total.total, byPlatform, byStatus };
 }
 
-export function contarCandidaturasHoje(): number {
+export function countTodayApplications(): number {
   const row = db.prepare(`
-    SELECT COUNT(*) as total FROM candidaturas
-    WHERE date(data_aplicacao) = date('now', 'localtime')
+    SELECT COUNT(*) as total FROM applications
+    WHERE date(application_date) = date('now', 'localtime')
   `).get() as { total: number };
   return row.total;
 }
 
-export function listarCandidaturas(limite: number = 50): Candidatura[] {
+export function listApplications(limit: number = 50): Application[] {
   return db.prepare(`
-    SELECT * FROM candidaturas ORDER BY data_aplicacao DESC LIMIT ?
-  `).all(limite) as Candidatura[];
+    SELECT * FROM applications ORDER BY application_date DESC LIMIT ?
+  `).all(limit) as Application[];
 }
 
-export function registrarExecucao(totalCandidaturas: number, sitesProcessados: string[], erros: string[]): void {
+export function registerExecution(totalApplications: number, sitesProcessed: string[], errors: string[]): void {
   db.prepare(`
-    INSERT INTO log_execucoes (total_candidaturas, sites_processados, erros)
+    INSERT INTO execution_logs (total_applications, sites_processed, errors)
     VALUES (?, ?, ?)
-  `).run(totalCandidaturas, JSON.stringify(sitesProcessados), JSON.stringify(erros));
+  `).run(totalApplications, JSON.stringify(sitesProcessed), JSON.stringify(errors));
 }
 
-// ========== MENSAGENS PARA RECRUTADORES ==========
+// ========== RECRUITER MESSAGES ==========
 
-export function verificarRecrutadorJaContatado(urlPerfil: string): boolean {
-  const row = db.prepare('SELECT id FROM mensagens_recrutadores WHERE url_perfil = ?').get(urlPerfil);
+export function verifyRecruiterAlreadyContacted(profileUrl: string): boolean {
+  const row = db.prepare('SELECT id FROM recruiter_messages WHERE profile_url = ?').get(profileUrl);
   return !!row;
 }
 
-export function registrarMensagemRecrutador(dados: {
-  nome_recrutador: string;
-  cargo_recrutador?: string;
-  empresa: string;
-  url_perfil: string;
-  url_vaga?: string;
-  titulo_vaga?: string;
-  mensagem: string;
-  plataforma?: string;
-  score_vaga?: number;
+export function registerRecruiterMessage(data: {
+  recruiter_name: string;
+  recruiter_role?: string;
+  company: string;
+  profile_url: string;
+  job_url?: string;
+  job_title?: string;
+  message: string;
+  platform?: string;
+  job_score?: number;
 }): boolean {
   try {
     db.prepare(`
-      INSERT OR IGNORE INTO mensagens_recrutadores
-        (nome_recrutador, cargo_recrutador, empresa, url_perfil, url_vaga, titulo_vaga, mensagem, plataforma, score_vaga)
+      INSERT OR IGNORE INTO recruiter_messages
+        (recruiter_name, recruiter_role, company, profile_url, job_url, job_title, message, platform, job_score)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
     `).run(
-      dados.nome_recrutador,
-      dados.cargo_recrutador ?? null,
-      dados.empresa,
-      dados.url_perfil,
-      dados.url_vaga ?? null,
-      dados.titulo_vaga ?? null,
-      dados.mensagem,
-      dados.plataforma ?? 'linkedin',
-      dados.score_vaga ?? 0,
+      data.recruiter_name,
+      data.recruiter_role ?? null,
+      data.company,
+      data.profile_url,
+      data.job_url ?? null,
+      data.job_title ?? null,
+      data.message,
+      data.platform ?? 'linkedin',
+      data.job_score ?? 0,
     );
     return true;
   } catch {
@@ -237,26 +238,26 @@ export function registrarMensagemRecrutador(dados: {
   }
 }
 
-export function contarMensagensHoje(): number {
+export function countTodayMessages(): number {
   const row = db.prepare(`
-    SELECT COUNT(*) as total FROM mensagens_recrutadores
-    WHERE date(data_envio) = date('now', 'localtime')
+    SELECT COUNT(*) as total FROM recruiter_messages
+    WHERE date(sent_at) = date('now', 'localtime')
   `).get() as { total: number };
   return row.total;
 }
 
-// ========== CACHE DE RESPOSTAS ==========
+// ========== ANSWER CACHE ==========
 
-export interface CacheResposta {
+export interface AnswerCache {
   id: number;
-  tipo_campo: string;
-  pergunta_sanitizada: string;
-  resposta: string;
-  vezes_usada: number;
+  field_type: string;
+  sanitized_question: string;
+  answer: string;
+  times_used: number;
 }
 
-export function sanitizarPergunta(texto: string): string {
-  return texto
+export function sanitizeQuestion(text: string): string {
+  return text
     .toLowerCase()
     .trim()
     .replace(/['"\\]/g, '')
@@ -267,32 +268,32 @@ export function sanitizarPergunta(texto: string): string {
     .replace(/,\s*$/, '');
 }
 
-export function buscarRespostaCache(pergunta: string, tipoCampo: string): CacheResposta | null {
-  const sanitizada = sanitizarPergunta(pergunta);
+export function findAnswerCache(question: string, fieldType: string): AnswerCache | null {
+  const sanitized = sanitizeQuestion(question);
 
-  // 1. Exact match (como o AIHawk)
-  const exata = db.prepare(
-    'SELECT * FROM cache_respostas WHERE pergunta_sanitizada = ? AND tipo_campo = ?',
-  ).get(sanitizada, tipoCampo) as CacheResposta | undefined;
+  // 1. Exact match
+  const exact = db.prepare(
+    'SELECT * FROM answer_cache WHERE sanitized_question = ? AND field_type = ?',
+  ).get(sanitized, fieldType) as AnswerCache | undefined;
 
-  if (exata) {
-    // Atualizar contador e data de uso
+  if (exact) {
+    // Update counter and use date
     db.prepare(
-      'UPDATE cache_respostas SET vezes_usada = vezes_usada + 1, data_ultimo_uso = datetime("now", "localtime") WHERE id = ?',
-    ).run(exata.id);
-    return exata;
+      'UPDATE answer_cache SET times_used = times_used + 1, last_used_at = datetime("now", "localtime") WHERE id = ?',
+    ).run(exact.id);
+    return exact;
   }
 
-  // 2. Substring match (para dropdowns/radios, como o AIHawk usa 'in')
-  if (tipoCampo === 'dropdown' || tipoCampo === 'radio') {
-    const todas = db.prepare(
-      'SELECT * FROM cache_respostas WHERE tipo_campo = ?',
-    ).all(tipoCampo) as CacheResposta[];
+  // 2. Substring match (for dropdowns/radios)
+  if (fieldType === 'dropdown' || fieldType === 'radio') {
+    const all = db.prepare(
+      'SELECT * FROM answer_cache WHERE field_type = ?',
+    ).all(fieldType) as AnswerCache[];
 
-    for (const item of todas) {
-      if (sanitizada.includes(item.pergunta_sanitizada) || item.pergunta_sanitizada.includes(sanitizada)) {
+    for (const item of all) {
+      if (sanitized.includes(item.sanitized_question) || item.sanitized_question.includes(sanitized)) {
         db.prepare(
-          'UPDATE cache_respostas SET vezes_usada = vezes_usada + 1, data_ultimo_uso = datetime("now", "localtime") WHERE id = ?',
+          'UPDATE answer_cache SET times_used = times_used + 1, last_used_at = datetime("now", "localtime") WHERE id = ?',
         ).run(item.id);
         return item;
       }
@@ -302,46 +303,46 @@ export function buscarRespostaCache(pergunta: string, tipoCampo: string): CacheR
   return null;
 }
 
-export function buscarCandidatasCache(pergunta: string, limite: number = 10): CacheResposta[] {
-  const sanitizada = sanitizarPergunta(pergunta);
-  // Busca perguntas que compartilham palavras-chave para matching semântico via LLM
-  const palavras = sanitizada.split(' ').filter(p => p.length > 3);
-  if (palavras.length === 0) return [];
+export function findCacheCandidates(question: string, limit: number = 10): AnswerCache[] {
+  const sanitized = sanitizeQuestion(question);
+  // Search for questions that share keywords for semantic matching via LLM
+  const words = sanitized.split(' ').filter(p => p.length > 3);
+  if (words.length === 0) return [];
 
-  const condicoes = palavras.map(() => 'pergunta_sanitizada LIKE ?').join(' OR ');
-  const params = palavras.map(p => `%${p}%`);
+  const conditions = words.map(() => 'sanitized_question LIKE ?').join(' OR ');
+  const params = words.map(p => `%${p}%`);
 
   return db.prepare(
-    `SELECT * FROM cache_respostas WHERE ${condicoes} ORDER BY vezes_usada DESC LIMIT ?`,
-  ).all(...params, limite) as CacheResposta[];
+    `SELECT * FROM answer_cache WHERE ${conditions} ORDER BY times_used DESC LIMIT ?`,
+  ).all(...params, limit) as AnswerCache[];
 }
 
-export function salvarRespostaCache(pergunta: string, tipoCampo: string, resposta: string): boolean {
-  const sanitizada = sanitizarPergunta(pergunta);
+export function saveAnswerCache(question: string, fieldType: string, answer: string): boolean {
+  const sanitized = sanitizeQuestion(question);
 
-  // Verificar se já existe
-  const existe = db.prepare(
-    'SELECT id FROM cache_respostas WHERE pergunta_sanitizada = ? AND tipo_campo = ?',
-  ).get(sanitizada, tipoCampo);
+  // Check if already exists
+  const exists = db.prepare(
+    'SELECT id FROM answer_cache WHERE sanitized_question = ? AND field_type = ?',
+  ).get(sanitized, fieldType);
 
-  if (existe) return false;
+  if (exists) return false;
 
   try {
     db.prepare(
-      'INSERT INTO cache_respostas (tipo_campo, pergunta_sanitizada, resposta) VALUES (?, ?, ?)',
-    ).run(tipoCampo, sanitizada, resposta);
+      'INSERT INTO answer_cache (field_type, sanitized_question, answer) VALUES (?, ?, ?)',
+    ).run(fieldType, sanitized, answer);
     return true;
   } catch {
     return false;
   }
 }
 
-export function contarCacheRespostas(): number {
-  const row = db.prepare('SELECT COUNT(*) as total FROM cache_respostas').get() as { total: number };
+export function countAnswerCache(): number {
+  const row = db.prepare('SELECT COUNT(*) as total FROM answer_cache').get() as { total: number };
   return row.total;
 }
 
-export function fecharBanco(): void {
+export function closeDatabase(): void {
   if (db) {
     db.close();
   }

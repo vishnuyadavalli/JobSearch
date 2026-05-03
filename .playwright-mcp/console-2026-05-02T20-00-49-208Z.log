@@ -1,0 +1,30 @@
+[ -414856ms] [WARNING] document.domain mutation is ignored because the surrounding agent cluster is origin-keyed. @ https://medium.com/@hc.sale/augment-code-ai-vs-cursor-ide-which-one-fits-your-needs-the-best-7b1008eb1643:41
+[ -413117ms] [ERROR] Not signed in with the identity provider. @ https://medium.com/@hc.sale/augment-code-ai-vs-cursor-ide-which-one-fits-your-needs-the-best-7b1008eb1643:0
+[ -414514ms] [LOG] 
+    :#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*:
+   :#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+
+  #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+
+  %@@@@@@@@@#-:::::::%@@@@@@@@@@@@@@-::::::=#@@@@@@@@@+
+  %@@@@@@@@@@@:.    .:@@@@@@@@@@@@@+..    -@@@@@@@@@@@+
+  %@@@@@@@@@@@:...   .-@@@@@@@@@@@#.-.    =@@@@@@@@@@@+
+  %@@@@@@@@@@@:=-..   .*@@@@@@@@@@:=+.    =@@@@@@@@@@%+
+  %@@@@@@@@@@@:=@:..   .%@@@@@@@@::@+.    =@@@@@@*:.:-:
+  %@@@@@@@@@@@:=@@..    .@@@@@@@=.@@*.    =@@@@=...%@@+
+  %@@@@@@@@@@@:=@@#..   .:@@@@@*.%@@*.    =@@@:...*@@@+
+  %@@@@@@@@@@@:=@@@+.    .=@@@%.*@@@*.    =@@=....@@@@+
+  %@@@@@@@@@@@:=@@@@-..   .*@@:=@@@@*.   .=@@.. ..++++-
+  %@@@@@@@@@@@:=@@@@@:..   .%-:@@@@@*.   .=@#.   -@@@@+
+  %@@@@@@@@@@@:=@@@@@%..     .@@@@@@*.   .=@#.. ..%@@@+
+  %@@@@@@@@@@@:=@@@@@@*..   .%@@@@@@*.   .=@@:.  .:@@@+
+  %@@@@@@@@@@@:=@@@@@@@=.. .*@@@@@@@*.   .=@@+... ..+@+
+  %@@@@@@@@@@@:=@@@@@@@@:..-@@@@@@@@*.   .=@@@=..   ...
+  %@@@@@@@@@@#.:%@@@@@@@@.:@@@@@@@@@-.....:%@@@*:.... 
+  %@@@@@@@@@*****#@@@@@@@%@@@@@@@@#+++++++++*@@@@%+-:::
+  #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+
+  *@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@=
+     :#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*:
+ @ :57
+[ -414513ms] [LOG] We're hiring! https://medium.com/jobs-at-medium/work-at-medium-959d1a85284e @ :57
+[ -413129ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ :57
+[ -412508ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason @ :57
+[ -404481ms] [LOG] Download the Apollo DevTools for a better development experience: %s https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm @ :57

@@ -1,0 +1,316 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "Accessibility Links" [ref=e3]:
+      - link "Skip to Main Content" [ref=e4] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Accessibility Feedback" [ref=e5] [cursor=pointer]:
+        - /url: mailto:accessibility@ziprecruiter.com
+    - banner [ref=e7]:
+      - generic [ref=e9]:
+        - link "ZipRecruiter Homepage" [ref=e11] [cursor=pointer]:
+          - /url: /
+          - img "ZipRecruiter" [ref=e12]
+        - navigation [ref=e13]:
+          - button "Dropdown Menu" [ref=e15] [cursor=pointer]:
+            - paragraph [ref=e16]: Job Seekers
+            - img [ref=e17]
+          - button "Dropdown Menu" [ref=e20] [cursor=pointer]:
+            - paragraph [ref=e21]: Small & Medium Business
+            - img [ref=e22]
+          - button "Dropdown Menu" [ref=e25] [cursor=pointer]:
+            - paragraph [ref=e26]: Enterprise Business
+            - img [ref=e27]
+        - generic [ref=e29]:
+          - link "Post a Job" [ref=e30] [cursor=pointer]:
+            - /url: /post-a-job#intsrc=zr.fe.header_logged_out_homepage
+            - paragraph [ref=e31]: Post a Job
+          - link "Log In" [ref=e32] [cursor=pointer]:
+            - /url: /authn/login#intsrc=zr.fe.header_logged_out_homepage
+            - paragraph [ref=e33]: Log In
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - paragraph [ref=e37]: Be Seen First
+          - paragraph [ref=e38]: Tell the employer why you're interested and jump to the top of the candidate list.
+        - generic [ref=e39]:
+          - button "Continue with Email" [ref=e40] [cursor=pointer]:
+            - paragraph [ref=e41]: Continue with Email
+          - generic [ref=e45]:
+            - button "Continue with Google. Opens in new tab" [ref=e47] [cursor=pointer]:
+              - generic [ref=e49]:
+                - img [ref=e51]
+                - generic [ref=e58]: Continue with Google
+            - iframe
+          - paragraph [ref=e60]:
+            - text: By clicking "Continue", I agree to the ZipRecruiter
+            - link "Global Terms of Use Agreement" [ref=e61] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/terms
+            - text: and acknowledge I have read the
+            - link "Privacy Policy" [ref=e62] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/privacy
+            - text: and agree to receive email job alerts.
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]: Nearly 2x more likely to talk to the employer
+          - generic [ref=e68]: "*"
+        - img "Be Seen First Hero Image" [ref=e69]
+    - generic [ref=e70]:
+      - generic [ref=e72]:
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - img [ref=e77]
+            - combobox [ref=e80]
+          - listbox
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - img [ref=e85]
+            - combobox [ref=e88]: Celina, TX
+          - listbox
+        - button "Search Jobs" [ref=e89] [cursor=pointer]:
+          - paragraph [ref=e90]: Search Jobs
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - generic [ref=e93]: ZipRecruiter is rated 5 stars out of 5
+          - generic [ref=e94]:
+            - img "Five Star Review Icon" [ref=e96]
+            - img "Five Star Review Icon" [ref=e99]
+            - img "Five Star Review Icon" [ref=e102]
+            - img "Five Star Review Icon" [ref=e105]
+            - img "Five Star Review Icon" [ref=e108]
+          - paragraph [ref=e110]:
+            - text: "Rated #1 job site in the U.S."
+            - generic [ref=e113]: "*"
+        - paragraph [ref=e115]: Applying is easy. Hearing back isn’t. At ZipRecruiter, we’ve tackled that problem head-on. Now, with Be Seen First, you can jump to the top of the candidate list - nearly doubling your chances of talking to the employer.
+      - generic [ref=e116]:
+        - paragraph [ref=e117]: Be Seen First - how it works
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - img "Look for the purple badge" [ref=e120]
+            - generic [ref=e121]:
+              - generic [ref=e123]: "1"
+              - generic [ref=e124]:
+                - paragraph [ref=e125]: Look for the purple badge
+                - paragraph [ref=e126]: These jobs let you add a short note to your application.
+          - generic [ref=e127]:
+            - img "Show you're interested" [ref=e128]
+            - generic [ref=e129]:
+              - generic [ref=e131]: "2"
+              - generic [ref=e132]:
+                - paragraph [ref=e133]: Show you're interested
+                - paragraph [ref=e134]: After you apply, tell the employer why you're interested.
+          - generic [ref=e135]:
+            - img "Jump to the top" [ref=e136]
+            - generic [ref=e137]:
+              - generic [ref=e139]: "3"
+              - generic [ref=e140]:
+                - paragraph [ref=e141]: Jump to the top
+                - paragraph [ref=e142]: Your application will stand out and be seen first.
+      - generic [ref=e143]:
+        - paragraph [ref=e145]: Make your application impossible to miss
+        - img "Make your application impossible to miss" [ref=e146]
+      - generic [ref=e147]:
+        - paragraph [ref=e148]: Testimonials
+        - generic [ref=e149]:
+          - generic [ref=e150]:
+            - generic [ref=e151]:
+              - img "Colin D." [ref=e153]
+              - generic [ref=e154]:
+                - paragraph [ref=e155]: Colin D.
+                - paragraph [ref=e156]: Cyber Security Analyst
+            - paragraph [ref=e157]: “Competition-wise, it's meaningful because I'm standing out from the crowd.”
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - img "Julia H." [ref=e161]
+              - generic [ref=e162]:
+                - paragraph [ref=e163]: Julia H.
+                - paragraph [ref=e164]: Operations Leader
+            - paragraph [ref=e165]: “It allowed me to present skills I can't really speak to in my resume to set myself apart.”
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - img "Andre J." [ref=e169]
+              - generic [ref=e170]:
+                - paragraph [ref=e171]: Andre J.
+                - paragraph [ref=e172]: Customer Service
+            - paragraph [ref=e173]: “Being able to stand out made a pretty big difference when it came to getting a position.”
+      - generic [ref=e174]:
+        - paragraph [ref=e175]: Ready to be seen first?
+        - button "Get Started" [ref=e177] [cursor=pointer]:
+          - paragraph [ref=e178]: Get Started
+    - generic [ref=e182]:
+      - navigation "desktop-sections" [ref=e183]:
+        - generic [ref=e184]:
+          - generic [ref=e185]:
+            - generic [ref=e186]: Job Seekers
+            - list [ref=e187]:
+              - listitem [ref=e188]:
+                - link "Search Jobs" [ref=e189] [cursor=pointer]:
+                  - /url: /Search-Jobs-Near-Me#intsrc=zr.fe.footer_light
+              - listitem [ref=e190]:
+                - link "Browse Jobs" [ref=e191] [cursor=pointer]:
+                  - /url: /browse#intsrc=zr.fe.footer_light
+              - listitem [ref=e192]:
+                - link "Search Salaries" [ref=e193] [cursor=pointer]:
+                  - /url: /Salaries#intsrc=zr.fe.footer_light
+              - listitem [ref=e194]:
+                - link "Who is Phil?" [ref=e195] [cursor=pointer]:
+                  - /url: /who-is-phil#intsrc=zr.fe.footer_light
+              - listitem [ref=e196]:
+                - link "Job Seeker Reviews" [ref=e197] [cursor=pointer]:
+                  - /url: /job-seeker-reviews#intsrc=zr.fe.footer_light
+              - listitem [ref=e198]:
+                - link "Mobile Apps" [ref=e199] [cursor=pointer]:
+                  - /url: /mobile#intsrc=zr.fe.footer_light
+              - listitem [ref=e200]:
+                - link "Trust and Safety" [ref=e201] [cursor=pointer]:
+                  - /url: /trust/awareness#intsrc=zr.fe.footer_light
+              - listitem [ref=e202]:
+                - link "Create Free Account" [ref=e203] [cursor=pointer]:
+                  - /url: /authn/login?onboarding_method=fe.footer_seo.jobseeker_link#intsrc=zr.fe.footer_light
+              - listitem [ref=e204]:
+                - link "Job Seeker Support" [ref=e205] [cursor=pointer]:
+                  - /url: https://support.ziprecruiter.com/candidate#intsrc=zr.fe.footer_light
+          - generic [ref=e206]:
+            - generic [ref=e207]: Small & Medium Businesses
+            - list [ref=e208]:
+              - listitem [ref=e209]:
+                - link "Post a Job" [ref=e210] [cursor=pointer]:
+                  - /url: /post-a-job#intsrc=zr.fe.footer_light
+              - listitem [ref=e211]:
+                - link "Search Resumes" [ref=e212] [cursor=pointer]:
+                  - /url: /resume-database#intsrc=zr.fe.footer_light
+              - listitem [ref=e213]:
+                - link "How it Works" [ref=e214] [cursor=pointer]:
+                  - /url: /how-it-works#intsrc=zr.fe.footer_light
+              - listitem [ref=e215]:
+                - link "Plans" [ref=e216] [cursor=pointer]:
+                  - /url: /plans#intsrc=zr.fe.footer_light
+              - listitem [ref=e217]:
+                - link "Job Sites" [ref=e218] [cursor=pointer]:
+                  - /url: /job-sites#intsrc=zr.fe.footer_light
+              - listitem [ref=e219]:
+                - link "Employer Reviews" [ref=e220] [cursor=pointer]:
+                  - /url: /employer-reviews#intsrc=zr.fe.footer_light
+              - listitem [ref=e221]:
+                - link "New Account Help" [ref=e222] [cursor=pointer]:
+                  - /url: /sales#intsrc=zr.fe.footer_light
+              - listitem [ref=e223]:
+                - link "Employer Support" [ref=e224] [cursor=pointer]:
+                  - /url: /contact#intsrc=zr.fe.footer_light
+          - generic [ref=e225]:
+            - generic [ref=e226]: Enterprise Businesses
+            - list [ref=e227]:
+              - listitem [ref=e228]:
+                - link "Enterprise Overview" [ref=e229] [cursor=pointer]:
+                  - /url: /enterprise#intsrc=zr.fe.footer_light
+              - listitem [ref=e230]:
+                - link "Resume Database" [ref=e231] [cursor=pointer]:
+                  - /url: /resume-database#intsrc=zr.fe.footer_light
+              - listitem [ref=e232]:
+                - link "How it Works" [ref=e233] [cursor=pointer]:
+                  - /url: /enterprise_how_it_works#intsrc=zr.fe.footer_light
+              - listitem [ref=e234]:
+                - link "Customer Stories" [ref=e235] [cursor=pointer]:
+                  - /url: /enterprise-customer-stories#intsrc=zr.fe.footer_light
+              - listitem [ref=e236]:
+                - link "FAQs" [ref=e237] [cursor=pointer]:
+                  - /url: /enterprise_faq#intsrc=zr.fe.footer_light
+              - listitem [ref=e238]:
+                - link "Request a Consultation" [ref=e239] [cursor=pointer]:
+                  - /url: /enterprise_contactus#intsrc=zr.fe.footer_light
+          - generic [ref=e240]:
+            - generic [ref=e241]: Partner with Us
+            - list [ref=e242]:
+              - listitem [ref=e243]:
+                - link "Job Board Software" [ref=e244] [cursor=pointer]:
+                  - /url: /jobboard.io
+              - listitem [ref=e245]:
+                - link "ATS Integrations" [ref=e246] [cursor=pointer]:
+                  - /url: /ats-partners
+          - generic [ref=e247]:
+            - generic [ref=e248]: Company
+            - list [ref=e249]:
+              - listitem [ref=e250]:
+                - link "About Us" [ref=e251] [cursor=pointer]:
+                  - /url: /about#intsrc=zr.fe.footer_light
+              - listitem [ref=e252]:
+                - link "Careers" [ref=e253] [cursor=pointer]:
+                  - /url: /careers#intsrc=zr.fe.footer_light
+              - listitem [ref=e254]:
+                - link "Investors" [ref=e255] [cursor=pointer]:
+                  - /url: https://www.ziprecruiter-investors.com/
+              - listitem [ref=e256]:
+                - link "Blog" [ref=e257] [cursor=pointer]:
+                  - /url: /blog#intsrc=zr.fe.footer_light
+              - listitem [ref=e258]:
+                - link "Press" [ref=e259] [cursor=pointer]:
+                  - /url: /press#intsrc=zr.fe.footer_light
+              - listitem [ref=e260]:
+                - link "Engineering" [ref=e261] [cursor=pointer]:
+                  - /url: /careers/engineering#intsrc=zr.fe.footer_light
+              - listitem [ref=e262]:
+                - link "ZipRecruiter.org" [ref=e263] [cursor=pointer]:
+                  - /url: https://www.ziprecruiter.org
+              - listitem [ref=e264]:
+                - link "ZipRecruiter UK" [ref=e265] [cursor=pointer]:
+                  - /url: https://www.ziprecruiter.co.uk
+      - navigation [ref=e266]:
+        - list [ref=e267]:
+          - listitem [ref=e268]:
+            - link "Follow ZipRecruiter on Facebook" [ref=e269] [cursor=pointer]:
+              - /url: https://www.facebook.com/ZipRecruiter
+              - img "Facebook" [ref=e270]
+          - listitem [ref=e272]:
+            - link "Follow ZipRecruiter on Twitter" [ref=e273] [cursor=pointer]:
+              - /url: https://twitter.com/ziprecruiter/
+              - img "Twitter" [ref=e274]
+          - listitem [ref=e276]:
+            - link "Follow ZipRecruiter on LinkedIn" [ref=e277] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/ziprecruiter/
+              - img "Linkedin" [ref=e278]
+          - listitem [ref=e280]:
+            - link "Follow ZipRecruiter on Instagram" [ref=e281] [cursor=pointer]:
+              - /url: https://www.instagram.com/ziprecruiter/
+              - img "Instagram" [ref=e282]
+        - link "Logos provided by Clearbit" [ref=e290] [cursor=pointer]:
+          - /url: https://clearbit.com
+        - paragraph [ref=e292]:
+          - text: "Your privacy is our priority. Learn more:"
+          - link "Your Privacy Choices" [ref=e293] [cursor=pointer]:
+            - /url: /ccpa-opt-out
+            - text: Your Privacy Choices
+            - img [ref=e294]
+        - list [ref=e296]:
+          - listitem [ref=e297]:
+            - link "Read more about Ziprecruiter's Privacy Policy" [ref=e298] [cursor=pointer]:
+              - /url: /privacy
+              - text: Privacy Policy
+          - listitem [ref=e299]:
+            - link "Read about California Privacy Notice" [ref=e300] [cursor=pointer]:
+              - /url: /california-privacy-notice
+              - text: California Privacy Notice
+          - listitem [ref=e301]:
+            - link "Read more about Ziprecruiter's Terms of Use" [ref=e302] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/terms
+              - text: Terms of Use
+          - listitem [ref=e303]:
+            - link "Read more about Ziprecruiter's Cookie Policy" [ref=e304] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/cookie_policy
+              - text: Cookie Policy
+          - listitem [ref=e305]:
+            - link "Read more about Ziprecruiter's Job Posting Rules" [ref=e306] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/job-rules
+              - text: Job Posting Rules
+          - listitem [ref=e307]:
+            - link "Read more about Ziprecruiter's Attribution Notices" [ref=e308] [cursor=pointer]:
+              - /url: /notices
+              - text: Attribution Notices
+          - listitem [ref=e309]:
+            - link "Read more about Ziprecruiter's Corporate Responsibility" [ref=e310] [cursor=pointer]:
+              - /url: /corporate-responsibility
+              - text: Corporate Responsibility
+          - listitem [ref=e311]:
+            - link "Read more about Ziprecruiter Security and Compliance" [ref=e312] [cursor=pointer]:
+              - /url: https://www.ziprecruiter.global/en/security
+              - text: Security and Compliance
+        - paragraph [ref=e313]: ZipRecruiter, Inc. © 2026 All Rights Reserved Worldwide
+  - alert [ref=e314]

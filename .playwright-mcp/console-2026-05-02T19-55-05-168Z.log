@@ -1,0 +1,22 @@
+[     846ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://employability-portal.gupy.io/api/autocomplete/Salesforce%20Administrator:0
+[     848ms] [ERROR] Error: Request failed with status code 404
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[    1075ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/authentication/candidate/account/current?q=0.5283195718503613:0
+[    1077ms] [ERROR] Error: Request failed with status code 401
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[    1740ms] [WARNING] Datadog Browser SDK: No storage available for session. We will not send any data. @ :57
+[  108414ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://employability-portal.gupy.io/api/autocomplete/Salesforce%20Administrator:0
+[  108415ms] [ERROR] Error: Request failed with status code 404
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[  108416ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/authentication/candidate/account/current?q=0.10326139782436772:0
+[  108417ms] [ERROR] Error: Request failed with status code 401
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[  108712ms] [WARNING] Datadog Browser SDK: No storage available for session. We will not send any data. @ :57

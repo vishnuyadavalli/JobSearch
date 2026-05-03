@@ -1,0 +1,907 @@
+- generic [ref=e2]:
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - navigation "Primary" [ref=e5]:
+      - link "LinkedIn" [ref=e6] [cursor=pointer]:
+        - /url: /?trk=public_jobs_nav-header-logo
+        - generic [ref=e7]: LinkedIn
+        - img [ref=e9]
+      - generic [ref=e20]:
+        - button "Jobs" [ref=e22] [cursor=pointer]:
+          - generic [ref=e23]: Jobs
+          - generic:
+            - img
+        - tabpanel "Jobs" [ref=e24]:
+          - search [ref=e25]:
+            - generic [ref=e26]:
+              - combobox "Search job titles or companies" [ref=e27]: Salesforce
+              - button "Clear text" [ref=e28] [cursor=pointer]:
+                - generic [ref=e29]: Clear text
+                - img [ref=e31]
+            - generic [ref=e35]:
+              - combobox "Location" [ref=e36]: United States
+              - button "Clear text" [ref=e37] [cursor=pointer]:
+                - generic [ref=e38]: Clear text
+                - img [ref=e40]
+            - button "Search" [ref=e44] [cursor=pointer]:
+              - img [ref=e46]
+        - status [ref=e48]
+      - generic [ref=e49]:
+        - link "Sign in" [ref=e50] [cursor=pointer]:
+          - /url: https://www.linkedin.com/login?emailAddress=&fromSignIn=&fromSignIn=true&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fsearch%2F%3Fkeywords%3DSalesforce%26location%3DUnited%2520States%26f_WT%3D2&trk=public_jobs_nav-header-signin
+        - link "Join now" [ref=e51] [cursor=pointer]:
+          - /url: https://www.linkedin.com/signup/cold-join?source=jobs_registration&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fsearch%2F%3Fkeywords%3DSalesforce%26location%3DUnited%2520States%26f_WT%3D2&trk=public_jobs_nav-header-join
+  - generic [ref=e55]:
+    - list [ref=e57]:
+      - listitem [ref=e58]:
+        - button "Date posted filter. Any time filter is currently applied. Clicking this button displays all Date posted filter options." [ref=e61] [cursor=pointer]:
+          - text: Any time
+          - img [ref=e63]
+      - listitem [ref=e65]:
+        - button "Remote filter. Remote filter is currently applied. Clicking this button displays all Remote filter options." [ref=e68] [cursor=pointer]:
+          - text: Remote
+          - img [ref=e70]
+      - listitem [ref=e72]:
+        - button "Company filter. Clicking this button displays all Company filter options." [ref=e75] [cursor=pointer]:
+          - text: Company
+          - img [ref=e77]
+      - listitem [ref=e79]:
+        - button "Job type filter. Clicking this button displays all Job type filter options." [ref=e82] [cursor=pointer]:
+          - text: Job type
+          - img [ref=e84]
+      - listitem [ref=e86]:
+        - button "Experience level filter. Clicking this button displays all Experience level filter options." [ref=e89] [cursor=pointer]:
+          - text: Experience level
+          - img [ref=e91]
+      - listitem [ref=e93]:
+        - button "Location filter. Clicking this button displays all Location filter options." [ref=e96] [cursor=pointer]:
+          - text: Location
+          - img [ref=e98]
+      - listitem [ref=e100]:
+        - button "Salary filter. Clicking this button displays all Salary filter options." [ref=e103] [cursor=pointer]:
+          - text: Salary
+          - img [ref=e105]
+    - button "Reset filters" [ref=e108] [cursor=pointer]: Reset
+  - main [ref=e110]:
+    - generic [ref=e112]:
+      - img [ref=e114]
+      - generic [ref=e117]:
+        - paragraph [ref=e118]:
+          - text: Get notified about new Salesforce jobs in
+          - strong [ref=e119]: United States
+          - text: .
+        - link "Sign in to create job alert" [ref=e120] [cursor=pointer]:
+          - /url: https://www.linkedin.com/login?emailAddress=&fromSignIn=&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fsearch%2F%3Fkeywords%3DSalesforce%26location%3DUnited%2520States%26f_WT%3D2&trk=public_jobs_job-alert-guest-redirect-cta
+    - heading "35,000+ Salesforce Jobs in United States" [level=1] [ref=e122]
+    - list [ref=e124]:
+      - listitem [ref=e125]:
+        - generic [ref=e126]:
+          - link "Salesforce Consultant (LSAP)" [ref=e127] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-consultant-lsap-at-litify-4402168811?position=1&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=BJPCRIzXuHcu0BidFhdgYQ%3D%3D
+            - generic [ref=e128]: Salesforce Consultant (LSAP)
+          - img [ref=e130]
+          - generic [ref=e131]:
+            - heading "Salesforce Consultant (LSAP)" [level=3] [ref=e132]
+            - heading "Litify" [level=4] [ref=e133]:
+              - link "Litify" [ref=e134] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/litify?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e135]:
+              - generic [ref=e136]: New York, NY
+              - generic [ref=e139]: Be an early applicant
+              - time [ref=e140]: 1 month ago
+      - listitem [ref=e141]:
+        - generic [ref=e142]:
+          - link "Salesforce Developer" [ref=e143] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-archesys-inc-4409195708?position=2&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=rEk40o8zlKg6W3pOdvPd3g%3D%3D
+            - generic [ref=e144]: Salesforce Developer
+          - img [ref=e146]
+          - generic [ref=e147]:
+            - heading "Salesforce Developer" [level=3] [ref=e148]
+            - heading "ArcheSys Inc" [level=4] [ref=e149]:
+              - link "ArcheSys Inc" [ref=e150] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/archesys-inc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e151]:
+              - generic [ref=e152]: Towson, MD
+              - time [ref=e153]: 2 days ago
+      - listitem [ref=e154]:
+        - generic [ref=e155]:
+          - link "Urgent Need! Salesforce Administrator" [ref=e156] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/urgent-need%21-salesforce-administrator-at-vinsys-information-technology-inc-4386939726?position=3&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=ZN3mRqW0hh1shpNSnzd9Ug%3D%3D
+            - generic [ref=e157]: Urgent Need! Salesforce Administrator
+          - img [ref=e159]
+          - generic [ref=e160]:
+            - heading "Urgent Need! Salesforce Administrator" [level=3] [ref=e161]
+            - heading "Vinsys Information Technology Inc" [level=4] [ref=e162]:
+              - link "Vinsys Information Technology Inc" [ref=e163] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/vinsys-information-technology-inc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e164]:
+              - generic [ref=e165]: United States
+              - generic [ref=e168]: Be an early applicant
+              - time [ref=e169]: 1 month ago
+      - listitem [ref=e170]:
+        - generic [ref=e171]:
+          - link "Salesforce Developer" [ref=e172] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-bridgenext-4407040703?position=4&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=sg%2FBt0WP018fCWGRUUUGuA%3D%3D
+            - generic [ref=e173]: Salesforce Developer
+          - img [ref=e175]
+          - generic [ref=e176]:
+            - heading "Salesforce Developer" [level=3] [ref=e177]
+            - heading "Bridgenext" [level=4] [ref=e178]:
+              - link "Bridgenext" [ref=e179] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/bridgenext?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e180]:
+              - generic [ref=e181]: Jacksonville, FL
+              - time [ref=e182]: 4 days ago
+      - listitem [ref=e183]:
+        - generic [ref=e184]:
+          - link "Salesforce Apex Developer" [ref=e185] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-apex-developer-at-planit-group-llc-4312946435?position=5&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=PgSZq9GefWhcLJmMs84Uuw%3D%3D
+            - generic [ref=e186]: Salesforce Apex Developer
+          - img [ref=e188]
+          - generic [ref=e189]:
+            - heading "Salesforce Apex Developer" [level=3] [ref=e190]
+            - heading "PlanIT Group, LLC" [level=4] [ref=e191]:
+              - link "PlanIT Group, LLC" [ref=e192] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/planit-group-llc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e193]:
+              - generic [ref=e194]: Durham, NC
+              - time [ref=e195]: 6 months ago
+      - listitem [ref=e196]:
+        - generic [ref=e197]:
+          - link "Salesforce Engineer" [ref=e198] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-engineer-at-saransh-inc-4338355427?position=6&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=SkBqRSRzVIW4vo3DoP98fQ%3D%3D
+            - generic [ref=e199]: Salesforce Engineer
+          - generic [ref=e201]:
+            - heading "Salesforce Engineer" [level=3] [ref=e202]
+            - heading "Saransh Inc" [level=4] [ref=e203]:
+              - link "Saransh Inc" [ref=e204] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/saransh-inc-usa?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e205]:
+              - generic [ref=e206]: United States
+              - generic [ref=e209]: Be an early applicant
+              - time [ref=e210]: 5 months ago
+      - listitem [ref=e211]:
+        - generic [ref=e212]:
+          - link "Salesforce Consultant (LSAP)" [ref=e213] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-consultant-lsap-at-litify-4402163946?position=7&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=zKG5OYo%2B%2BrRsP4%2F4XnD%2BTg%3D%3D
+            - generic [ref=e214]: Salesforce Consultant (LSAP)
+          - generic [ref=e216]:
+            - heading "Salesforce Consultant (LSAP)" [level=3] [ref=e217]
+            - heading "Litify" [level=4] [ref=e218]:
+              - link "Litify" [ref=e219] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/litify?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e220]:
+              - generic [ref=e221]: United States
+              - generic [ref=e224]: Be an early applicant
+              - time [ref=e225]: 1 month ago
+      - listitem [ref=e226]:
+        - generic [ref=e227]:
+          - link "Salesforce Administrator I" [ref=e228] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-administrator-i-at-black-hills-federal-credit-union-4406236708?position=8&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=i2%2FoVMmEmluuU0%2FWqL3bww%3D%3D
+            - generic [ref=e229]: Salesforce Administrator I
+          - generic [ref=e231]:
+            - heading "Salesforce Administrator I" [level=3] [ref=e232]
+            - heading "Black Hills Federal Credit Union" [level=4] [ref=e233]:
+              - link "Black Hills Federal Credit Union" [ref=e234] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/black-hills-federal-credit-union?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e235]:
+              - generic [ref=e236]: Rapid City, SD
+              - time [ref=e237]: 6 days ago
+      - listitem [ref=e238]:
+        - link "Salesforce Developer CloudPaths Technologies United States 6 days ago" [ref=e239] [cursor=pointer]:
+          - /url: https://www.linkedin.com/jobs/view/salesforce-developer-4406214382?position=9&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=6u1giyrVa5%2FanEecsECP4g%3D%3D&trk=public_jobs_jserp-result_search-card
+          - generic [ref=e241]:
+            - heading "Salesforce Developer" [level=3] [ref=e242]
+            - heading "CloudPaths Technologies" [level=4] [ref=e243]
+            - generic [ref=e244]:
+              - generic [ref=e245]: United States
+              - time [ref=e246]: 6 days ago
+      - listitem [ref=e247]:
+        - generic [ref=e248]:
+          - link "Salesforce Developer" [ref=e249] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-hirewell-4407918862?position=10&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=sJRZWTQ8tadYe61cKQftww%3D%3D
+            - generic [ref=e250]: Salesforce Developer
+          - generic [ref=e252]:
+            - heading "Salesforce Developer" [level=3] [ref=e253]
+            - heading "Hirewell" [level=4] [ref=e254]:
+              - link "Hirewell" [ref=e255] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/hirewell?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e256]:
+              - generic [ref=e257]: United States
+              - time [ref=e258]: 2 days ago
+      - listitem [ref=e259]:
+        - generic [ref=e260]:
+          - link "Salesforce Administrator" [ref=e261] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-administrator-at-e3n-4378090201?position=11&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=DAgFKoVgCyhwLpIHFEKiPA%3D%3D
+            - generic [ref=e262]: Salesforce Administrator
+          - generic [ref=e264]:
+            - heading "Salesforce Administrator" [level=3] [ref=e265]
+            - heading "E3n" [level=4] [ref=e266]:
+              - link "E3n" [ref=e267] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/e3norg?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e268]:
+              - generic [ref=e269]: United States
+              - time [ref=e270]: 2 months ago
+      - listitem [ref=e271]:
+        - generic [ref=e272]:
+          - link "Salesforce Administrator" [ref=e273] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-administrator-at-great-day-improvements-4385778297?position=12&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=9IRcrr0GEWOD%2BKa7ZPJcZA%3D%3D
+            - generic [ref=e274]: Salesforce Administrator
+          - generic [ref=e276]:
+            - heading "Salesforce Administrator" [level=3] [ref=e277]
+            - heading "Great Day Improvements" [level=4] [ref=e278]:
+              - link "Great Day Improvements" [ref=e279] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/great-day-improvements?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e280]:
+              - generic [ref=e281]: Twinsburg, OH
+              - time [ref=e282]: 1 month ago
+      - listitem [ref=e283]:
+        - generic [ref=e284]:
+          - link "Client Support Specialist" [ref=e285] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/client-support-specialist-at-snappt-4407041995?position=13&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=rOO05HtPDZE8DthS66Yi2w%3D%3D
+            - generic [ref=e286]: Client Support Specialist
+          - generic [ref=e288]:
+            - heading "Client Support Specialist" [level=3] [ref=e289]
+            - heading "Snappt" [level=4] [ref=e290]:
+              - link "Snappt" [ref=e291] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/snapptinc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e292]:
+              - generic [ref=e293]: United States
+              - generic [ref=e296]: Medical insurance +5 benefits
+              - time [ref=e297]: 4 days ago
+      - listitem [ref=e298]:
+        - generic [ref=e299]:
+          - link "Salesforce Administrator" [ref=e300] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-administrator-at-joblet-ai-4409158347?position=14&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=F9dRTLkirp3TjuIjuHE%2B9w%3D%3D
+            - generic [ref=e301]: Salesforce Administrator
+          - generic [ref=e303]:
+            - heading "Salesforce Administrator" [level=3] [ref=e304]
+            - heading "Joblet-AI" [level=4] [ref=e305]:
+              - link "Joblet-AI" [ref=e306] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/joblet-ai?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e307]:
+              - generic [ref=e308]: United States
+              - time [ref=e309]: 2 days ago
+      - listitem [ref=e310]:
+        - generic [ref=e311]:
+          - link "Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) -@ REMOTE" [ref=e312] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-senior-engineer-salesforce-niche-industry-clouds-%40-remote-at-sidram-technologies-4341053784?position=15&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=3tnWqKiVaXQXYP72JUMWIA%3D%3D
+            - generic [ref=e313]: Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) -@ REMOTE
+          - generic [ref=e315]:
+            - heading "Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) -@ REMOTE" [level=3] [ref=e316]
+            - heading "SIDRAM TECHNOLOGIES" [level=4] [ref=e317]:
+              - link "SIDRAM TECHNOLOGIES" [ref=e318] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sidram-tech?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e319]:
+              - generic [ref=e320]: United States
+              - generic [ref=e323]: Be an early applicant
+              - time [ref=e324]: 5 months ago
+      - listitem [ref=e325]:
+        - generic [ref=e326]:
+          - link "Salesforce & Certinia Developer" [ref=e327] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-certinia-developer-at-naylor-association-solutions-naylor-llc-4404242068?position=16&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=n3AB6CXR0b6FFYC1rJX1XQ%3D%3D
+            - generic [ref=e328]: Salesforce & Certinia Developer
+          - generic [ref=e330]:
+            - heading "Salesforce & Certinia Developer" [level=3] [ref=e331]
+            - heading "Naylor Association Solutions (Naylor, LLC)" [level=4] [ref=e332]:
+              - link "Naylor Association Solutions (Naylor, LLC)" [ref=e333] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/naylor-association-solutions?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e334]:
+              - generic [ref=e335]: United States
+              - time [ref=e336]: 1 week ago
+      - listitem [ref=e337]:
+        - generic [ref=e338]:
+          - link "1-20- Salesforce Developer" [ref=e339] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/1-20-salesforce-developer-at-focused-hr-solutions-3945826829?position=17&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=HaKAsXlq6OFmMmgfs5BR8Q%3D%3D
+            - generic [ref=e340]: 1-20- Salesforce Developer
+          - generic [ref=e342]:
+            - heading "1-20- Salesforce Developer" [level=3] [ref=e343]
+            - heading "Focused HR Solutions" [level=4] [ref=e344]:
+              - link "Focused HR Solutions" [ref=e345] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/focused-hrsolutions?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e346]:
+              - generic [ref=e347]: Concord, NH
+              - time [ref=e348]: 1 year ago
+      - listitem [ref=e349]:
+        - generic [ref=e350]:
+          - link "Salesforce Specialist - Remote(USA)" [ref=e351] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-specialist-remote-usa-at-kumon-north-america-inc-4402808181?position=18&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=T3%2Bf8bg0HHpbJBFg%2F7fdUA%3D%3D
+            - generic [ref=e352]: Salesforce Specialist - Remote(USA)
+          - generic [ref=e354]:
+            - heading "Salesforce Specialist - Remote(USA)" [level=3] [ref=e355]
+            - heading "Kumon North America, Inc." [level=4] [ref=e356]:
+              - link "Kumon North America, Inc." [ref=e357] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/kumon?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e358]:
+              - generic [ref=e359]: United States
+              - generic [ref=e362]: Medical insurance +5 benefits
+              - time [ref=e363]: 1 week ago
+      - listitem [ref=e364]:
+        - generic [ref=e365]:
+          - link "Salesforce Engineer" [ref=e366] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-engineer-at-phoenixteam-4395343217?position=19&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=3awIQFxlVWdpilev651t1A%3D%3D
+            - generic [ref=e367]: Salesforce Engineer
+          - generic [ref=e369]:
+            - heading "Salesforce Engineer" [level=3] [ref=e370]
+            - heading "PhoenixTeam" [level=4] [ref=e371]:
+              - link "PhoenixTeam" [ref=e372] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/phoenixoutcomes?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e373]:
+              - generic [ref=e374]: United States
+              - time [ref=e375]: 1 month ago
+      - listitem [ref=e376]:
+        - generic [ref=e377]:
+          - link "Salesforce Lead/Business Analyst" [ref=e378] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-lead-business-analyst-at-largeton-group-4393587073?position=20&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=RW9pitzbRCBR%2FfUPcLo8Zg%3D%3D
+            - generic [ref=e379]: Salesforce Lead/Business Analyst
+          - generic [ref=e381]:
+            - heading "Salesforce Lead/Business Analyst" [level=3] [ref=e382]
+            - heading "Largeton Group" [level=4] [ref=e383]:
+              - link "Largeton Group" [ref=e384] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/largeton-inc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e385]:
+              - generic [ref=e386]: United States
+              - generic [ref=e389]: Be an early applicant
+              - time [ref=e390]: 1 month ago
+      - listitem [ref=e391]:
+        - generic [ref=e392]:
+          - link "Senior Salesforce Apex Developer" [ref=e393] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/senior-salesforce-apex-developer-at-planit-group-llc-4298497505?position=21&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=ba%2Bdy1hpKvjp%2BOeAr6MINA%3D%3D
+            - generic [ref=e394]: Senior Salesforce Apex Developer
+          - generic [ref=e396]:
+            - heading "Senior Salesforce Apex Developer" [level=3] [ref=e397]
+            - heading "PlanIT Group, LLC" [level=4] [ref=e398]:
+              - link "PlanIT Group, LLC" [ref=e399] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/planit-group-llc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e400]:
+              - generic [ref=e401]: United States
+              - time [ref=e402]: 7 months ago
+      - listitem [ref=e403]:
+        - generic [ref=e404]:
+          - link "Supervisor of Salesforce Development (Remote)" [ref=e405] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/supervisor-of-salesforce-development-remote-at-pace%C2%AE-analytical-services-4255218811?position=22&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=Tl7ZzsM2%2Fn7N4aqBgeG2pQ%3D%3D
+            - generic [ref=e406]: Supervisor of Salesforce Development (Remote)
+          - generic [ref=e408]:
+            - heading "Supervisor of Salesforce Development (Remote)" [level=3] [ref=e409]
+            - heading "Pace® Analytical Services" [level=4] [ref=e410]:
+              - link "Pace® Analytical Services" [ref=e411] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/paceanalyticalservices?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e412]:
+              - generic [ref=e413]: Huntersville, NC
+              - time [ref=e414]: 10 months ago
+      - listitem [ref=e415]:
+        - generic [ref=e416]:
+          - link "Salesforce Configuration Developer" [ref=e417] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-configuration-developer-at-mindfore-technologies-4365078462?position=23&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=o52Qk5jk6ZGL0tcpUVaXHg%3D%3D
+            - generic [ref=e418]: Salesforce Configuration Developer
+          - generic [ref=e420]:
+            - heading "Salesforce Configuration Developer" [level=3] [ref=e421]
+            - heading "Mindfore Technologies" [level=4] [ref=e422]:
+              - link "Mindfore Technologies" [ref=e423] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/mindfore?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e424]:
+              - generic [ref=e425]: United States
+              - generic [ref=e428]: Be an early applicant
+              - time [ref=e429]: 3 months ago
+      - listitem [ref=e430]:
+        - generic [ref=e431]:
+          - link "Salesforce Developer" [ref=e432] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-remotehunter-4408370434?position=24&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=irwyeVUuDKQlusP9auGIDw%3D%3D
+            - generic [ref=e433]: Salesforce Developer
+          - generic [ref=e435]:
+            - heading "Salesforce Developer" [level=3] [ref=e436]
+            - heading "RemoteHunter" [level=4] [ref=e437]:
+              - link "RemoteHunter" [ref=e438] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/remotehunter?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e439]:
+              - generic [ref=e440]: United States
+              - time [ref=e441]: 12 hours ago
+      - listitem [ref=e442]:
+        - generic [ref=e443]:
+          - link "Customer Success Associate" [ref=e444] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/customer-success-associate-at-sana-4402527888?position=25&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=7%2BScTQfiBU%2B8vzOqP%2B0WZA%3D%3D
+            - generic [ref=e445]: Customer Success Associate
+          - generic [ref=e447]:
+            - heading "Customer Success Associate" [level=3] [ref=e448]
+            - heading "Sana" [level=4] [ref=e449]:
+              - link "Sana" [ref=e450] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sana-benefits?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e451]:
+              - generic [ref=e452]: United States
+              - time [ref=e453]: 2 weeks ago
+      - listitem [ref=e454]:
+        - generic [ref=e455]:
+          - link "Salesforce Developer" [ref=e456] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-esimplicity-4408570604?position=26&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=cAe7lZPn85ihkjQX0gLK7A%3D%3D
+            - generic [ref=e457]: Salesforce Developer
+          - generic [ref=e459]:
+            - heading "Salesforce Developer" [level=3] [ref=e460]
+            - heading "eSimplicity" [level=4] [ref=e461]:
+              - link "eSimplicity" [ref=e462] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/esimplicity?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e463]:
+              - generic [ref=e464]: Columbia, MD
+              - time [ref=e465]: 4 days ago
+      - listitem [ref=e466]:
+        - generic [ref=e467]:
+          - link "Salesforce Developer" [ref=e468] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-atos-4406777189?position=27&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=Ke3HlJ4bsfintLHzgirxcA%3D%3D
+            - generic [ref=e469]: Salesforce Developer
+          - generic [ref=e471]:
+            - heading "Salesforce Developer" [level=3] [ref=e472]
+            - heading "Atos" [level=4] [ref=e473]:
+              - link "Atos" [ref=e474] [cursor=pointer]:
+                - /url: https://fr.linkedin.com/company/atos?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e475]:
+              - generic [ref=e476]: Atlanta, GA
+              - time [ref=e477]: 2 days ago
+      - listitem [ref=e478]:
+        - generic [ref=e479]:
+          - link "Salesforce Developer" [ref=e480] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-netrolynx-ai-4409882611?position=28&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=0Rtuygr2CXrbj24irz1siA%3D%3D
+            - generic [ref=e481]: Salesforce Developer
+          - generic [ref=e483]:
+            - heading "Salesforce Developer" [level=3] [ref=e484]
+            - heading "Netrolynx AI" [level=4] [ref=e485]:
+              - link "Netrolynx AI" [ref=e486] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/netrolynx-ai?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e487]:
+              - generic [ref=e488]: United States
+              - generic [ref=e491]: Be an early applicant
+              - time [ref=e492]: 4 hours ago
+      - listitem [ref=e493]:
+        - generic [ref=e494]:
+          - link "Director, Customer Success" [ref=e495] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/director-customer-success-at-petdesk-4406875738?position=29&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=IHeyfynywGAYBw7C2aoTOw%3D%3D
+            - generic [ref=e496]: Director, Customer Success
+          - generic [ref=e498]:
+            - heading "Director, Customer Success" [level=3] [ref=e499]
+            - heading "PetDesk" [level=4] [ref=e500]:
+              - link "PetDesk" [ref=e501] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/petdesk?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e502]:
+              - generic [ref=e503]: United States
+              - generic [ref=e506]: Be an early applicant
+              - time [ref=e507]: 1 week ago
+      - listitem [ref=e508]:
+        - generic [ref=e509]:
+          - link "1-20- Salesforce Administrator" [ref=e510] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/1-20-salesforce-administrator-at-focused-hr-solutions-3904709859?position=30&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=jO2lUVhquEYK4yaoMprfyQ%3D%3D
+            - generic [ref=e511]: 1-20- Salesforce Administrator
+          - generic [ref=e513]:
+            - heading "1-20- Salesforce Administrator" [level=3] [ref=e514]
+            - heading "Focused HR Solutions" [level=4] [ref=e515]:
+              - link "Focused HR Solutions" [ref=e516] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/focused-hrsolutions?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e517]:
+              - generic [ref=e518]: Columbia, SC
+              - time [ref=e519]: 2 years ago
+      - listitem [ref=e520]:
+        - generic [ref=e521]:
+          - link "Salesforce Developer" [ref=e522] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-stott-and-may-4404205133?position=31&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=egDpDm%2BIuUZj6NhgB9jFIw%3D%3D
+            - generic [ref=e523]: Salesforce Developer
+          - generic [ref=e525]:
+            - heading "Salesforce Developer" [level=3] [ref=e526]
+            - heading "Stott and May" [level=4] [ref=e527]:
+              - link "Stott and May" [ref=e528] [cursor=pointer]:
+                - /url: https://uk.linkedin.com/company/stott-and-may?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e529]:
+              - generic [ref=e530]: United States
+              - time [ref=e531]: 1 week ago
+      - listitem [ref=e532]:
+        - generic [ref=e533]:
+          - link "Salesforce Administrator" [ref=e534] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-administrator-at-whiteboard-risk-insurance-solutions-4347366945?position=32&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=MvQImR56W6WAhVUUmlCN0Q%3D%3D
+            - generic [ref=e535]: Salesforce Administrator
+          - generic [ref=e537]:
+            - heading "Salesforce Administrator" [level=3] [ref=e538]
+            - heading "Whiteboard Risk & Insurance Solutions" [level=4] [ref=e539]:
+              - link "Whiteboard Risk & Insurance Solutions" [ref=e540] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/whiteboardrisk?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e541]:
+              - generic [ref=e542]: NAMER
+              - time [ref=e543]: 5 months ago
+      - listitem [ref=e544]:
+        - generic [ref=e545]:
+          - link "Salesforce Lightning Developer" [ref=e546] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-lightning-developer-at-ampcus-inc-4356722335?position=33&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=w4WDx1EnHi0jLcB8hvnXWA%3D%3D
+            - generic [ref=e547]: Salesforce Lightning Developer
+          - generic [ref=e549]:
+            - heading "Salesforce Lightning Developer" [level=3] [ref=e550]
+            - heading "Ampcus Inc" [level=4] [ref=e551]:
+              - link "Ampcus Inc" [ref=e552] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/ampcus-inc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e553]:
+              - generic [ref=e554]: New York, NY
+              - generic [ref=e557]: Be an early applicant
+              - time [ref=e558]: 3 months ago
+      - listitem [ref=e559]:
+        - generic [ref=e560]:
+          - link "Sr. Salesforce Developer" [ref=e561] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/sr-salesforce-developer-at-florida-blue-4409076893?position=34&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=FcIwL6MHZunIFIuYdfsi%2Bg%3D%3D
+            - generic [ref=e562]: Sr. Salesforce Developer
+          - generic [ref=e564]:
+            - heading "Sr. Salesforce Developer" [level=3] [ref=e565]
+            - heading "Florida Blue" [level=4] [ref=e566]:
+              - link "Florida Blue" [ref=e567] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/florida-blue?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e568]:
+              - generic [ref=e569]: United States
+              - time [ref=e570]: 1 day ago
+      - listitem [ref=e571]:
+        - generic [ref=e572]:
+          - link "Salesforce Developer" [ref=e573] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-ferguson-electric-4364976984?position=35&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=V8LJIcxeV2wUCXr65wx9Yg%3D%3D
+            - generic [ref=e574]: Salesforce Developer
+          - generic [ref=e576]:
+            - heading "Salesforce Developer" [level=3] [ref=e577]
+            - heading "Ferguson Electric" [level=4] [ref=e578]:
+              - link "Ferguson Electric" [ref=e579] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/ferguson-electric-construction?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e580]:
+              - generic [ref=e581]: Buffalo, NY
+              - time [ref=e582]: 3 months ago
+      - listitem [ref=e583]:
+        - generic [ref=e584]:
+          - link "Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) - w2" [ref=e585] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-senior-engineer-salesforce-niche-industry-clouds-w2-at-sidram-technologies-4339310076?position=36&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=7Uedw6UP6x87NpYnFETMIA%3D%3D
+            - generic [ref=e586]: Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) - w2
+          - generic [ref=e588]:
+            - heading "Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) - w2" [level=3] [ref=e589]
+            - heading "SIDRAM TECHNOLOGIES" [level=4] [ref=e590]:
+              - link "SIDRAM TECHNOLOGIES" [ref=e591] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sidram-tech?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e592]:
+              - generic [ref=e593]: United States
+              - generic [ref=e596]: Be an early applicant
+              - time [ref=e597]: 5 months ago
+      - listitem [ref=e598]:
+        - generic [ref=e599]:
+          - link "Salesforce Developer" [ref=e600] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-blueprint-4407068125?position=37&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=4%2FSTnLaPfulJRb1GJlNVjQ%3D%3D
+            - generic [ref=e601]: Salesforce Developer
+          - generic [ref=e603]:
+            - heading "Salesforce Developer" [level=3] [ref=e604]
+            - heading "Blueprint" [level=4] [ref=e605]:
+              - link "Blueprint" [ref=e606] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/blueprinttech?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e607]:
+              - generic [ref=e608]: United States
+              - generic [ref=e611]: Medical insurance +3 benefits
+              - time [ref=e612]: 4 days ago
+      - listitem [ref=e613]:
+        - generic [ref=e614]:
+          - link "Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) - w2" [ref=e615] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-senior-engineer-salesforce-niche-industry-clouds-w2-at-sidram-technologies-4339881879?position=38&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=2TAZJgx%2FQDlJm7rANlAGHg%3D%3D
+            - generic [ref=e616]: Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) - w2
+          - generic [ref=e618]:
+            - heading "Salesforce Senior Engineer (Salesforce Niche /Industry Clouds) - w2" [level=3] [ref=e619]
+            - heading "SIDRAM TECHNOLOGIES" [level=4] [ref=e620]:
+              - link "SIDRAM TECHNOLOGIES" [ref=e621] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sidram-tech?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e622]:
+              - generic [ref=e623]: United States
+              - generic [ref=e626]: Be an early applicant
+              - time [ref=e627]: 5 months ago
+      - listitem [ref=e628]:
+        - generic [ref=e629]:
+          - link "Salesforce Trainer" [ref=e630] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-trainer-at-litify-4402178643?position=39&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=L1VwvUL7UYZ9bolNBniZgQ%3D%3D
+            - generic [ref=e631]: Salesforce Trainer
+          - generic [ref=e633]:
+            - heading "Salesforce Trainer" [level=3] [ref=e634]
+            - heading "Litify" [level=4] [ref=e635]:
+              - link "Litify" [ref=e636] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/litify?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e637]:
+              - generic [ref=e638]: New York, NY
+              - generic [ref=e641]: Be an early applicant
+              - time [ref=e642]: 1 month ago
+      - listitem [ref=e643]:
+        - generic [ref=e644]:
+          - link "Sr. Salesforce Technology Specialist" [ref=e645] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/sr-salesforce-technology-specialist-at-vrk-it-vision-inc-4334527991?position=40&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=znbDjyM%2F87TqJj0qxeQhuw%3D%3D
+            - generic [ref=e646]: Sr. Salesforce Technology Specialist
+          - generic [ref=e648]:
+            - heading "Sr. Salesforce Technology Specialist" [level=3] [ref=e649]
+            - heading "VRK IT Vision Inc." [level=4] [ref=e650]:
+              - link "VRK IT Vision Inc." [ref=e651] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/vrkitvisioninc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e652]:
+              - generic [ref=e653]: United States
+              - generic [ref=e656]: Be an early applicant
+              - time [ref=e657]: 5 months ago
+      - listitem [ref=e658]:
+        - generic [ref=e659]:
+          - link "Salesforce Business Analyst" [ref=e660] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-business-analyst-at-msr-technology-group-4407968372?position=41&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=eZtw%2BL2rFou3VfvqQ%2FHo%2Bw%3D%3D
+            - generic [ref=e661]: Salesforce Business Analyst
+          - generic [ref=e663]:
+            - heading "Salesforce Business Analyst" [level=3] [ref=e664]
+            - heading "MSR Technology Group" [level=4] [ref=e665]:
+              - link "MSR Technology Group" [ref=e666] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/msr-technology-group?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e667]:
+              - generic [ref=e668]: United States
+              - time [ref=e669]: 2 days ago
+      - listitem [ref=e670]:
+        - generic [ref=e671]:
+          - link "Salesforce Developer" [ref=e672] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-truckstop-com-4405254980?position=42&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=8yELon%2BMjbcpbu%2BOCVicOw%3D%3D
+            - generic [ref=e673]: Salesforce Developer
+          - generic [ref=e675]:
+            - heading "Salesforce Developer" [level=3] [ref=e676]
+            - heading "Truckstop.com" [level=4] [ref=e677]:
+              - link "Truckstop.com" [ref=e678] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/truckstop?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e679]:
+              - generic [ref=e680]: United States
+              - generic [ref=e683]: Be an early applicant
+              - time [ref=e684]: 1 week ago
+      - listitem [ref=e685]:
+        - generic [ref=e686]:
+          - link "Digital Consultant, Salesforce" [ref=e687] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/digital-consultant-salesforce-at-zaelab-4368437680?position=43&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=Qg10ST7pCjL9KQDtSscq7w%3D%3D
+            - generic [ref=e688]: Digital Consultant, Salesforce
+          - generic [ref=e690]:
+            - heading "Digital Consultant, Salesforce" [level=3] [ref=e691]
+            - heading "Zaelab" [level=4] [ref=e692]:
+              - link "Zaelab" [ref=e693] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/zaelab?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e694]:
+              - generic [ref=e695]: United States
+              - generic [ref=e698]: Be an early applicant
+              - time [ref=e699]: 2 months ago
+      - listitem [ref=e700]:
+        - generic [ref=e701]:
+          - link "Senior Salesforce Administrator" [ref=e702] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/senior-salesforce-administrator-at-centivo-4400344760?position=44&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=8IF45qLOI%2FRMwBdGwF6Dyw%3D%3D
+            - generic [ref=e703]: Senior Salesforce Administrator
+          - generic [ref=e705]:
+            - heading "Senior Salesforce Administrator" [level=3] [ref=e706]
+            - heading "Centivo" [level=4] [ref=e707]:
+              - link "Centivo" [ref=e708] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/centivo?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e709]:
+              - generic [ref=e710]: Buffalo, NY
+              - time [ref=e711]: 3 weeks ago
+      - listitem [ref=e712]:
+        - generic [ref=e713]:
+          - link "Salesforce Developer" [ref=e714] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-niksoft-systems-corporation-4404793815?position=45&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=8tEuXPpys95MskAbf1NR%2Fw%3D%3D
+            - generic [ref=e715]: Salesforce Developer
+          - generic [ref=e717]:
+            - heading "Salesforce Developer" [level=3] [ref=e718]
+            - heading "NikSoft Systems Corporation" [level=4] [ref=e719]:
+              - link "NikSoft Systems Corporation" [ref=e720] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/niksoft-systems-corp.?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e721]:
+              - generic [ref=e722]: United States
+              - generic [ref=e725]: Medical insurance +3 benefits
+              - time [ref=e726]: 1 week ago
+      - listitem [ref=e727]:
+        - generic [ref=e728]:
+          - link "Salesforce Trainer" [ref=e729] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-trainer-at-litify-4402177701?position=46&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=q5y%2FLqOrqnaCTIgELphWDA%3D%3D
+            - generic [ref=e730]: Salesforce Trainer
+          - generic [ref=e732]:
+            - heading "Salesforce Trainer" [level=3] [ref=e733]
+            - heading "Litify" [level=4] [ref=e734]:
+              - link "Litify" [ref=e735] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/litify?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e736]:
+              - generic [ref=e737]: United States
+              - generic [ref=e740]: Be an early applicant
+              - time [ref=e741]: 1 month ago
+      - listitem [ref=e742]:
+        - generic [ref=e743]:
+          - link "Salesforce Engineer I" [ref=e744] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-engineer-i-at-vibrant-emotional-health-4400671432?position=47&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=tB4h%2BCg6zGIArXHPh0m%2FPA%3D%3D
+            - generic [ref=e745]: Salesforce Engineer I
+          - generic [ref=e747]:
+            - heading "Salesforce Engineer I" [level=3] [ref=e748]
+            - heading "Vibrant Emotional Health" [level=4] [ref=e749]:
+              - link "Vibrant Emotional Health" [ref=e750] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/vibrantforall?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e751]:
+              - generic [ref=e752]: United States
+              - time [ref=e753]: 3 weeks ago
+      - listitem [ref=e754]:
+        - generic [ref=e755]:
+          - link "Salesforce DevOps Engineer" [ref=e756] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-devops-engineer-at-verifiable-4390687380?position=48&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=D0%2B66RXRvAMVLUMls9618g%3D%3D
+            - generic [ref=e757]: Salesforce DevOps Engineer
+          - generic [ref=e759]:
+            - heading "Salesforce DevOps Engineer" [level=3] [ref=e760]
+            - heading "Verifiable" [level=4] [ref=e761]:
+              - link "Verifiable" [ref=e762] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/verifiable-credentials?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e763]:
+              - generic [ref=e764]: United States
+              - time [ref=e765]: 1 month ago
+      - listitem [ref=e766]:
+        - generic [ref=e767]:
+          - link "Senior Salesforce Developer – Field Service & Integration" [ref=e768] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/senior-salesforce-developer-%E2%80%93-field-service-integration-at-sunstrong-management-4401968754?position=49&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=gaDG8tZxTlcth4VI93C3gw%3D%3D
+            - generic [ref=e769]: Senior Salesforce Developer – Field Service & Integration
+          - generic [ref=e771]:
+            - heading "Senior Salesforce Developer – Field Service & Integration" [level=3] [ref=e772]
+            - heading "SunStrong Management" [level=4] [ref=e773]:
+              - link "SunStrong Management" [ref=e774] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sunstrong-management?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e775]:
+              - generic [ref=e776]: Houston, TX
+              - generic [ref=e779]: Be an early applicant
+              - time [ref=e780]: 1 week ago
+      - listitem [ref=e781]:
+        - generic [ref=e782]:
+          - link "Salesforce Developer" [ref=e783] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-meritore-technologies-4381175198?position=50&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=tDVXEd2CGGN4NYbz2kdHRw%3D%3D
+            - generic [ref=e784]: Salesforce Developer
+          - generic [ref=e786]:
+            - heading "Salesforce Developer" [level=3] [ref=e787]
+            - heading "Meritore Technologies" [level=4] [ref=e788]:
+              - link "Meritore Technologies" [ref=e789] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/meritore-technologies?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e790]:
+              - generic [ref=e791]: United States
+              - time [ref=e792]: 1 month ago
+      - listitem [ref=e793]:
+        - generic [ref=e794]:
+          - link "Senior Salesforce Developer" [ref=e795] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/senior-salesforce-developer-at-demand-chain-4328157987?position=51&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=%2FoxNfIudmXiXmRQX1AIF4w%3D%3D
+            - generic [ref=e796]: Senior Salesforce Developer
+          - generic [ref=e798]:
+            - heading "Senior Salesforce Developer" [level=3] [ref=e799]
+            - heading "Demand Chain" [level=4] [ref=e800]:
+              - link "Demand Chain" [ref=e801] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/demand-chain-systems?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e802]:
+              - generic [ref=e803]: Minneapolis, MN
+              - time [ref=e804]: 4 months ago
+      - listitem [ref=e805]:
+        - generic [ref=e806]:
+          - link "Data Analyst - SQL, Excel, Tableau/Power BI, with Salesforce" [ref=e807] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/data-analyst-sql-excel-tableau-power-bi-with-salesforce-at-assistrx-4389225933?position=52&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=zgwRYHrRFKMv0tWNIGiCKA%3D%3D
+            - generic [ref=e808]: Data Analyst - SQL, Excel, Tableau/Power BI, with Salesforce
+          - generic [ref=e810]:
+            - heading "Data Analyst - SQL, Excel, Tableau/Power BI, with Salesforce" [level=3] [ref=e811]
+            - heading "AssistRx" [level=4] [ref=e812]:
+              - link "AssistRx" [ref=e813] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/assistrx?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e814]:
+              - generic [ref=e815]: Orlando, FL
+              - generic [ref=e818]: Be an early applicant
+              - time [ref=e819]: 1 month ago
+      - listitem [ref=e820]:
+        - generic [ref=e821]:
+          - link "Onboarding Manager" [ref=e822] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/onboarding-manager-at-grubhub-4402817511?position=53&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=eqcLrep3J2wHf4%2F%2BkkMGcA%3D%3D
+            - generic [ref=e823]: Onboarding Manager
+          - generic [ref=e825]:
+            - heading "Onboarding Manager" [level=3] [ref=e826]
+            - heading "Grubhub" [level=4] [ref=e827]:
+              - link "Grubhub" [ref=e828] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/grubhub-seamless?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e829]:
+              - generic [ref=e830]: United States
+              - time [ref=e831]: 1 week ago
+      - listitem [ref=e832]:
+        - generic [ref=e833]:
+          - link "Senior Solution Engineer (Salesforce)" [ref=e834] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/senior-solution-engineer-salesforce-at-litify-4402175755?position=54&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=s9CzxZwbCTxVj%2FWtMVNavQ%3D%3D
+            - generic [ref=e835]: Senior Solution Engineer (Salesforce)
+          - generic [ref=e837]:
+            - heading "Senior Solution Engineer (Salesforce)" [level=3] [ref=e838]
+            - heading "Litify" [level=4] [ref=e839]:
+              - link "Litify" [ref=e840] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/litify?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e841]:
+              - generic [ref=e842]: United States
+              - generic [ref=e845]: Be an early applicant
+              - time [ref=e846]: 1 month ago
+      - listitem [ref=e847]:
+        - generic [ref=e848]:
+          - link "Senior Solution Engineer (Salesforce)" [ref=e849] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/senior-solution-engineer-salesforce-at-litify-4402171658?position=55&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=rYJqZYjgKLPNxaZ7dRsYWA%3D%3D
+            - generic [ref=e850]: Senior Solution Engineer (Salesforce)
+          - generic [ref=e852]:
+            - heading "Senior Solution Engineer (Salesforce)" [level=3] [ref=e853]
+            - heading "Litify" [level=4] [ref=e854]:
+              - link "Litify" [ref=e855] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/litify?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e856]:
+              - generic [ref=e857]: New York, NY
+              - generic [ref=e860]: Be an early applicant
+              - time [ref=e861]: 1 month ago
+      - listitem [ref=e862]:
+        - generic [ref=e863]:
+          - link "Salesforce Certified Consultant" [ref=e864] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-certified-consultant-at-formativgroup-4361503824?position=56&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=uJ4Alt84bm%2BkhVgqbIMffQ%3D%3D
+            - generic [ref=e865]: Salesforce Certified Consultant
+          - generic [ref=e867]:
+            - heading "Salesforce Certified Consultant" [level=3] [ref=e868]
+            - heading "FormativGroup" [level=4] [ref=e869]:
+              - link "FormativGroup" [ref=e870] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/formativgroup?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e871]:
+              - generic [ref=e872]: Dallas, TX
+              - time [ref=e873]: 3 months ago
+      - listitem [ref=e874]:
+        - generic [ref=e875]:
+          - link "Salesforce Administrator" [ref=e876] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-administrator-at-vibrant-emotional-health-4400676143?position=57&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=BtCsnLW0LxcpQBcpmOpWyw%3D%3D
+            - generic [ref=e877]: Salesforce Administrator
+          - generic [ref=e879]:
+            - heading "Salesforce Administrator" [level=3] [ref=e880]
+            - heading "Vibrant Emotional Health" [level=4] [ref=e881]:
+              - link "Vibrant Emotional Health" [ref=e882] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/vibrantforall?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e883]:
+              - generic [ref=e884]: United States
+              - time [ref=e885]: 2 weeks ago
+      - listitem [ref=e886]:
+        - generic [ref=e887]:
+          - link "Salesforce Developer" [ref=e888] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-developer-at-index-analytics-llc-4372194213?position=58&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=jgfiL26WUk%2FWp%2Flab9aDMw%3D%3D
+            - generic [ref=e889]: Salesforce Developer
+          - generic [ref=e891]:
+            - heading "Salesforce Developer" [level=3] [ref=e892]
+            - heading "Index Analytics LLC" [level=4] [ref=e893]:
+              - link "Index Analytics LLC" [ref=e894] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/index-analytics-llc?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e895]:
+              - generic [ref=e896]: Windsor Mill, MD
+              - time [ref=e897]: 2 months ago
+      - listitem [ref=e898]:
+        - generic [ref=e899]:
+          - link "Salesforce Analyst/Administrator" [ref=e900] [cursor=pointer]:
+            - /url: https://www.linkedin.com/jobs/view/salesforce-analyst-administrator-at-penn-state-university-4325018215?position=59&pageNum=0&refId=TVMBLkOWwyKPTm3F9SAnzQ%3D%3D&trackingId=9wuHO04tNyUaTg0iZolSdg%3D%3D
+            - generic [ref=e901]: Salesforce Analyst/Administrator
+          - generic [ref=e903]:
+            - heading "Salesforce Analyst/Administrator" [level=3] [ref=e904]
+            - heading "Penn State University" [level=4] [ref=e905]:
+              - link "Penn State University" [ref=e906] [cursor=pointer]:
+                - /url: https://www.linkedin.com/school/penn-state-university/?trk=public_jobs_jserp-result_job-search-card-subtitle
+            - generic [ref=e907]:
+              - generic [ref=e908]: United States
+              - time [ref=e909]: 5 months ago
+  - contentinfo [ref=e912]:
+    - list [ref=e913]:
+      - listitem [ref=e914]:
+        - generic [ref=e915]: LinkedIn
+        - generic [ref=e917]: © 2026
+      - listitem [ref=e918]:
+        - link "About" [ref=e919] [cursor=pointer]:
+          - /url: https://about.linkedin.com?trk=public_jobs_footer-about
+      - listitem [ref=e920]:
+        - link "Accessibility" [ref=e921] [cursor=pointer]:
+          - /url: https://www.linkedin.com/accessibility?trk=public_jobs_footer-accessibility
+      - listitem [ref=e922]:
+        - link "User Agreement" [ref=e923] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/user-agreement?trk=public_jobs_footer-user-agreement
+      - listitem [ref=e924]:
+        - link "Privacy Policy" [ref=e925] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/privacy-policy?trk=public_jobs_footer-privacy-policy
+      - listitem [ref=e926]:
+        - link "Your California Privacy Choices" [ref=e927] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/california-privacy-disclosure?trk=public_jobs_footer-california-privacy-rights-act
+      - listitem [ref=e928]:
+        - link "Cookie Policy" [ref=e929] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/cookie-policy?trk=public_jobs_footer-cookie-policy
+      - listitem [ref=e930]:
+        - link "Copyright Policy" [ref=e931] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/copyright-policy?trk=public_jobs_footer-copyright-policy
+      - listitem [ref=e932]:
+        - link "Brand Policy" [ref=e933] [cursor=pointer]:
+          - /url: https://brand.linkedin.com/policies?trk=public_jobs_footer-brand-policy
+      - listitem [ref=e934]:
+        - link "Guest Controls" [ref=e935] [cursor=pointer]:
+          - /url: https://www.linkedin.com/psettings/guest-controls?trk=public_jobs_footer-guest-controls
+      - listitem [ref=e936]:
+        - link "Community Guidelines" [ref=e937] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/professional-community-policies?trk=public_jobs_footer-community-guide
+      - listitem [ref=e938]:
+        - button "Language" [ref=e940]: Language

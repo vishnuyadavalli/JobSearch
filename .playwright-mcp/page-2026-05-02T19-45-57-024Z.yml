@@ -1,0 +1,68 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic "Select language" [ref=e6]:
+          - text: Select language
+          - strong
+        - generic [ref=e7]:
+          - log [ref=e9]
+          - generic [ref=e10]:
+            - generic [ref=e11]:
+              - generic [ref=e12]: English
+              - combobox "Select language" [ref=e13]
+            - generic [ref=e14]:
+              - button [ref=e15]:
+                - img [ref=e16]
+              - img [ref=e20]
+      - heading "Sign in to your account" [level=1] [ref=e22]
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e26]: Email or Identification Document
+          - textbox "Email or Identification Document" [ref=e28]
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]: Password
+            - generic [ref=e32]:
+              - textbox "Password" [ref=e33]:
+                - /placeholder: ""
+              - button "Toggle password visibility" [ref=e34] [cursor=pointer]:
+                - img [ref=e36]
+          - button "Forgot password?" [ref=e38] [cursor=pointer]
+        - button "Access account" [ref=e39] [cursor=pointer]
+      - button "Log in without a password" [ref=e40] [cursor=pointer]
+      - paragraph [ref=e42]: Or sign in with
+      - generic [ref=e43]:
+        - button "Sign up with Google" [ref=e44] [cursor=pointer]:
+          - generic [ref=e46]:
+            - img [ref=e48]
+            - generic [ref=e54]: Google
+        - button "Sign up with LinkedIn" [ref=e55] [cursor=pointer]:
+          - generic [ref=e57]:
+            - img [ref=e59]
+            - generic [ref=e61]: LinkedIn
+      - paragraph [ref=e63]: Don’t have an account?
+      - button "Create account" [ref=e64] [cursor=pointer]:
+        - generic [ref=e67]: Create account
+      - paragraph [ref=e69]: Powered by Gupy
+    - link "Candidate support" [ref=e70] [cursor=pointer]:
+      - /url: https://suporte-candidatos.gupy.io/s/suporte?language=pt_BR
+      - text: "?"
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e71]:
+        - button "Dismiss cookie message" [ref=e72] [cursor=pointer]: ×
+        - generic [ref=e73]:
+          - generic [ref=e75]:
+            - text: By clicking “Accept cookies,” you agree to the storing of cookies on your device to improve site navigation, analyze site usage, and assist in our marketing efforts.
+            - link "Cookie Notice" [ref=e76] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Privacy Notice" [ref=e77] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-privacidade-site
+          - generic [ref=e78]:
+            - generic "Reject All" [ref=e80] [cursor=pointer]:
+              - generic "Reject" [ref=e81]: Reject All
+            - generic "Accept Cookies" [ref=e82] [cursor=pointer]:
+              - generic "Accept" [ref=e83]: Accept Cookies
+            - generic "Cookie Settings" [ref=e85] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"

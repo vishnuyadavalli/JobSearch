@@ -1,0 +1,223 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - banner [ref=e5]:
+        - navigation [ref=e6]:
+          - link "Go to careers page" [ref=e7] [cursor=pointer]:
+            - img [ref=e9]
+            - text: Go to careers page
+          - generic [ref=e11]:
+            - link "Apply" [ref=e12] [cursor=pointer]:
+              - /url: /candidates/jobs/10953943/apply?jobBoardSource=gupy_portal
+            - button [ref=e16]:
+              - button [ref=e19] [cursor=pointer]
+        - img "Company cover image" [ref=e21]
+      - main [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - generic [ref=e27]:
+                - heading "Salesforce Developer - Service Cloud" [level=1] [ref=e28]
+                - button "Copy job link" [ref=e31]:
+                  - button "Copy link" [ref=e32] [cursor=pointer]:
+                    - img [ref=e34]
+                    - text: Copy link
+              - generic [ref=e36]:
+                - paragraph [ref=e37]: Published on MARCH 06, 2026
+                - paragraph [ref=e38]: Applications open until MAY 05, 2026
+            - generic [ref=e39]:
+              - separator [ref=e41]
+              - generic [ref=e42]:
+                - paragraph [ref=e43]:
+                  - generic [ref=e44]: "Job type: Full-time employee"
+                  - img [ref=e45]
+                  - generic [ref=e46]: Full-time employee
+                - paragraph [ref=e47]:
+                  - generic [ref=e48]: "Work model: Remote"
+                  - img [ref=e49]
+                  - generic [ref=e50]: Remote
+                - paragraph [ref=e51]:
+                  - paragraph [ref=e52]: Also for PwD
+                  - img [ref=e53]
+                  - generic [ref=e54]: Also for PwD
+              - separator [ref=e55]
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - heading "Job description" [level=2] [ref=e58]
+              - generic [ref=e59]:
+                - paragraph [ref=e60]: Somos uma empresa do Grupo Stefanini, especializados em marketing digital, utilizamos uma abordagem integrada que combina tecnologia, inteligência de dados, design e profundo conhecimento do comportamento do consumidor. Nosso foco está em potencializar os resultados de nossos parceiros, oferecendo soluções que vão desde consultoria estratégica até a execução e acompanhamento dos projetos.
+                - paragraph [ref=e61]: Com forte presença na América Latina e em expansão nos Estados Unidos, estamos sempre na vanguarda, aplicando as últimas tendências de mercado e mantendo um olhar atento à inovação contínua.
+            - generic [ref=e62]:
+              - heading "Responsibilities and assignments" [level=2] [ref=e63]
+              - paragraph [ref=e65]: Estamos em busca de um Salesforce Developer Sênior com foco em Service Cloud para liderar o design e a implementação de soluções complexas e de larga escala na plataforma Salesforce. Este profissional atuará como uma referência técnica, orientando outros desenvolvedores e garantindo a aplicação das melhores práticas de arquitetura e desenvolvimento. O candidato ideal terá vasta experiência, visão estratégica e a capacidade de traduzir desafios de negócio complexos em soluções técnicas robustas e inovadoras.
+            - generic [ref=e66]:
+              - heading "Requirements and qualifications" [level=2] [ref=e67]
+              - generic [ref=e68]:
+                - paragraph [ref=e69]:
+                  - strong [ref=e70]: Habilidades Obrigatórias
+                - paragraph [ref=e71]:
+                  - strong [ref=e72]: "Requisitos Técnicos:"
+                - list [ref=e73]:
+                  - listitem [ref=e74]: Mais de 5-7 anos de experiência aprofundada em desenvolvimento Salesforce.
+                  - listitem [ref=e75]: Domínio completo do ecossistema Salesforce, incluindo limitações da plataforma, design patterns e melhores práticas de arquitetura.
+                  - listitem [ref=e76]: Expertise em desenvolvimento avançado com Apex, LWC, e integrações complexas (event-driven architecture, middleware).
+                  - listitem [ref=e77]: Experiência em liderar o design técnico de soluções, considerando escalabilidade, performance e segurança.
+                  - listitem [ref=e78]: Profundo conhecimento em estratégias de CI/CD, governança de código e gerenciamento de débitos técnicos.
+                  - listitem [ref=e79]: "Experiência com Bots (ex: implementação/configuração de chatbots)"
+                - paragraph [ref=e80]:
+                  - strong [ref=e81]: "Análise e Resolução de Problemas:"
+                - list [ref=e82]:
+                  - listitem [ref=e83]: Capacidade de atuar como arquiteto de soluções, desenhando a visão técnica de ponta a ponta para projetos críticos.
+                  - listitem [ref=e84]: Habilidade excepcional para analisar e resolver os problemas mais complexos e críticos do sistema.
+                  - listitem [ref=e85]: Visão estratégica para antecipar desafios técnicos futuros e propor melhorias proativas na arquitetura da plataforma.
+                - paragraph [ref=e86]:
+                  - strong [ref=e87]: "Comunicação e Colaboração:"
+                - list [ref=e88]:
+                  - listitem [ref=e89]: Habilidades de liderança e mentoria para guiar e desenvolver tecnicamente outros membros da equipe.
+                  - listitem [ref=e90]: Capacidade de comunicar e defender decisões de arquitetura para stakeholders executivos e equipes técnicas.
+                  - listitem [ref=e91]: Excelência na criação de documentação técnica e diagramas de arquitetura.
+                - paragraph [ref=e92]:
+                  - strong [ref=e93]: Habilidades Desejáveis
+                - list [ref=e94]:
+                  - listitem [ref=e95]: Inglês fluente para comunicação com times globais
+                  - listitem [ref=e96]: Certificação Salesforce Application Architect ou System Architect.
+                  - listitem [ref=e97]: Experiência com Salesforce Industries (Vlocity) ou outras nuvens complexas.
+                  - listitem [ref=e98]: Experiência em gerenciamento de projetos técnicos e estimativa de esforço (LOE).
+                  - listitem [ref=e99]: Conhecimento de outras plataformas de nuvem (AWS, Azure) e como elas se integram ao Salesforce.
+                  - listitem [ref=e100]: Bacharelado ou Mestrado em Ciência da Computação ou área relacionada.
+                - paragraph [ref=e101]:
+                  - strong [ref=e102]: Habilidades Comportamentais Essenciais
+                - list [ref=e103]:
+                  - listitem [ref=e104]: Liderança pelo exemplo, promovendo uma cultura de excelência técnica e colaboração.
+                  - listitem [ref=e105]: Capacidade de gerenciar e influenciar equipes, mesmo sem autoridade formal.
+                  - listitem [ref=e106]: Resiliência e equilíbrio para lidar com pressão e escalações de stakeholders.
+                  - listitem [ref=e107]: Pensamento estratégico e foco no alinhamento das soluções técnicas com os objetivos de longo prazo da empresa.
+            - generic [ref=e108]:
+              - heading "Additional information" [level=2] [ref=e109]
+              - generic [ref=e110]:
+                - paragraph [ref=e111]:
+                  - strong [ref=e112]: "🥳 Benefícios:"
+                - paragraph [ref=e113]: • Vale Refeição/Vale Alimentação
+                - paragraph [ref=e114]: • Assistência médica
+                - paragraph [ref=e115]: • Assistência odontológica
+                - paragraph [ref=e116]: • Day Off
+                - paragraph [ref=e117]: • Gympass/ Totalpass
+                - paragraph [ref=e118]: • Auxílio Creche
+                - paragraph [ref=e119]: • Assistência Pet
+                - paragraph [ref=e120]: • Auxílio Combustível
+                - paragraph [ref=e121]: • Auxílio Home Office
+                - paragraph [ref=e122]: • Reembolso Educacional
+                - paragraph [ref=e123]: • Plataforma de saúde online e gratuita
+                - paragraph [ref=e124]: • E-learning - Academia Stefanini com diversos cursos
+                - paragraph [ref=e125]: • Mentoring - Plataforma de Mentoria (Essa é uma oportunidade para conhecer pessoas, desenvolver habilidades e compartilhar experiências.)
+                - paragraph [ref=e126]: • Descontos em instituições para Graduação, Pós Graduação, Idiomas e Cursos
+                - paragraph [ref=e127]: • Vantagens e descontos nos melhores estabelecimentos
+            - generic [ref=e128]:
+              - heading "Process stages" [level=2] [ref=e129]
+              - list [ref=e130]:
+                - listitem [ref=e131]:
+                  - generic [ref=e132]: "Step 1: Registration"
+                  - generic [ref=e133]: "1"
+                  - generic [ref=e134]: Registration
+                - listitem [ref=e135]:
+                  - generic [ref=e136]: "Step 2: Mapeamento Comportamental"
+                  - generic [ref=e137]: "2"
+                  - generic [ref=e138]: Mapeamento Comportamental
+                - listitem [ref=e139]:
+                  - generic [ref=e140]: "Step 3: Entrevista RH"
+                  - generic [ref=e141]: "3"
+                  - generic [ref=e142]: Entrevista RH
+                - listitem [ref=e143]:
+                  - generic [ref=e144]: "Step 4: Entrevista Técnica"
+                  - generic [ref=e145]: "4"
+                  - generic [ref=e146]: Entrevista Técnica
+                - listitem [ref=e147]:
+                  - generic [ref=e148]: "Step 5: Entrevista Cliente"
+                  - generic [ref=e149]: "5"
+                  - generic [ref=e150]: Entrevista Cliente
+                - listitem [ref=e151]:
+                  - generic [ref=e152]: "Step 6: Hiring"
+                  - generic [ref=e153]: "6"
+                  - generic [ref=e154]: Hiring
+            - generic [ref=e155]:
+              - heading "Conheça a Gauge" [level=2] [ref=e156]
+              - generic [ref=e157]:
+                - paragraph [ref=e158]:
+                  - strong [ref=e159]: Sobre a GAUGE
+                - paragraph [ref=e160]:
+                  - text: Nosso propósito é revolucionar o Marketing Digital, com soluções integradas, potencializando resultados e solucionando desafios.
+                  - img "🚀" [ref=e161]
+                - paragraph [ref=e162]:
+                  - strong [ref=e163]: QUEM SOMOS
+                - paragraph [ref=e164]:
+                  - strong [ref=e165]
+                - paragraph [ref=e166]: Somos uma empresa do Grupo Stefanini. Especializados em marketing digital, utilizamos uma abordagem integrada que combina tecnologia, inteligência de dados, design e profundo conhecimento do comportamento do consumidor. Nosso foco está em potencializar os resultados de nossos parceiros, oferecendo soluções que vão desde consultoria estratégica até a execução e acompanhamento dos projetos. Com um time dedicado e altamente qualificado, a Gauge se destaca por sua capacidade de entender as necessidades específicas de cada cliente e entregar resultados de alta performance.
+                - paragraph [ref=e167]: Com forte presença na América Latina e em expansão nos Estados Unidos, estamos sempre na vanguarda, aplicando as últimas tendências de mercado e mantendo um olhar atento à inovação contínua.
+                - paragraph [ref=e168]
+                - paragraph [ref=e169]: "Dentre nossas disciplinas:"
+                - paragraph [ref=e170]
+                - paragraph [ref=e171]:
+                  - strong [ref=e172]: Consultoria de Performance Digital
+                - paragraph [ref=e173]:
+                  - strong [ref=e174]: Growth e CX (Customer Experience)
+                - paragraph [ref=e175]:
+                  - strong [ref=e176]: Design (UX/UI)
+                - paragraph [ref=e177]:
+                  - strong [ref=e178]: Digital Commerce
+                - paragraph [ref=e179]:
+                  - strong [ref=e180]: Martech (Marketing Technology)
+                - paragraph [ref=e181]:
+                  - strong [ref=e182]: Analytics
+                - paragraph [ref=e183]:
+                  - strong [ref=e184]: Mensuração e Otimização de MROI
+                - paragraph [ref=e185]:
+                  - strong [ref=e186]: Inovação e Desenvolvimento de Produtos Digitais
+          - separator [ref=e187]
+          - region "Company links section" [ref=e188]:
+            - heading "Nossas redes socias" [level=2] [ref=e189]
+            - list "List of links" [ref=e190]:
+              - listitem [ref=e191]:
+                - link "Website" [ref=e192] [cursor=pointer]:
+                  - /url: https://gauge.digital/
+                  - img [ref=e193]
+                  - text: Website
+              - listitem [ref=e195]:
+                - link "LinkedIn" [ref=e196] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/gauge/mycompany/
+                  - img [ref=e197]
+                  - text: LinkedIn
+              - listitem [ref=e199]:
+                - link "Instagram" [ref=e200] [cursor=pointer]:
+                  - /url: https://www.instagram.com/gauge.digital/?hl=en
+                  - img [ref=e201]
+                  - text: Instagram
+          - separator [ref=e203]
+          - generic [ref=e204]:
+            - link "Apply" [ref=e206] [cursor=pointer]:
+              - /url: /candidates/jobs/10953943/apply?jobBoardSource=gupy_portal
+            - button "Copy job link" [ref=e209]:
+              - button "Copy link" [ref=e210] [cursor=pointer]:
+                - img [ref=e212]
+                - text: Copy link
+      - contentinfo [ref=e214]: Powered by Gupy 2026. All rights reserved.
+  - alert [ref=e215]
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e216]:
+        - button "Dismiss cookie message" [ref=e217] [cursor=pointer]: ×
+        - generic [ref=e218]:
+          - generic [ref=e220]:
+            - text: By clicking “Accept cookies,” you agree to the storing of cookies on your device to improve site navigation, analyze site usage, and assist in our marketing efforts.
+            - link "Cookie Notice" [ref=e221] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Privacy Notice" [ref=e222] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-privacidade-site
+          - generic [ref=e223]:
+            - generic "Reject All" [ref=e225] [cursor=pointer]:
+              - generic "Reject" [ref=e226]: Reject All
+            - generic "Accept Cookies" [ref=e227] [cursor=pointer]:
+              - generic "Accept" [ref=e228]: Accept Cookies
+            - generic "Cookie Settings" [ref=e230] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"

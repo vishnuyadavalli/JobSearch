@@ -1,0 +1,216 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - banner [ref=e5]:
+        - navigation [ref=e6]:
+          - link "Go to careers page" [ref=e7] [cursor=pointer]:
+            - img [ref=e9]
+            - text: Go to careers page
+          - generic [ref=e11]:
+            - link "Apply" [ref=e12] [cursor=pointer]:
+              - /url: /candidates/jobs/11215961/apply?jobBoardSource=gupy_portal
+            - generic [ref=e13]:
+              - button "User menu" [ref=e14] [cursor=pointer]:
+                - button [ref=e16]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button:
+                        - generic:
+                          - img
+                  - generic:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://login.gupy.io/candidates/signin
+                          - button: Login
+                      - separator
+                      - button:
+                        - text: Mentorship
+                        - img
+                      - button:
+                        - text: Interview Simulator
+                        - img
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img
+                          - generic:
+                            - paragraph: Find new job openings
+                            - paragraph: Access our portal to find a new opportunity.
+                        - button: Access portal
+                      - separator
+                      - generic:
+                        - button: Candidate Support
+                        - generic:
+                          - img
+                      - list:
+                        - listitem:
+                          - link:
+                            - /url: https://www.gupy.io/termos-de-uso-recrutamento-e-selecao-candidatos
+                            - text: Gupy’s Terms of Use
+                        - listitem:
+                          - link:
+                            - /url: /candidates/gupy-privacy
+                            - text: Gupy’s Privacy Notice
+        - img "Company cover image" [ref=e18]
+      - main [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e22]:
+            - generic [ref=e23]:
+              - generic [ref=e24]:
+                - heading "Pessoa Desenvolvedora Salesforce Services - Sênior" [level=1] [ref=e25]
+                - button "Copy job link" [ref=e28]:
+                  - button "Copy link" [ref=e29] [cursor=pointer]:
+                    - img [ref=e31]
+                    - text: Copy link
+              - generic [ref=e33]:
+                - paragraph [ref=e34]: Published on APRIL 29, 2026
+                - paragraph [ref=e35]: Applications open until JUNE 28, 2026
+            - generic [ref=e36]:
+              - separator [ref=e38]
+              - generic [ref=e39]:
+                - paragraph [ref=e40]:
+                  - generic [ref=e41]: "Job type: Full-time employee"
+                  - img [ref=e42]
+                  - generic [ref=e43]: Full-time employee
+                - paragraph [ref=e44]:
+                  - generic [ref=e45]: "Work model: Remote"
+                  - img [ref=e46]
+                  - generic [ref=e47]: Remote
+              - separator [ref=e48]
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - heading "Job description" [level=2] [ref=e51]
+              - paragraph [ref=e53]: A FCamara está em busca de uma Pessoa Desenvolvedora Salesforce - Sênior, para atuar em parceria com o maior Banco de Investimentos da América Latina, especializado em capital de investimento, de risco, além de gerenciamento de patrimônio e ativos globais.
+            - generic [ref=e54]:
+              - heading "Responsibilities and assignments" [level=2] [ref=e55]
+              - generic [ref=e56]:
+                - paragraph [ref=e57]: "- Analisar códigos em Apex"
+                - paragraph [ref=e58]: "- Desenvolver novas features utilizando Apex e Javascript"
+            - generic [ref=e59]:
+              - heading "Requirements and qualifications" [level=2] [ref=e60]
+              - generic [ref=e61]:
+                - paragraph [ref=e62]:
+                  - strong [ref=e63]: "Hard Skills:"
+                - paragraph [ref=e64]:
+                  - strong [ref=e65]
+                - paragraph [ref=e66]: "- Perfil de Desenvolvedor Salesforce Sênior/Especialista;"
+                - paragraph [ref=e67]: "- Especialista em desenvolvimento Back-end utilizando Apex;"
+                - paragraph [ref=e68]: "- Experiencia com Salesforce Platform, Lightning Web Components, Application Lifecycle Management, Object-oriented programing;"
+                - paragraph [ref=e69]: "- Experiencia com Trigger, Classificações de teste, Github, Jenkins, Javascript, Web Services, SOQL/ SOSL, System integration;"
+                - paragraph [ref=e70]: "- Experiencia em metodologias ágeis para desenvolvimento de software(Scrum /Kanban);"
+                - paragraph [ref=e71]: "- Experiencia em Service Cloud;"
+                - paragraph [ref=e72]: "- Além da experiência como desenvolvedor, necessário ter vivência com padrão da ferramenta, como por exemplo, desenvolvimento de funcionalidades padrão Salesforce, Salesforce Cloud, entre outros."
+                - paragraph [ref=e73]:
+                  - strong [ref=e74]: "Soft Skills:"
+                - paragraph [ref=e75]: "- Insights de negócio;"
+                - paragraph [ref=e76]: "- Engajado e perfil proativo;"
+                - paragraph [ref=e77]: "- Comunicação fluída;"
+                - paragraph [ref=e78]: "- Atendimento ao Cliente;"
+                - paragraph [ref=e79]: "- Solução de problemas;"
+                - paragraph [ref=e80]: "- Organização;"
+                - paragraph [ref=e81]: "- Foco;"
+                - paragraph [ref=e82]: "- Resiliência."
+            - generic [ref=e83]:
+              - heading "Process stages" [level=2] [ref=e84]
+              - list [ref=e85]:
+                - listitem [ref=e86]:
+                  - generic [ref=e87]: "Step 1: Registration"
+                  - generic [ref=e88]: "1"
+                  - generic [ref=e89]: Registration
+                - listitem [ref=e90]:
+                  - generic [ref=e91]: "Step 2: Triagem"
+                  - generic [ref=e92]: "2"
+                  - generic [ref=e93]: Triagem
+                - listitem [ref=e94]:
+                  - generic [ref=e95]: "Step 3: Entrevista R&S"
+                  - generic [ref=e96]: "3"
+                  - generic [ref=e97]: Entrevista R&S
+                - listitem [ref=e98]:
+                  - generic [ref=e99]: "Step 4: Entrevista Técnica"
+                  - generic [ref=e100]: "4"
+                  - generic [ref=e101]: Entrevista Técnica
+                - listitem [ref=e102]:
+                  - generic [ref=e103]: "Step 5: CV enviado ao cliente"
+                  - generic [ref=e104]: "5"
+                  - generic [ref=e105]: CV enviado ao cliente
+                - listitem [ref=e106]:
+                  - generic [ref=e107]: "Step 6: Entrevista Cliente"
+                  - generic [ref=e108]: "6"
+                  - generic [ref=e109]: Entrevista Cliente
+                - listitem [ref=e110]:
+                  - generic [ref=e111]: "Step 7: Carta Proposta"
+                  - generic [ref=e112]: "7"
+                  - generic [ref=e113]: Carta Proposta
+                - listitem [ref=e114]:
+                  - generic [ref=e115]: "Step 8: Hiring"
+                  - generic [ref=e116]: "8"
+                  - generic [ref=e117]: Hiring
+            - generic [ref=e118]:
+              - heading "Transformamos mundos sonhados em trajetórias reais.🧡🚀" [level=2] [ref=e119]
+              - generic [ref=e120]:
+                - paragraph [ref=e121]
+                - paragraph [ref=e122]:
+                  - strong [ref=e123]: "Aqui somos #SangueLaranja!"
+                - paragraph [ref=e124]: Estamos há 17 anos no mercado, lado a lado com nossos clientes, proporcionando experiências transformadoras.
+                - paragraph [ref=e125]: Somos um ecossistema de tecnologia e inovação, com expansão global; Além do Brasil estamos presentes na Europa e Reino Unido com escritórios em Portugal, Londres, Dubai e Holanda. 🌎
+                - paragraph [ref=e126]
+                - paragraph [ref=e127]:
+                  - strong [ref=e128]: "F de Formação: acreditamos na prática da cultura do compartilhamento, no senso de comunidade, e que o conhecimento"
+                - paragraph [ref=e129]:
+                  - strong [ref=e130]: tem o poder da transformação!
+                - paragraph [ref=e131]
+                - paragraph [ref=e132]: Possuímos iniciativas, e ações sociais, que promovem o desenvolvimento, como a comunidade tech Orange Juice, o Programa de Formação,
+                - paragraph [ref=e133]: nossa escola de liderança e diversas parcerias com ONGs e Edtechs.
+                - paragraph [ref=e134]
+                - paragraph [ref=e135]:
+                  - strong [ref=e136]: Na FCamara todos são bem-vindos, para nós, Diversidade, Respeito e Ética, são elementos inegociáveis e fazem parte do nosso DNA.
+                - paragraph [ref=e137]
+                - paragraph [ref=e138]:
+                  - strong [ref=e139]: E aí, está pronto para fazer parte de um time incrível e ser protagonista da própria história?
+                - paragraph [ref=e140]
+                - paragraph
+          - separator [ref=e141]
+          - region "Company links section" [ref=e142]:
+            - heading "CONHEÇA MAIS SOBRE NÓS" [level=2] [ref=e143]
+            - list "List of links" [ref=e144]:
+              - listitem [ref=e145]:
+                - link "Website" [ref=e146] [cursor=pointer]:
+                  - /url: https://www.fcamara.com
+                  - img [ref=e147]
+                  - text: Website
+              - listitem [ref=e149]:
+                - link "LinkedIn" [ref=e150] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/fcamara-consulting-&-training/
+                  - img [ref=e151]
+                  - text: LinkedIn
+              - listitem [ref=e153]:
+                - link "Facebook" [ref=e154] [cursor=pointer]:
+                  - /url: https://www.facebook.com/grupo.fcamara/
+                  - img [ref=e155]
+                  - text: Facebook
+              - listitem [ref=e157]:
+                - link "Instagram" [ref=e158] [cursor=pointer]:
+                  - /url: https://www.instagram.com/grupo.fcamara/
+                  - img [ref=e159]
+                  - text: Instagram
+              - listitem [ref=e161]:
+                - link "Glassdoor" [ref=e162] [cursor=pointer]:
+                  - /url: https://www.glassdoor.com.br/Vis%C3%A3o-geral/Trabalhar-na-Grupo-FCamara-EI_IE668818.13,26.htm
+                  - img [ref=e163]
+                  - text: Glassdoor
+          - separator [ref=e165]
+          - generic [ref=e166]:
+            - link "Apply" [ref=e168] [cursor=pointer]:
+              - /url: /candidates/jobs/11215961/apply?jobBoardSource=gupy_portal
+            - button "Copy job link" [ref=e171]:
+              - button "Copy link" [ref=e172] [cursor=pointer]:
+                - img [ref=e174]
+                - text: Copy link
+      - contentinfo [ref=e176]: Powered by Gupy 2026. All rights reserved.
+  - alert [ref=e177]

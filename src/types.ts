@@ -1,81 +1,77 @@
-export interface Experiencia {
-  empresa: string;
-  cargo: string;
-  periodo: string;
-  descricao: string;
+export interface Experience {
+  company: string;
+  role: string;
+  period: string;
+  description: string;
 }
 
-export interface Perfil {
-  nome: string;
+export interface Profile {
+  name: string;
   email: string;
-  telefone: string;
+  phone: string;
   linkedin: string;
   github: string;
   portfolio: string;
-  curriculo_path: string;
-  titulo_profissional: string;
-  anos_experiencia: number;
-  stack_principal: string[];
-  resumo_profissional: string;
-  pretensao_salarial: string;
-  modelo_trabalho: string[];
-  cidade: string;
-  disponibilidade: string;
-  palavras_chave_busca: string[];
-  experiencias?: Experiencia[];
-  bancos_de_dados?: string[];
-  metodologias?: string[];
-  informacoes_extras?: Record<string, string>;
+  resume_path: string;
+  professional_title: string;
+  years_experience: number;
+  main_stack: string[];
+  professional_summary: string;
+  salary_expectation: string;
+  work_model: string[];
+  city: string;
+  availability: string;
+  search_keywords: string[];
+  experiences?: Experience[];
+  databases?: string[];
+  methodologies?: string[];
+  extra_info?: Record<string, string>;
 }
 
 export interface Site {
-  nome: string;
-  urls_busca: string[];
-  tipo: 'portal_vagas' | 'linkedin' | 'empresa_direta';
-  instrucoes: string;
-  ativo: boolean;
+  name: string;
+  search_urls: string[];
+  type: 'job_portal' | 'linkedin' | 'direct_company';
+  instructions: string;
+  active: boolean;
 }
 
 export interface SitesConfig {
   sites: Site[];
 }
 
-export interface Candidatura {
+export interface Application {
   id?: number;
-  plataforma: string;
-  titulo_vaga: string;
-  empresa: string;
+  platform: string;
+  job_title: string;
+  company: string;
   url: string;
-  data_aplicacao: string;
-  mensagem_enviada: number;
+  application_date: string;
+  message_sent: number;
   status: string;
   score?: number;
   screenshot_path?: string;
 }
 
-export interface AgenteConfig {
+export interface AgentConfig {
   geminiApiKey: string;
   geminiModel: string;
   cdpEndpoint: string;
-  limiteDiario: number;
+  dailyLimit: number;
   delayMin: number;
   delayMax: number;
   dryRun: boolean;
-  scoreMinimo: number;
+  minScore: number;
   dashboardPort: number;
-  // Telegram (opcional)
   telegramBotToken: string;
   telegramChatId: string;
-  // Email (opcional)
   smtpHost: string;
   smtpPort: number;
   smtpUser: string;
   smtpPass: string;
-  emailDestinatario: string;
-  // Cron (desativado por padrão)
-  cronAtivo: boolean;
-  cronHorario: string;
-  // Multi-LLM (opcional — provider auxiliar para cover letter, currículo, mensagem)
+  emailRecipient: string;
+  cronActive: boolean;
+  cronTime: string;
   llmAuxProvider: string;
   llmAuxModel: string;
   ollamaUrl: string;
@@ -83,6 +79,10 @@ export interface AgenteConfig {
   openaiBaseUrl: string;
 }
 
-export interface RespostasPredefinidas {
-  [chave: string]: string | Record<string, string>;
+export interface PredefinedAnswers {
+  [key: string]: string | Record<string, string>;
 }
+
+// Re-exporting Profile as Profile for backward compatibility if needed, 
+// but we should update the code to use Profile.
+export type Profile = Profile;

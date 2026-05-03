@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Job Bot - Interactive Process Flow</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+        :root {
+            --bg: #030712;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --card-border: rgba(255, 255, 255, 0.1);
+            --accent-primary: #38bdf8;
+            --accent-secondary: #818cf8;
+            --accent-tertiary: #c084fc;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --glass: rgba(255, 255, 255, 0.03);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 80%, rgba(129, 140, 248, 0.15) 0%, transparent 40%);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 60px 20px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+            padding: 10px 24px;
+            border-radius: 100px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .pulse {
+            width: 10px;
+            height: 10px;
+            background: var(--success);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 12px rgba(16, 185, 129, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            letter-spacing: -2px;
+            background: linear-gradient(135deg, #fff 0%, var(--accent-primary) 50%, var(--accent-secondary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 16px;
+        }
+
+        header p {
+            color: var(--text-dim);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Interactive Controls */
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .mode-toggle {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            padding: 6px;
+            border-radius: 16px;
+            display: flex;
+            gap: 4px;
+            backdrop-filter: blur(20px);
+        }
+
+        .mode-btn {
+            padding: 10px 24px;
+            border-radius: 12px;
+            border: none;
+            background: transparent;
+            color: var(--text-dim);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .mode-btn.active {
+            background: var(--accent-primary);
+            color: #000;
+        }
+
+        /* Process Grid */
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 40px;
+            position: relative;
+        }
+
+        @media (min-width: 1024px) {
+            .process-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Connecting Lines */
+        .connector {
+            display: none;
+            position: absolute;
+            height: 2px;
+            background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+            z-index: -1;
+            opacity: 0.3;
+        }
+
+        @media (min-width: 1024px) {
+            .connector-1 {
+                display: block;
+                top: 150px;
+                left: 30%;
+                width: 7%;
+            }
+            .connector-2 {
+                display: block;
+                top: 150px;
+                left: 63%;
+                width: 7%;
+            }
+        }
+
+        /* Step Card Styles */
+        .step-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 32px;
+            padding: 40px;
+            position: relative;
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            backdrop-filter: blur(20px);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .step-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: rgba(56, 189, 248, 0.4);
+            box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.5), 0 0 30px -10px rgba(56, 189, 248, 0.2);
+        }
+
+        .step-card:hover::before {
+            opacity: 1;
+        }
+
+        .step-number {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            color: var(--accent-primary);
+            margin-bottom: 20px;
+            display: block;
+            opacity: 0.7;
+        }
+
+        .icon-box {
+            width: 72px;
+            height: 72px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            color: var(--accent-primary);
+            transition: all 0.3s ease;
+        }
+
+        .step-card:hover .icon-box {
+            transform: rotate(10deg) scale(1.1);
+            background: rgba(56, 189, 248, 0.1);
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .step-desc {
+            color: var(--text-dim);
+            line-height: 1.6;
+            margin-bottom: 24px;
+            font-size: 1.05rem;
+        }
+
+        /* Detail List */
+        .detail-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: auto;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 0.95rem;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            transition: background 0.2s ease;
+        }
+
+        .detail-item:hover {
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .item-icon {
+            color: var(--accent-primary);
+            margin-top: 2px;
+        }
+
+        /* Special Highlights */
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .tag {
+            padding: 4px 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--text-dim);
+        }
+
+        .tag.board { color: var(--accent-tertiary); background: rgba(192, 132, 252, 0.1); }
+        .tag.keyword { color: var(--accent-primary); background: rgba(56, 189, 248, 0.1); }
+
+        /* Conditional Content */
+        .dry-run-info {
+            margin-top: 20px;
+            padding: 16px;
+            border-radius: 16px;
+            font-size: 0.9rem;
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .dry-run-info.true {
+            background: rgba(245, 158, 11, 0.1);
+            border: 1px dashed var(--warning);
+            color: var(--warning);
+        }
+
+        .dry-run-info.false {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid var(--success);
+            color: var(--success);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Feature Card (Expanded Details) */
+        .feature-card {
+            margin-top: 60px;
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.4), rgba(15, 23, 42, 0.4));
+            border-radius: 40px;
+            padding: 60px;
+            border: 1px solid var(--card-border);
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+        }
+
+        @media (min-width: 1024px) {
+            .feature-card {
+                grid-template-columns: 1fr 1.5fr;
+            }
+        }
+
+        .feature-text h3 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #fff, var(--accent-primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .feature-text p {
+            color: var(--text-dim);
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .resume-demo {
+            background: #fff;
+            border-radius: 20px;
+            padding: 30px;
+            color: #333;
+            box-shadow: 0 40px 80px -20px rgba(0, 0, 0, 0.8);
+            transform: rotate(-1deg);
+            position: relative;
+        }
+
+        .resume-demo::after {
+            content: 'AI OPTIMIZED';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--success);
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 800;
+        }
+
+        .resume-line {
+            height: 10px;
+            background: #eee;
+            margin-bottom: 12px;
+            border-radius: 5px;
+        }
+
+        .resume-line.highlight {
+            background: rgba(56, 189, 248, 0.2);
+            border-left: 4px solid var(--accent-primary);
+        }
+
+        /* Technical Operations Panel */
+        .ops-panel {
+            margin-top: 40px;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+        }
+
+        .ops-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--accent-primary);
+        }
+
+        .ops-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+        }
+
+        .ops-item h4 {
+            font-size: 0.95rem;
+            color: #fff;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .ops-item p {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            line-height: 1.5;
+        }
+
+        .ops-item code {
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-primary);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 100px;
+            text-align: center;
+            color: var(--text-dim);
+            padding-bottom: 40px;
+        }
+
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            opacity: 0.5;
+        }
+
+        .tech-item {
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* Scroll Progress */
+        #progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 4px;
+            background: linear-gradient(to right, var(--accent-primary), var(--accent-secondary));
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="progress-bar"></div>
+
+    <div class="container">
+        <header>
+            <div class="status-badge">
+                <div class="pulse"></div>
+                Engine v2.4 Active
+            </div>
+            <h1>The Intelligent Lifecycle</h1>
+            <p>A sophisticated automation pipeline powered by Gemini 1.5 Flash, designed to outpace traditional job hunting.</p>
+        </header>
+
+        <div class="controls">
+            <div class="mode-toggle">
+                <button class="mode-btn active" onclick="setMode('dry')">Dry Run Mode</button>
+                <button class="mode-btn" onclick="setMode('prod')">Production Mode</button>
+            </div>
+        </div>
+
+        <div class="process-grid">
+            <div class="connector connector-1"></div>
+            <div class="connector connector-2"></div>
+
+            <!-- STEP 1: DISCOVERY -->
+            <div class="step-card">
+                <span class="step-number">PHASE 01</span>
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                </div>
+                <h2>Search & Discovery</h2>
+                <p class="step-desc">The bot scans top portals using specialized search vectors and filtered keywords.</p>
+                
+                <div class="detail-list">
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        <span><strong>Boards:</strong> Gupy, LinkedIn, Vagas.com</span>
+                    </div>
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        <span><strong>Logic:</strong> Headless browser crawling with CDP remote debugging.</span>
+                    </div>
+                </div>
+
+                <div class="badge-row">
+                    <span class="tag board">Gupy</span>
+                    <span class="tag board">LinkedIn</span>
+                    <span class="tag keyword">Salesforce</span>
+                    <span class="tag keyword">Apex</span>
+                    <span class="tag keyword">LWC</span>
+                </div>
+            </div>
+
+            <!-- STEP 2: INTELLIGENCE -->
+            <div class="step-card">
+                <span class="step-number">PHASE 02</span>
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <h2>AI Intelligence</h2>
+                <p class="step-desc">Gemini analyzes the Job Description vs your Profile to find the perfect match.</p>
+                
+                <div class="detail-list">
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        <span><strong>Scoring:</strong> 1-10 compatibility score based on skills & experience.</span>
+                    </div>
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        <span><strong>Threshold:</strong> Only applies if score ≥ MIN_SCORE (usually 6).</span>
+                    </div>
+                </div>
+
+                <div class="badge-row">
+                    <span class="tag" style="color:var(--accent-secondary)">Gemini 1.5 Flash</span>
+                    <span class="tag" style="color:var(--accent-secondary)">Skill Gap Analysis</span>
+                </div>
+            </div>
+
+            <!-- STEP 3: EXECUTION -->
+            <div class="step-card">
+                <span class="step-number">PHASE 03</span>
+                <div class="icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                </div>
+                <h2>Auto-Apply</h2>
+                <p class="step-desc">Automated form filling and submission with human-like interaction delays.</p>
+                
+                <div class="detail-list">
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        <span><strong>Forms:</strong> Fills info, salary, availability, and custom questions.</span>
+                    </div>
+                </div>
+
+                <div id="dry-run-true" class="dry-run-info true" style="display: block;">
+                    <strong>Dry Run: Active</strong><br>
+                    Simulation mode. Fills all forms and generates content, but stops BEFORE clicking "Submit".
+                </div>
+                <div id="dry-run-false" class="dry-run-info false">
+                    <strong>Production: Active</strong><br>
+                    Live mode. Clicks "Submit" and officially applies to the job.
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW: TECHNICAL OPERATIONS -->
+        <div class="ops-panel">
+            <div class="ops-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"/><path d="M12 14V8"/><path d="M12 18h.01"/></svg>
+                Technical Operations Guide
+            </div>
+            <div class="ops-grid">
+                <div class="ops-item">
+                    <h4>How to Start</h4>
+                    <p>1. <code>npm run chrome</code> to open debug browser.<br>
+                       2. <strong>Sign In</strong> manually to your portals.<br>
+                       3. <code>npm start</code> to launch the AI engine.</p>
+                </div>
+                <div class="ops-item">
+                    <h4>How to Stop</h4>
+                    <p>Press <code>Ctrl + C</code> in your terminal to immediately terminate the process and close the engine.</p>
+                </div>
+                <div class="ops-item">
+                    <h4>Approval & Auto</h4>
+                    <p>Set <code>DRY_RUN=true</code> to review forms before they submit. Set to <code>false</code> for 100% hands-free automation.</p>
+                </div>
+                <div class="ops-item">
+                    <h4>Add Job Boards</h4>
+                    <p>Edit <code>config/sites.json</code>. Add a new site object with the search URL and step-by-step instructions.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- DEEP DIVE: RESUME TAILORING -->
+        <div class="feature-card">
+            <div class="feature-text">
+                <span class="tag" style="color:var(--accent-tertiary)">Core Feature</span>
+                <h3>Resume Tailoring</h3>
+                <p>The bot doesn't just send a generic PDF. For every job, it creates a unique version of your resume optimized for ATS (Applicant Tracking Systems).</p>
+                
+                <div class="detail-list">
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        <span><strong>Anonymization:</strong> PII (Email/Phone) is hidden during AI processing for privacy.</span>
+                    </div>
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        <span><strong>Re-Ordering:</strong> AI puts the most relevant bullet points and skills at the top.</span>
+                    </div>
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        <span><strong>Anti-Fabrication:</strong> Strict validation ensures the AI never "invents" skills you don't have.</span>
+                    </div>
+                    <div class="detail-item">
+                        <svg class="item-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        <span><strong>PDF Engine:</strong> Headless Chrome prints the optimized HTML to a professional PDF.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume-demo">
+                <div style="width: 40%; height: 15px; background: #333; margin-bottom: 20px;"></div>
+                <div class="resume-line highlight" style="width: 100%;"></div>
+                <div class="resume-line" style="width: 90%;"></div>
+                <div class="resume-line" style="width: 95%;"></div>
+                <br>
+                <div style="width: 30%; height: 12px; background: #666; margin-bottom: 10px;"></div>
+                <div class="resume-line highlight" style="width: 100%;"></div>
+                <div class="resume-line highlight" style="width: 85%;"></div>
+                <div class="resume-line" style="width: 92%;"></div>
+                <div class="resume-line" style="width: 88%;"></div>
+                <br>
+                <div style="width: 25%; height: 12px; background: #666; margin-bottom: 10px;"></div>
+                <div class="resume-line" style="width: 100%;"></div>
+                <div class="resume-line" style="width: 90%;"></div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 AI Job Bot Command Center</p>
+            <div class="tech-stack">
+                <span class="tech-item">PLAYWRIGHT</span>
+                <span class="tech-item">GEMINI AI</span>
+                <span class="tech-item">TYPESCRIPT</span>
+                <span class="tech-item">SQLITE</span>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function setMode(mode) {
+            const btns = document.querySelectorAll('.mode-btn');
+            const trueInfo = document.getElementById('dry-run-true');
+            const falseInfo = document.getElementById('dry-run-false');
+
+            btns.forEach(btn => btn.classList.remove('active'));
+            
+            if (mode === 'dry') {
+                btns[0].classList.add('active');
+                trueInfo.style.display = 'block';
+                falseInfo.style.display = 'none';
+            } else {
+                btns[1].classList.add('active');
+                trueInfo.style.display = 'none';
+                falseInfo.style.display = 'block';
+            }
+        }
+
+        // Scroll Progress Bar
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+    </script>
+</body>
+</html>

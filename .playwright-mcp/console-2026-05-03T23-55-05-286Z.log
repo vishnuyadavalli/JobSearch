@@ -1,0 +1,18 @@
+[      87ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.ziprecruiter.com/observations/observe:0
+[    1503ms] [INFO] ⏳ measure_backend_time: 1064ms @ :57
+[    1512ms] [INFO] ⏳ measure_site_init: 1491.8ms @ :57
+[    1512ms] [INFO] ⏳ measure_core_bottom: 4ms @ :57
+[    1743ms] [LOG] [experiments-client] No variant assigned to flag: add-ja-to-for-you experiment:  warn @ :57
+[    1970ms] [WARNING] A preload for 'https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute. @ https://www.glassdoor.com/job-search-next/assets/_next/static/chunks/8915-938552cb9fb5377f.js:0
+[    2001ms] [LOG] [experiments-client] No variant assigned to flag: oaop-logged-in-external-applies experiment:  warn @ :57
+[    4022ms] [LOG] {} @ :57
+[    4027ms] [LOG] {user registration date: undefined, user registration month: undefined, user email id: undefined, glassdoor admin: undefined, locked state: locked} @ :57
+[    4027ms] [LOG] no DL user id @ :57
+[    4028ms] [LOG] no stored DL user id @ :57
+[    4033ms] [LOG] [Core Web Vitals] Beginning tag 'CHTML - Core Web Vitals - Initialization' @ :57
+[    4034ms] [LOG] [Core Web Vitals] Beginning to load Web Vitals script @ :57
+[    4034ms] [LOG] [Core Web Vitals] Ending tag 'Core Web Vitals - Initialization' @ :57
+[    4099ms] [LOG] [Core Web Vitals] webVitals and / or webVitals.flushQueue not present (K); false false @ :57
+[    4200ms] [LOG] [Core Web Vitals] Loaded Web Vitals script @ :57
+[    4204ms] [LOG] [Core Web Vitals] Adding to queue: {"name":"FCP","value":1240,"rating":"good","delta":1240,"entries":[{"name":"first-contentful-paint","entryType":"paint","startTime":1240,"duration":0,"paintTime":1192.9000000059605,"presentationTime":1240}],"id":"v5-1777852509486-5046303720042","navigationType":"navigate"} @ :57
+[    4526ms] [LOG] [Core Web Vitals] Adding to queue: {"name":"TTFB","value":70.2999999821186,"rating":"good","delta":70.2999999821186,"entries":[{"name":"https://www.glassdoor.com/Job/united-states-salesforce-jobs-SRCH_IL.0,13_IN1_KO14,24.htm","entryType":"navigation","startTime":0,"duration":4461.699999988079,"initiatorType":"navigation","deliveryType":"","nextHopProtocol":"h3","renderBlockingStatus":"non-blocking","contentEncoding":"br","workerStart":2.699999988079071,"workerRouterEvaluationStart":0,"workerCacheLookupStart":0,"workerMatchedSourceType":"","workerFinalSourceType":"","redirectStart":0,"redirectEnd":0,"fetchStart":9.099999994039536,"domainLookupStart":44.099999994039536,"domainLookupEnd":44.099999994039536,"connectStart":44.099999994039536,"secureConnectionStart":44.099999994039536,"connectEnd":44.099999994039536,"requestStart":44.5,"responseStart":70.2999999821186,"firstInterimResponseStart":70.2999999821186,"finalResponseHeadersStart":967,"responseEnd":1063.699999988079,"transferSize":122264,"encodedBodySize":121964,"decodedBodySize":900272,"responseStatus":200,"serverTiming":[{"name":"cfCacheStatus","duration":0,"description":"DYNAMIC"},{"name":"cfEdge","duration":13,"description":""},{"name":"cfOrigin","duration":877,"description":""},{"name":"cfExtPri","duration":0,"description":""}],"unloadEventStart":0,"unloadEventEnd":0,"domInteractive":1432.7999999821186,"domContentLoadedEventStart":1436,"domContentLoadedEventEnd":1436.199999988079,"domComplete":4461,"loadEventStart":4461,"loadEventEnd":4461.699999988079,"type":"navigate","redirectCount":0,"activationStart":0,"criticalCHRestart":0,"notRestoredReasons":null,"confidence":{"randomizedTriggerRate":0.4994798,"value":"high"}}],"id":"v5-1777852509486-3056102080781","navigationType":"navigate"} @ :57

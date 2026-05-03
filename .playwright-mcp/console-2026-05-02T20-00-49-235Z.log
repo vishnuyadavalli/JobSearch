@@ -1,0 +1,26 @@
+[    -101ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://employability-portal.gupy.io/api/autocomplete/Salesforce:0
+[    -100ms] [ERROR] Error: Request failed with status code 404
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:6345
+    at https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:8791
+    at XMLHttpRequest.E (https://portal.gupy.io/_next/static/chunks/669-5c9db18967fad0c9.js:1:794) @ :57
+[    1933ms] [WARNING] Element with id: savedSearchList not found @ :57
+[    1934ms] [WARNING] Element with id: savedSearchUrl not found @ :57
+[    1934ms] [WARNING] Element with id: isMergeSignInSignUpV2Enabled not found @ :57
+[    1935ms] [WARNING] Element with id: mergeSignInSignUpLixValue not found @ :57
+[    1935ms] [WARNING] No outlet was found with a data-modal attribute equal to the provided dataCustomOutlet param base-contextual-sign-in-modal @ :57
+[    1946ms] Uncaught TypeError: Cannot read properties of null (reading 'addEventListener')
+    at Bf (https://static.licdn.com/aero-v1/sc/h/8jm57ux2r3g1t2vqppt5fdqf:1:430163)
+    at rp (https://static.licdn.com/aero-v1/sc/h/8jm57ux2r3g1t2vqppt5fdqf:1:463392)
+    at E (https://static.licdn.com/aero-v1/sc/h/8jm57ux2r3g1t2vqppt5fdqf:1:1586134)
+    at <anonymous> (https://static.licdn.com/aero-v1/sc/h/8jm57ux2r3g1t2vqppt5fdqf:1:1592442)
+[    2046ms] [WARNING] [GSI_LOGGER]: Your client application may not display the Google One Tap in its default position. When FedCM becomes mandatory, One Tap only displays in the default position. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#layout @ :57
+[    2047ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ :57
+[    2050ms] [WARNING] [GSI_LOGGER]: Currently, you disable FedCM on Google One Tap. FedCM for One Tap will become mandatory starting Oct 2024, and you won’t be able to disable it. Refer to the migration guide to update your code accordingly to ensure users will not be blocked from logging in. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration @ :57
+[    2293ms] [LOG] %c EvalError
+    at pu (https://client.protechts.net/PXdOjV695v/main.min.js:2:71099)
+    at rw (https://client.protechts.net/PXdOjV695v/main.min.js:2:77283)
+    at KM (https://client.protechts.net/PXdOjV695v/main.min.js:2:229411)
+    at KK (https://client.protechts.net/PXdOjV695v/main.min.js:2:229041)
+    at https://client.protechts.net/PXdOjV695v/main.min.js:2:230764
+    at https://client.protechts.net/PXdOjV695v/main.min.js:2:230770
+    at https://client.protechts.net/PXdOjV695v/main.min.js:2:231235 @ https://client.protechts.net/PXdOjV695v/main.min.js:1

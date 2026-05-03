@@ -1,0 +1,25 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - progressbar [ref=e6]:
+      - img [ref=e7]
+    - link "Candidate support" [ref=e9] [cursor=pointer]:
+      - /url: https://suporte-candidatos.gupy.io/s/suporte?language=pt_BR
+      - text: "?"
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e10]:
+        - button "Dismiss cookie message" [ref=e11] [cursor=pointer]: ×
+        - generic [ref=e12]:
+          - generic [ref=e14]:
+            - text: By clicking “Accept cookies,” you agree to the storing of cookies on your device to improve site navigation, analyze site usage, and assist in our marketing efforts.
+            - link "Cookie Notice" [ref=e15] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Privacy Notice" [ref=e16] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-privacidade-site
+          - generic [ref=e17]:
+            - generic "Reject All" [ref=e19] [cursor=pointer]:
+              - generic "Reject" [ref=e20]: Reject All
+            - generic "Accept Cookies" [ref=e21] [cursor=pointer]:
+              - generic "Accept" [ref=e22]: Accept Cookies
+            - generic "Cookie Settings" [ref=e24] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"

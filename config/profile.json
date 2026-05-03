@@ -1,0 +1,70 @@
+{
+  "name": "Pujitha Kadiyala",
+  "email": "",
+  "phone": "",
+  "linkedin": "",
+  "github": "",
+  "portfolio": "",
+  "resume_path": "C:/Users/vishn/Downloads/PUJITHA KADIYALA Resume.pdf",
+  "professional_title": "Sr. Salesforce Administrator/Developer",
+  "years_experience": 11,
+  "main_stack": [
+    "Salesforce",
+    "Apex",
+    "Visualforce",
+    "Lightning Web Components (LWC)",
+    "REST/SOAP APIs",
+    "Marketing Cloud",
+    "SFCC",
+    "Agentforce",
+    "AI",
+    "Vector Databases",
+    "Product Manager"
+  ],
+  "professional_summary": "Experienced Sr. Salesforce Administrator/Developer with 11 years of expertise in designing, implementing, and optimizing Salesforce solutions. Proven track record in leading complex projects and delivering scalable solutions in Salesforce CRM, Marketing and e-Commerce platforms.",
+  "salary_expectation": "Negotiable",
+  "work_model": [
+    "remote",
+    "hybrid"
+  ],
+  "city": "United States",
+  "availability": "Immediate",
+  "search_keywords": [
+    "Salesforce Administrator",
+    "Salesforce Developer",
+    "Salesforce Architect",
+    "Salesforce CRM",
+    "Salesforce Product",
+    "AI Product Manager",
+    "Salesforce Product Manager"
+  ],
+  "experiences": [
+    {
+      "company": "Canyon Bicycles US",
+      "role": "Senior Salesforce Administrator/Developer",
+      "period": "01/2015 - Present",
+      "description": "Spearheaded Salesforce integration using REST/SOAP APIs. Created Lightning components and Visualforce pages. Managed Salesforce Marketing Cloud and SFCC e-commerce solutions."
+    },
+    {
+      "company": "Cognizant Technology Solutions",
+      "role": "Researcher",
+      "period": "01/2013 - 08/2015",
+      "description": "Using qualitative and quantitative techniques to interpret business trends. Conducting in-depth data analyses."
+    }
+  ],
+  "databases": [
+    "SOQL",
+    "SOSL",
+    "Vector"
+  ],
+  "methodologies": [
+    "Agile",
+    "Scrum"
+  ],
+  "extra_info": {
+    "education": "Master's in Management (International Business) - Jawaharlal Nehru Technological University",
+    "languages": "English",
+    "certifications": "",
+    "differentiator": "Member of Salesforce Architects Community and Contributor to Salesforce Developer Forum."
+  }
+}

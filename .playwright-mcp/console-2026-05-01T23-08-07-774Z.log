@@ -1,0 +1,1 @@
+[  -69200ms] [ERROR] Access to manifest at 'https://gupy.gupy.io/candidates/manifest.json' from origin 'https://gaugecarreiras.gupy.io' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://gaugecarreiras.gupy.io/candidates/jobs/10953943/apply?jobBoardSource=gupy_portal:0

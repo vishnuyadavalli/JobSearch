@@ -1,0 +1,39 @@
+[  -52130ms] [WARNING] A preload for 'https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute. @ https://www.glassdoor.com/job-search-next/assets/_next/static/chunks/8915-938552cb9fb5377f.js:0
+[  -46181ms] [ERROR] Not signed in with the identity provider. @ https://www.glassdoor.com/Job/united-states-salesforce-jobs-SRCH_IL.0,13_IN1_KO14,24.htm:0
+[  -42958ms] [WARNING] The resource https://www.glassdoor.com/job-search-next/assets/_next/static/css/cb8cb21b78446e88.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.glassdoor.com/Job/united-states-salesforce-jobs-SRCH_IL.0,13_IN1_KO14,24.htm:0
+[  -42958ms] [WARNING] The resource https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.glassdoor.com/Job/united-states-salesforce-jobs-SRCH_IL.0,13_IN1_KO14,24.htm:0
+[  -13033ms] [WARNING] The resource https://www.glassdoor.com/job-search-next/assets/_next/static/css/cb8cb21b78446e88.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.glassdoor.com/Job/united-states-salesforce-jobs-SRCH_IL.0,13_IN1_KO14,24.htm:0
+[  -13033ms] [WARNING] The resource https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.glassdoor.com/Job/united-states-salesforce-jobs-SRCH_IL.0,13_IN1_KO14,24.htm:0
+[  -52442ms] [WARNING] gd-perf.js: Error in measure 'measure_backend_time': InvalidAccessError: Failed to execute 'measure' on 'Performance': 'responseEnd' is empty: either the event hasn't happened yet, or it would provide cross-origin timing information. @ :57
+[  -52437ms] [INFO] ⏳ measure_site_init: 1360.2ms @ :57
+[  -52437ms] [INFO] ⏳ measure_core_bottom: 2.4ms @ :57
+[  -52188ms] [LOG] [experiments-client] No variant assigned to flag: add-ja-to-for-you experiment:  warn @ :57
+[  -52106ms] [LOG] [experiments-client] No variant assigned to flag: oaop-logged-in-external-applies experiment:  warn @ :57
+[  -51654ms] [INFO] SR cached @ :57
+[  -51651ms] [INFO] Event: SW: success [cached] true @ :57
+[  -51070ms] [LOG] Object @ :57
+[  -51064ms] [LOG] Object @ :57
+[  -51063ms] [LOG] no DL user id @ :57
+[  -51062ms] [LOG] no stored DL user id @ :57
+[  -51057ms] [LOG] [Core Web Vitals] Beginning tag 'CHTML - Core Web Vitals - Initialization' @ :57
+[  -51057ms] [LOG] [Core Web Vitals] Beginning to load Web Vitals script @ :57
+[  -51056ms] [LOG] [Core Web Vitals] Ending tag 'Core Web Vitals - Initialization' @ :57
+[  -50988ms] [LOG] [Core Web Vitals] webVitals and / or webVitals.flushQueue not present (K); false false @ :57
+[  -50818ms] [LOG] [Core Web Vitals] Loaded Web Vitals script @ :57
+[  -50815ms] [LOG] [Core Web Vitals] Adding to queue: {"name":"FCP","value":1260,"rating":"good","delta":1260,"entries":[{"name":"first-contentful-paint","entryType":"paint","startTime":1260,"duration":0,"paintTime":1216.1000000238419,"presentationTime":1260}],"id":"v5-1777851813564-2596459455152","navigationType":"navigate"} @ :57
+[  -49192ms] [LOG] Object @ :57
+[  -49191ms] [LOG] Object @ :57
+[  -49190ms] [LOG] no DL user id @ :57
+[  -49189ms] [LOG] no stored DL user id @ :57
+[  -49186ms] [LOG] [Core Web Vitals] Beginning tag 'CHTML - Core Web Vitals - Initialization' @ :57
+[  -49185ms] [LOG] [Core Web Vitals] Skipping load for CWV script because not on RS initialization event and / or already began loading script @ :57
+[  -49185ms] [LOG] [Core Web Vitals] Ending tag 'Core Web Vitals - Initialization' @ :57
+[  -49124ms] [LOG] [Core Web Vitals] Flushing queue on event (J): pane viewed @ :57
+[  -49123ms] [LOG] [Core Web Vitals] Parsing CWV entry @ :57
+[  -49122ms] [LOG] [Core Web Vitals] Queue flushed (I) @ :57
+[  -48692ms] [LOG] [Core Web Vitals] Adding to queue: {"name":"TTFB","value":1038.1000000238419,"rating":"needs-improvement","delta":1038.1000000238419,"entries":[{"name":"https://www.glassdoor.com/Job/united-states-salesforce-jobs-SRCH_IL.0,13_IN1_KO14,24.htm","entryType":"navigation","startTime":0,"duration":5072.100000023842,"initiatorType":"navigation","deliveryType":"","nextHopProtocol":"h2","renderBlockingStatus":"non-blocking","contentEncoding":"br","workerStart":0,"workerRouterEvaluationStart":0,"workerCacheLookupStart":0,"workerMatchedSourceType":"","workerFinalSourceType":"","redirectStart":0,"redirectEnd":0,"fetchStart":1.2000000178813934,"domainLookupStart":4.800000011920929,"domainLookupEnd":17.700000017881393,"connectStart":17.700000017881393,"secureConnectionStart":52.20000001788139,"connectEnd":83,"requestStart":83.2000000178814,"responseStart":1038.1000000238419,"firstInterimResponseStart":0,"finalResponseHeadersStart":1038.1000000238419,"responseEnd":1441,"transferSize":123505,"encodedBodySize":123205,"decodedBodySize":905329,"responseStatus":200,"serverTiming":[{"name":"cfCacheStatus","duration":0,"description":"DYNAMIC"},{"name":"cfEdge","duration":6,"description":""},{"name":"cfOrigin","duration":923,"description":""}],"unloadEventStart":0,"unloadEventEnd":0,"domInteractive":1578.7000000178814,"domContentLoadedEventStart":1931.300000011921,"domContentLoadedEventEnd":1932.2000000178814,"domComplete":5057.300000011921,"loadEventStart":5070.300000011921,"loadEventEnd":5072.100000023842,"type":"navigate","redirectCount":0,"activationStart":0,"criticalCHRestart":0,"notRestoredReasons":null,"confidence":{"randomizedTriggerRate":0.4994798,"value":"high"}}],"id":"v5-1777851813564-9504041984491","navigationType":"navigate"} @ :57
+[  -46338ms] [LOG] [experiments-client] No variant assigned to flag: web-sihp-personalized-summary experiment:  warn @ :57
+[  -46338ms] [TABLE] Object @ :57
+[  -46191ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ :57
+[  -41917ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ :57
+[  -41894ms] [ERROR] One Tap error Object @ :57

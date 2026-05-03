@@ -1,0 +1,12 @@
+[      75ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.ziprecruiter.com/observations/observe:0
+[     467ms] [ERROR] Creating a worker from 'blob:https://www.ziprecruiter.com/9a70b8f4-9f50-44bf-b15c-1d1328147aee' violates the following Content Security Policy directive: "script-src https://www.ziprecruiter.com 'self' https://accounts.google.com https://global.ketchcdn.com https://*.ketchjs.com 'nonce--8a48Dx0QOy5S15nU4d10g' data: https://challenges.cloudflare.com". Note that 'worker-src' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://www.ziprecruiter.com/njs/lohp/v1/_next/static/chunks/03068b15-8ff4731b96a69e1c.js:1
+[    1039ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at rZ (https://www.ziprecruiter.com/njs/lohp/v1/_next/static/chunks/0937d497-8be6c9ba45d75492.js:1:36742)
+    at id (https://www.ziprecruiter.com/njs/lohp/v1/_next/static/chunks/0937d497-8be6c9ba45d75492.js:1:87963)
+    at sh (https://www.ziprecruiter.com/njs/lohp/v1/_next/static/chunks/0937d497-8be6c9ba45d75492.js:1:128653)
+    at https://www.ziprecruiter.com/njs/lohp/v1/_next/static/chunks/0937d497-8be6c9ba45d75492.js:1:123539
+    at sr (https://www.ziprecruiter.com/njs/lohp/v1/_next/static/chunks/0937d497-8be6c9ba45d75492.js:1:123640)
+    at sq (https://www.ziprecruiter.com/njs/lohp/v1/_next/static/chunks/0937d497-8be6c9ba45d75492.js:1:150210)
+    at MessagePort.j (https://www.ziprecruiter.com/njs/lohp/v1/_next/static/chunks/812-504fe95b73464d3a.js:32:3137)
+[    4985ms] [WARNING] The resource https://www.ziprecruiter.com/assets/static/img/homepage/phil-cartoon-dark-640.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ziprecruiter.com/:0
+[    4985ms] [WARNING] The resource https://www.ziprecruiter.com/assets/static/img/homepage/green_underline.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ziprecruiter.com/:0

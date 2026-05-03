@@ -1,0 +1,717 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - link "ZipRecruiter Homepage" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - generic "ZipRecruiter" [ref=e9]:
+          - img "ZipRecruiter" [ref=e10]
+      - generic [ref=e15]:
+        - search [ref=e17]:
+          - generic [ref=e19]:
+            - img [ref=e21]
+            - generic [ref=e24]: Search for job title or keyword
+            - combobox "Search for job title or keyword" [ref=e25]: Salesforce in United States
+            - button "Search" [ref=e27] [cursor=pointer]:
+              - paragraph [ref=e28]: Search
+        - generic [ref=e30]:
+          - button [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+          - generic:
+            - generic: "1"
+      - navigation [ref=e39]:
+        - generic [ref=e40]:
+          - list [ref=e41]:
+            - listitem [ref=e42]:
+              - link "Jobs" [ref=e43] [cursor=pointer]:
+                - /url: /jobs-search
+                - generic [ref=e44]: Jobs
+          - link "Log In" [ref=e45] [cursor=pointer]:
+            - /url: /authn/login?realm=candidates
+            - paragraph [ref=e46]: Log In
+  - main [ref=e49]:
+    - generic [ref=e51]:
+      - generic [ref=e52]:
+        - paragraph [ref=e54]: 814 Salesforce jobs in United States
+        - article [ref=e57]:
+          - generic [ref=e58]:
+            - generic [ref=e59]:
+              - generic [ref=e60]:
+                - img [ref=e63]
+                - paragraph [ref=e67]:
+                  - link "CAI" [ref=e68] [cursor=pointer]:
+                    - /url: /co/CAI/Jobs/-in-Trenton,NJ?uuid=augWghDOYGszYl6EruKQPXotiiQ%3D&radius=25
+              - button "Save job for later" [ref=e71] [cursor=pointer]:
+                - img [ref=e72]
+            - generic [ref=e75]:
+              - button "View Senior Salesforce Developer" [ref=e76] [cursor=pointer]:
+                - heading "Senior Salesforce Developer" [level=2] [ref=e79]
+              - generic [ref=e80]:
+                - paragraph [ref=e81]:
+                  - link "Trenton, NJ" [ref=e82] [cursor=pointer]:
+                    - /url: /jobs-search?location=Trenton%2CNJ&search=Salesforce
+                - paragraph [ref=e86]: $65 - $70/hr
+        - article [ref=e89]:
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - img "Salesforce Administrator" [ref=e95]
+                - paragraph [ref=e96]:
+                  - link "TEKsystems" [ref=e97] [cursor=pointer]:
+                    - /url: /co/TEKsystems/Jobs/-in-Holt,MI?uuid=GQWzOTpeN7kPCSV3FePCKNI3aW8%3D&radius=25
+              - button "Save job for later" [ref=e100] [cursor=pointer]:
+                - img [ref=e101]
+            - generic [ref=e103]:
+              - generic [ref=e104]:
+                - button "View Salesforce Administrator" [ref=e105] [cursor=pointer]:
+                  - heading "Salesforce Administrator" [level=2] [ref=e108]
+                - generic [ref=e109]:
+                  - paragraph [ref=e110]:
+                    - link "Holt, MI" [ref=e111] [cursor=pointer]:
+                      - /url: /jobs-search?location=Holt%2CMI&search=Salesforce
+                  - paragraph [ref=e115]: $40 - $60/hr
+              - paragraph [ref=e118]: New
+        - article [ref=e121]:
+          - generic [ref=e122]:
+            - generic [ref=e123]:
+              - generic [ref=e124]:
+                - img "Senior Software Engineer -Salesforce" [ref=e127]
+                - paragraph [ref=e128]:
+                  - link "Liberty Mutual" [ref=e129] [cursor=pointer]:
+                    - /url: /co/Liberty-Mutual/Jobs/-in-Columbus,OH?uuid=%2BTKnLmi08uz4FgMNtBOOpDWfVug%3D&radius=25
+              - button "Save job for later" [ref=e132] [cursor=pointer]:
+                - img [ref=e133]
+            - generic [ref=e136]:
+              - button "View Senior Software Engineer -Salesforce" [ref=e137] [cursor=pointer]:
+                - heading "Senior Software Engineer -Salesforce" [level=2] [ref=e140]
+              - generic [ref=e141]:
+                - paragraph [ref=e142]:
+                  - link "Columbus, OH" [ref=e143] [cursor=pointer]:
+                    - /url: /jobs-search?location=Columbus%2COH&search=Salesforce
+                - generic [ref=e145]:
+                  - paragraph [ref=e147]: $121.20K - $148.30K/yr
+                  - button "Estimated Pay Info" [ref=e149] [cursor=pointer]:
+                    - generic [ref=e150]:
+                      - paragraph [ref=e151]: Estimated pay
+                      - img "Estimated pay" [ref=e152]
+        - article [ref=e157]:
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - generic [ref=e160]:
+                - img "Sales Development Representative" [ref=e163]
+                - paragraph [ref=e164]:
+                  - link "Brinks" [ref=e165] [cursor=pointer]:
+                    - /url: /co/Brinks/Jobs/-in-Coppell,TX?uuid=wXSWpL69YV9rDhQJvE11dKWkbh0%3D&radius=25
+              - button "Save job for later" [ref=e168] [cursor=pointer]:
+                - img [ref=e169]
+            - generic [ref=e172]:
+              - button "View Sales Development Representative" [ref=e173] [cursor=pointer]:
+                - heading "Sales Development Representative" [level=2] [ref=e176]
+              - generic [ref=e177]:
+                - paragraph [ref=e178]:
+                  - link "Coppell, TX" [ref=e179] [cursor=pointer]:
+                    - /url: /jobs-search?location=Coppell%2CTX&search=Salesforce
+                  - text: · On-site +1
+                - paragraph [ref=e183]: $75K/yr
+        - article [ref=e186]:
+          - generic [ref=e187]:
+            - generic [ref=e188]:
+              - generic [ref=e189]:
+                - img "Salesforce Lead Software Engineer" [ref=e192]
+                - paragraph [ref=e193]:
+                  - link "Fannie Mae" [ref=e194] [cursor=pointer]:
+                    - /url: /co/Fannie-Mae/Jobs/-in-Reston,VA?uuid=3X1tY6n1cwRrMq9uIm51HUdLcVQ%3D&radius=25
+              - button "Save job for later" [ref=e197] [cursor=pointer]:
+                - img [ref=e198]
+            - generic [ref=e201]:
+              - button "View Salesforce Lead Software Engineer" [ref=e202] [cursor=pointer]:
+                - heading "Salesforce Lead Software Engineer" [level=2] [ref=e205]
+              - generic [ref=e206]:
+                - paragraph [ref=e207]:
+                  - link "Reston, VA" [ref=e208] [cursor=pointer]:
+                    - /url: /jobs-search?location=Reston%2CVA&search=Salesforce
+                - paragraph [ref=e212]: $141K - $184K/yr
+        - article [ref=e215]:
+          - generic [ref=e216]:
+            - generic [ref=e217]:
+              - generic [ref=e218]:
+                - img "Senior Salesforce Engineer- Financial Services Cloud" [ref=e221]
+                - paragraph [ref=e222]:
+                  - link "Midland States Bank" [ref=e223] [cursor=pointer]:
+                    - /url: /co/Midland-States-Bank/Jobs/-in-Effingham,IL?uuid=aCABlMfgjHDxkzrz%2Ff3ofhqhdzE%3D&radius=25
+              - button "Save job for later" [ref=e226] [cursor=pointer]:
+                - img [ref=e227]
+            - generic [ref=e230]:
+              - button "View Senior Salesforce Engineer- Financial Services Cloud" [ref=e231] [cursor=pointer]:
+                - heading "Senior Salesforce Engineer- Financial Services Cloud" [level=2] [ref=e234]
+              - generic [ref=e235]:
+                - paragraph [ref=e236]:
+                  - link "Effingham, IL" [ref=e237] [cursor=pointer]:
+                    - /url: /jobs-search?location=Effingham%2CIL&search=Salesforce
+                - paragraph [ref=e241]: $88K - $130K/yr
+        - article [ref=e244]:
+          - generic [ref=e245]:
+            - generic [ref=e246]:
+              - generic [ref=e247]:
+                - img "Client Account Coordinator ($21/hr)" [ref=e250]
+                - paragraph [ref=e251]:
+                  - link "Kelly Services" [ref=e252] [cursor=pointer]:
+                    - /url: /co/Kelly-Services/Jobs/-in-Groveport,OH?uuid=H5%2FHNY%2FJjWZiiJOWOjCMirNwPbI%3D&radius=25
+              - button "Save job for later" [ref=e255] [cursor=pointer]:
+                - img [ref=e256]
+            - generic [ref=e259]:
+              - button "View Client Account Coordinator ($21/hr)" [ref=e260] [cursor=pointer]:
+                - heading "Client Account Coordinator ($21/hr)" [level=2] [ref=e263]
+              - generic [ref=e264]:
+                - paragraph [ref=e265]:
+                  - link "Groveport, OH" [ref=e266] [cursor=pointer]:
+                    - /url: /jobs-search?location=Groveport%2COH&search=Salesforce
+                - paragraph [ref=e270]: $21/hr
+        - article [ref=e273]:
+          - generic [ref=e274]:
+            - generic [ref=e275]:
+              - generic [ref=e276]:
+                - img "Salesforce Engineer II" [ref=e279]
+                - paragraph [ref=e280]:
+                  - link "PenFed Credit Union" [ref=e281] [cursor=pointer]:
+                    - /url: /co/PenFed-Credit-Union/Jobs/-in-Mclean,VA?uuid=wav83ELS6WsCXKVKaoNUS7vGI1g%3D&radius=25
+              - button "Save job for later" [ref=e284] [cursor=pointer]:
+                - img [ref=e285]
+            - generic [ref=e288]:
+              - button "View Salesforce Engineer II" [ref=e289] [cursor=pointer]:
+                - heading "Salesforce Engineer II" [level=2] [ref=e292]
+              - generic [ref=e293]:
+                - paragraph [ref=e294]:
+                  - link "Mclean, VA" [ref=e295] [cursor=pointer]:
+                    - /url: /jobs-search?location=Mclean%2CVA&search=Salesforce
+                  - text: · Hybrid
+                - generic [ref=e297]:
+                  - paragraph [ref=e299]: $56 - $74.25/hr
+                  - button "Estimated Pay Info" [ref=e301] [cursor=pointer]:
+                    - generic [ref=e302]:
+                      - paragraph [ref=e303]: Estimated pay
+                      - img "Estimated pay" [ref=e304]
+        - article [ref=e309]:
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - generic [ref=e312]:
+                - img "Salesforce Developer" [ref=e315]
+                - paragraph [ref=e316]:
+                  - link "Stellar IT Solutions LLC" [ref=e317] [cursor=pointer]:
+                    - /url: /co/Stellar-IT-Solutions-LLC/Jobs/-in-Irving,PA?uuid=HBqG1Z3UF9MoD3uXRs3HeEHY2MA%3D&radius=25
+              - button "Save job for later" [ref=e320] [cursor=pointer]:
+                - img [ref=e321]
+            - generic [ref=e323]:
+              - generic [ref=e324]:
+                - button "View Salesforce Developer" [ref=e325] [cursor=pointer]:
+                  - heading "Salesforce Developer" [level=2] [ref=e328]
+                - generic [ref=e329]:
+                  - paragraph [ref=e330]:
+                    - link "Irving, PA" [ref=e331] [cursor=pointer]:
+                      - /url: /jobs-search?location=Irving%2CPA&search=Salesforce
+                  - paragraph [ref=e335]: $55 - $60/hr
+              - generic [ref=e336]:
+                - paragraph [ref=e338]: New
+                - generic [ref=e340] [cursor=pointer]:
+                  - img "Quick apply" [ref=e341]
+                  - paragraph [ref=e343]: Quick apply
+        - article [ref=e346]:
+          - generic [ref=e347]:
+            - generic [ref=e348]:
+              - generic [ref=e349]:
+                - img [ref=e352]
+                - paragraph [ref=e356]:
+                  - link "AAA Mountain West Group" [ref=e357] [cursor=pointer]:
+                    - /url: /co/AAA-Mountain-West-Group/Jobs/-in-Walnut-Creek,CA?uuid=h3R4dK7gCzF%2FaEjJYN5mDaPeKFk%3D&radius=25
+              - button "Save job for later" [ref=e360] [cursor=pointer]:
+                - img [ref=e361]
+            - generic [ref=e363]:
+              - generic [ref=e364]:
+                - button "View Director, Salesforce Engineering (CRM)" [ref=e365] [cursor=pointer]:
+                  - heading "Director, Salesforce Engineering (CRM)" [level=2] [ref=e368]
+                - paragraph [ref=e370]:
+                  - link "Walnut Creek, CA" [ref=e371] [cursor=pointer]:
+                    - /url: /jobs-search?location=Walnut+Creek%2CCA&search=Salesforce
+                  - text: · Hybrid
+              - generic [ref=e374] [cursor=pointer]:
+                - img "Quick apply" [ref=e375]
+                - paragraph [ref=e377]: Quick apply
+        - article [ref=e380]:
+          - generic [ref=e381]:
+            - generic [ref=e382]:
+              - generic [ref=e383]:
+                - img "Senior Solution Architect - Salesforce" [ref=e386]
+                - paragraph [ref=e387]:
+                  - link "PNC Financial Services Group" [ref=e388] [cursor=pointer]:
+                    - /url: /co/PNC-Financial-Services-Group/Jobs/-in-Farmers-Branch,TX?uuid=yVVRdPJhqKj89T0mqj7KEzOgZe8%3D&radius=25
+              - button "Save job for later" [ref=e391] [cursor=pointer]:
+                - img [ref=e392]
+            - generic [ref=e395]:
+              - button "View Senior Solution Architect - Salesforce" [ref=e396] [cursor=pointer]:
+                - heading "Senior Solution Architect - Salesforce" [level=2] [ref=e399]
+              - generic [ref=e400]:
+                - paragraph [ref=e401]:
+                  - link "Farmers Branch, TX" [ref=e402] [cursor=pointer]:
+                    - /url: /jobs-search?location=Farmers+Branch%2CTX&search=Salesforce
+                - paragraph [ref=e406]: $80K - $209.30K/yr
+        - article [ref=e409]:
+          - generic [ref=e410]:
+            - generic [ref=e411]:
+              - generic [ref=e412]:
+                - generic:
+                  - generic:
+                    - img "Salesforce Developer"
+                - paragraph [ref=e413]:
+                  - link "innovitusa" [ref=e414] [cursor=pointer]:
+                    - /url: /co/innovitusa/Jobs/-in-Atlanta,GA?uuid=nHh5Zf2XG3bMDnPMNo1Wr2sdzps%3D&radius=25
+              - button "Save job for later" [ref=e417] [cursor=pointer]:
+                - img [ref=e418]
+            - generic [ref=e420]:
+              - generic [ref=e421]:
+                - button "View Salesforce Developer" [ref=e422] [cursor=pointer]:
+                  - heading "Salesforce Developer" [level=2] [ref=e425]
+                - generic [ref=e426]:
+                  - paragraph [ref=e427]:
+                    - link "Atlanta, GA" [ref=e428] [cursor=pointer]:
+                      - /url: /jobs-search?location=Atlanta%2CGA&search=Salesforce
+                  - generic [ref=e430]:
+                    - paragraph [ref=e432]: $53.25 - $70.75/hr
+                    - button "Estimated Pay Info" [ref=e434] [cursor=pointer]:
+                      - generic [ref=e435]:
+                        - paragraph [ref=e436]: Estimated pay
+                        - img "Estimated pay" [ref=e437]
+              - generic [ref=e440]:
+                - paragraph [ref=e442]: New
+                - generic [ref=e444] [cursor=pointer]:
+                  - img "Quick apply" [ref=e445]
+                  - paragraph [ref=e447]: Quick apply
+        - article [ref=e450]:
+          - generic [ref=e451]:
+            - generic [ref=e452]:
+              - generic [ref=e453]:
+                - generic:
+                  - generic:
+                    - img "Programmer 6 - Salesforce Developer"
+                - paragraph [ref=e454]:
+                  - link "SYSTEMDOMAIN INC" [ref=e455] [cursor=pointer]:
+                    - /url: /co/SYSTEMDOMAIN-INC/Jobs?uuid=tvIvGAYKIVxTvBNYvwJVCfOYYdc%3D&radius=25
+              - button "Save job for later" [ref=e458] [cursor=pointer]:
+                - img [ref=e459]
+            - generic [ref=e461]:
+              - generic [ref=e462]:
+                - button "View Programmer 6 - Salesforce Developer" [ref=e463] [cursor=pointer]:
+                  - heading "Programmer 6 - Salesforce Developer" [level=2] [ref=e466]
+                - generic [ref=e467]:
+                  - paragraph [ref=e468]:
+                    - link "Lansing, MI" [ref=e469] [cursor=pointer]:
+                      - /url: /jobs-search?location=Lansing%2CMI&search=Salesforce
+                    - text: · Remote
+                  - generic [ref=e471]:
+                    - paragraph [ref=e473]: $56.25 - $74.50/hr
+                    - button "Estimated Pay Info" [ref=e475] [cursor=pointer]:
+                      - generic [ref=e476]:
+                        - paragraph [ref=e477]: Estimated pay
+                        - img "Estimated pay" [ref=e478]
+              - generic [ref=e483] [cursor=pointer]:
+                - img "Quick apply" [ref=e484]
+                - paragraph [ref=e486]: Quick apply
+        - article [ref=e489]:
+          - generic [ref=e490]:
+            - generic [ref=e491]:
+              - generic [ref=e492]:
+                - img [ref=e495]
+                - paragraph [ref=e499]:
+                  - link "Liricus Wines LLC" [ref=e500] [cursor=pointer]:
+                    - /url: /co/Liricus-Wines-LLC/Jobs/-in-El-Paso,TX?uuid=&radius=25
+              - generic [ref=e501]:
+                - generic [ref=e505] [cursor=pointer]:
+                  - img "Be Seen First" [ref=e506]
+                  - paragraph [ref=e511]: Be Seen First
+                - button "Save job for later" [ref=e513] [cursor=pointer]:
+                  - img [ref=e514]
+            - generic [ref=e516]:
+              - generic [ref=e517]:
+                - button "View Wine Sales & Merchandising Representative (El Paso Texas Route)" [ref=e518] [cursor=pointer]:
+                  - heading "Wine Sales & Merchandising Representative (El Paso Texas Route)" [level=2] [ref=e521]
+                - generic [ref=e522]:
+                  - paragraph [ref=e523]:
+                    - link "El Paso, TX" [ref=e524] [cursor=pointer]:
+                      - /url: /jobs-search?location=El+Paso%2CTX&search=Salesforce
+                    - text: · On-site
+                  - paragraph [ref=e528]: $40.56K/yr
+              - generic [ref=e529]:
+                - paragraph [ref=e531]: New
+                - generic [ref=e533] [cursor=pointer]:
+                  - img "Quick apply" [ref=e534]
+                  - paragraph [ref=e536]: Quick apply
+        - article [ref=e539]:
+          - generic [ref=e540]:
+            - generic [ref=e541]:
+              - generic [ref=e542]:
+                - img [ref=e545]
+                - paragraph [ref=e549]:
+                  - link "Intealth" [ref=e550] [cursor=pointer]:
+                    - /url: /co/Intealth/Jobs/-in-Philadelphia,PA?uuid=n28WNtFCGhziK2h2isD%2BGl85%2BxQ%3D&radius=25
+              - button "Save job for later" [ref=e553] [cursor=pointer]:
+                - img [ref=e554]
+            - generic [ref=e556]:
+              - generic [ref=e557]:
+                - button "View Salesforce Developer III" [ref=e558] [cursor=pointer]:
+                  - heading "Salesforce Developer III" [level=2] [ref=e561]
+                - generic [ref=e562]:
+                  - paragraph [ref=e563]:
+                    - link "Philadelphia, PA" [ref=e564] [cursor=pointer]:
+                      - /url: /jobs-search?location=Philadelphia%2CPA&search=Salesforce
+                    - text: · On-site
+                  - paragraph [ref=e568]: $124K/yr
+              - generic [ref=e571] [cursor=pointer]:
+                - img "Quick apply" [ref=e572]
+                - paragraph [ref=e574]: Quick apply
+        - article [ref=e577]:
+          - generic [ref=e578]:
+            - generic [ref=e579]:
+              - generic [ref=e580]:
+                - img [ref=e583]
+                - paragraph [ref=e587]:
+                  - link "Sidram Technologies" [ref=e588] [cursor=pointer]:
+                    - /url: /co/Sidram-Technologies/Jobs/-in-Atlanta,GA?uuid=&radius=25
+              - button "Save job for later" [ref=e591] [cursor=pointer]:
+                - img [ref=e592]
+            - generic [ref=e594]:
+              - generic [ref=e595]:
+                - button "View Salesforce Architect" [ref=e596] [cursor=pointer]:
+                  - heading "Salesforce Architect" [level=2] [ref=e599]
+                - generic [ref=e600]:
+                  - paragraph [ref=e601]:
+                    - link "Atlanta, GA" [ref=e602] [cursor=pointer]:
+                      - /url: /jobs-search?location=Atlanta%2CGA&search=Salesforce
+                    - text: · On-site
+                  - paragraph [ref=e606]: $60 - $65/hr
+              - generic [ref=e607]:
+                - paragraph [ref=e609]: New
+                - generic [ref=e611] [cursor=pointer]:
+                  - img "Quick apply" [ref=e612]
+                  - paragraph [ref=e614]: Quick apply
+        - article [ref=e617]:
+          - generic [ref=e618]:
+            - generic [ref=e619]:
+              - generic [ref=e620]:
+                - generic:
+                  - generic:
+                    - img "Salesforce Level 3 Software Engineer/Developer"
+                - paragraph [ref=e621]:
+                  - link "Myriad Genetics" [ref=e622] [cursor=pointer]:
+                    - /url: /co/Myriad-Genetics/Jobs?uuid=UbBqRZNJaT%2FtM4DWabE1coQbeTo%3D&radius=25
+              - button "Save job for later" [ref=e625] [cursor=pointer]:
+                - img [ref=e626]
+            - generic [ref=e629]:
+              - button "View Salesforce Level 3 Software Engineer/Developer" [ref=e630] [cursor=pointer]:
+                - heading "Salesforce Level 3 Software Engineer/Developer" [level=2] [ref=e633]
+              - generic [ref=e634]:
+                - paragraph [ref=e635]:
+                  - link "Salt Lake City, UT" [ref=e636] [cursor=pointer]:
+                    - /url: /jobs-search?location=Salt+Lake+City%2CUT&search=Salesforce
+                  - text: · Remote
+                - generic [ref=e638]:
+                  - paragraph [ref=e640]: $53.25 - $70.50/hr
+                  - button "Estimated Pay Info" [ref=e642] [cursor=pointer]:
+                    - generic [ref=e643]:
+                      - paragraph [ref=e644]: Estimated pay
+                      - img "Estimated pay" [ref=e645]
+        - article [ref=e650]:
+          - generic [ref=e651]:
+            - generic [ref=e652]:
+              - generic [ref=e653]:
+                - img [ref=e656]
+                - paragraph [ref=e660]:
+                  - link "Stealth Solutions, Inc." [ref=e661] [cursor=pointer]:
+                    - /url: /co/Stealth-Solutions,-Inc./Jobs/-in-Sterling,VA?uuid=&radius=25
+              - button "Save job for later" [ref=e664] [cursor=pointer]:
+                - img [ref=e665]
+            - generic [ref=e667]:
+              - generic [ref=e668]:
+                - button "View Salesforce Developer" [ref=e669] [cursor=pointer]:
+                  - heading "Salesforce Developer" [level=2] [ref=e672]
+                - generic [ref=e673]:
+                  - paragraph [ref=e674]:
+                    - link "Sterling, VA" [ref=e675] [cursor=pointer]:
+                      - /url: /jobs-search?location=Sterling%2CVA&search=Salesforce
+                    - text: · Hybrid
+                  - paragraph [ref=e679]: $80K - $130K/yr
+              - generic [ref=e682] [cursor=pointer]:
+                - img "Quick apply" [ref=e683]
+                - paragraph [ref=e685]: Quick apply
+        - article [ref=e688]:
+          - generic [ref=e689]:
+            - generic [ref=e690]:
+              - generic [ref=e691]:
+                - img [ref=e694]
+                - paragraph [ref=e698]:
+                  - link "Sierra Business Solution LLC" [ref=e699] [cursor=pointer]:
+                    - /url: /co/Sierra-Business-Solution-LLC/Jobs/-in-Hopewell-Township,NJ?uuid=YNJadnPynEyEoYKKTe9FcsKUPtM%3D&radius=25
+              - button "Save job for later" [ref=e702] [cursor=pointer]:
+                - img [ref=e703]
+            - generic [ref=e706]:
+              - button "View Salesforce Health Cloud Consultant Titusville - NJ - New Jersey" [ref=e707] [cursor=pointer]:
+                - heading "Salesforce Health Cloud Consultant Titusville - NJ - New Jersey" [level=2] [ref=e710]
+              - paragraph [ref=e712]:
+                - link "Hopewell Township, NJ" [ref=e713] [cursor=pointer]:
+                  - /url: /jobs-search?location=Hopewell+Township%2CNJ&search=Salesforce
+        - article [ref=e716]:
+          - generic [ref=e717]:
+            - generic [ref=e718]:
+              - generic [ref=e719]:
+                - generic:
+                  - generic:
+                    - img "Salesforce Developer"
+                - paragraph [ref=e720]:
+                  - link "Indotronix International Corporation" [ref=e721] [cursor=pointer]:
+                    - /url: /co/Indotronix-International-Corporation/Jobs/-in-Wayzata,MN?uuid=H1Rjq0Oz5fkXi9jco16mbPAH19U%3D&radius=25
+              - button "Save job for later" [ref=e724] [cursor=pointer]:
+                - img [ref=e725]
+            - generic [ref=e727]:
+              - generic [ref=e728]:
+                - button "View Salesforce Developer" [ref=e729] [cursor=pointer]:
+                  - heading "Salesforce Developer" [level=2] [ref=e732]
+                - generic [ref=e733]:
+                  - paragraph [ref=e734]:
+                    - link "Wayzata, MN" [ref=e735] [cursor=pointer]:
+                      - /url: /jobs-search?location=Wayzata%2CMN&search=Salesforce
+                    - text: · On-site
+                  - paragraph [ref=e739]: $83 - $86/hr
+              - generic [ref=e742] [cursor=pointer]:
+                - img "Quick apply" [ref=e743]
+                - paragraph [ref=e745]: Quick apply
+        - generic [ref=e746]:
+          - generic [ref=e747]:
+            - button "previous page" [disabled] [ref=e748]:
+              - img "previous page" [ref=e749]
+            - link "1" [ref=e752] [cursor=pointer]:
+              - /url: /jobs-search?location=United+States&search=Salesforce
+              - paragraph [ref=e753]: "1"
+            - link "2" [ref=e755] [cursor=pointer]:
+              - /url: /jobs-search/2?location=United+States&search=Salesforce
+              - paragraph [ref=e756]: "2"
+            - link "3" [ref=e758] [cursor=pointer]:
+              - /url: /jobs-search/3?location=United+States&search=Salesforce
+              - paragraph [ref=e759]: "3"
+            - link "next page" [ref=e760] [cursor=pointer]:
+              - /url: /jobs-search/2?location=United+States&search=Salesforce
+              - img "next page" [ref=e761]
+          - paragraph [ref=e764]: Showing results 1-20
+        - generic [ref=e765]:
+          - generic:
+            - generic:
+              - navigation "mobile-sections":
+                - button "Job Seekers chevronDown":
+                  - generic:
+                    - heading "Job Seekers" [level=2] [ref=e766] [cursor=pointer]
+                    - img "chevronDown"
+                - button "Small & Medium Businesses chevronDown":
+                  - generic:
+                    - heading "Small & Medium Businesses" [level=2] [ref=e768] [cursor=pointer]
+                    - img "chevronDown"
+                - button "Enterprise Businesses chevronDown":
+                  - generic:
+                    - heading "Enterprise Businesses" [level=2] [ref=e770] [cursor=pointer]
+                    - img "chevronDown"
+                - button "Partner with Us chevronDown":
+                  - generic:
+                    - heading "Partner with Us" [level=2] [ref=e772] [cursor=pointer]
+                    - img "chevronDown"
+                - button "Company chevronDown":
+                  - generic:
+                    - heading "Company" [level=2] [ref=e774] [cursor=pointer]
+                    - img "chevronDown"
+              - navigation:
+                - list:
+                  - listitem [ref=e776]:
+                    - link "Follow ZipRecruiter on Facebook" [ref=e777] [cursor=pointer]:
+                      - /url: https://www.facebook.com/ZipRecruiter
+                      - img "Facebook" [ref=e778]
+                  - listitem [ref=e780]:
+                    - link "Follow ZipRecruiter on Twitter" [ref=e781] [cursor=pointer]:
+                      - /url: https://twitter.com/ziprecruiter/
+                      - img "Twitter" [ref=e782]
+                  - listitem [ref=e784]:
+                    - link "Follow ZipRecruiter on LinkedIn" [ref=e785] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/ziprecruiter/
+                      - img "Linkedin" [ref=e786]
+                  - listitem [ref=e788]:
+                    - link "Follow ZipRecruiter on Instagram" [ref=e789] [cursor=pointer]:
+                      - /url: https://www.instagram.com/ziprecruiter/
+                      - img "Instagram" [ref=e790]
+                - link "Logos provided by Clearbit" [ref=e797] [cursor=pointer]:
+                  - /url: https://clearbit.com
+                - generic:
+                  - paragraph:
+                    - text: "Your privacy is our priority. Learn more:"
+                    - link "Your Privacy Choices" [ref=e798] [cursor=pointer]:
+                      - /url: /ccpa-opt-out
+                      - text: Your Privacy Choices
+                      - img [ref=e799]
+                - list:
+                  - listitem [ref=e801]:
+                    - link "Read more about Ziprecruiter's Privacy Policy" [ref=e802] [cursor=pointer]:
+                      - /url: /privacy
+                      - text: Privacy Policy
+                  - listitem [ref=e803]:
+                    - link "Read about California Privacy Notice" [ref=e804] [cursor=pointer]:
+                      - /url: /california-privacy-notice
+                      - text: California Privacy Notice
+                  - listitem [ref=e805]:
+                    - link "Read more about Ziprecruiter's Terms of Use" [ref=e806] [cursor=pointer]:
+                      - /url: https://www.ziprecruiter.global/en/terms
+                      - text: Terms of Use
+                  - listitem [ref=e807]:
+                    - link "Read more about Ziprecruiter's Cookie Policy" [ref=e808] [cursor=pointer]:
+                      - /url: https://www.ziprecruiter.global/en/cookie_policy
+                      - text: Cookie Policy
+                  - listitem [ref=e809]:
+                    - link "Read more about Ziprecruiter's Attribution Notices" [ref=e810] [cursor=pointer]:
+                      - /url: /notices
+                      - text: Attribution Notices
+                  - listitem [ref=e811]:
+                    - link "Read more about Ziprecruiter's Corporate Responsibility" [ref=e812] [cursor=pointer]:
+                      - /url: /corporate-responsibility
+                      - text: Corporate Responsibility
+                  - listitem [ref=e813]:
+                    - link "Read more about Ziprecruiter Security and Compliance" [ref=e814] [cursor=pointer]:
+                      - /url: https://www.ziprecruiter.global/en/security
+                      - text: Security and Compliance
+                - paragraph: ZipRecruiter, Inc. © 2026 All Rights Reserved Worldwide
+      - generic [ref=e820]:
+        - generic [ref=e821]:
+          - generic [ref=e822]:
+            - generic [ref=e823]:
+              - heading "Senior Salesforce Developer" [level=2] [ref=e824]
+              - link "CAI" [ref=e825] [cursor=pointer]:
+                - /url: /co/CAI
+              - paragraph [ref=e827]: Trenton, NJ
+            - generic [ref=e829]:
+              - link "Apply" [ref=e830] [cursor=pointer]:
+                - /url: https://www.ziprecruiter.com/job-redirect?match_token=CpcBChZRR21GZDhKMWp1MmIzUU4yVmtaSnB3EiQwMTlkZjAzYi03NTE0LTdjN2QtYjRlMS04YmUyMjI1Y2RhNmQaU0FBSGpDSVEwSjQ5YlctWG1YV0hmOTBqZlUwZXk1X2xDZ0FnTW54YzhKNDdjWlFtYTJmdi01emk5NnlzZGxtWk51VVktNE80VU1ZN0ZYRWRJeXQwIKjYAhACGKfYAiJqaHR0cHM6Ly9jbGljay5hcHBjYXN0LmlvL3QvQTRhV3hSOHlwXzlnb1ViYzZQMElnY3NvdUNkY2liOHJTeXprT1pWN2FLamdlbTAtMTJaaWJLSmZ6bUtxZUdBRz9jaWQ9W2NsaWNrX2lkXQ%3D%3D
+                - paragraph [ref=e831]: Apply
+                - img [ref=e832]
+              - button "Save job for later" [ref=e834] [cursor=pointer]:
+                - img [ref=e835]
+          - generic [ref=e837]:
+            - generic [ref=e838]:
+              - img [ref=e840]
+              - paragraph [ref=e843]: $65 - $70/hr
+            - generic [ref=e844]:
+              - img [ref=e846]
+              - paragraph [ref=e849]: Full-time
+            - generic [ref=e850]:
+              - img [ref=e852]
+              - paragraph [ref=e854]: Medical, Dental, Vision, Retirement, PTO
+            - generic [ref=e855]:
+              - img [ref=e857]
+              - paragraph [ref=e860]: Posted 3 days ago
+        - separator
+        - generic [ref=e861]:
+          - generic [ref=e862]:
+            - heading "Job description" [level=2] [ref=e863]
+            - generic [ref=e865]:
+              - text: Senior Salesforce Developer
+              - paragraph [ref=e866]:
+                - strong [ref=e867]: "Req number:"
+              - text: R7631
+              - paragraph [ref=e868]:
+                - strong [ref=e869]: "Employment type:"
+              - text: Full time
+              - paragraph [ref=e870]:
+                - strong [ref=e871]: "Worksite flexibility:"
+              - text: Hybrid
+              - strong [ref=e872]: Who we are
+              - paragraph [ref=e873]: CAI is a global services firm with over 9,000 associates worldwide and a yearly revenue of $1.3 billion+. We have over 40 years of excellence in uniting talent and technology to power the possible for our clients, colleagues, and communities. As a privately held company, we have the freedom and focus to do what is right—whatever it takes. Our tailor-made solutions create lasting results across the public and commercial sectors, and we are trailblazers in bringing neurodiversity to the enterprise.
+              - paragraph [ref=e874]:
+                - strong [ref=e875]: Job Summary
+              - text: The Senior Salesforce Developer will possess specialized knowledge & experience in Salesforce solutions with strong emphasis on OmniStudio. Lead integration efforts of Salesforce & external systems, support enhancements, and serve as Sr tech resource within the team.
+              - paragraph [ref=e876]:
+                - strong [ref=e877]: Job Description
+              - paragraph [ref=e878]:
+                - text: We are seeking a highly skilled and experienced
+                - strong [ref=e879]: Senior Salesforce Developer
+                - text: to join our IT team. This position will be a
+                - strong [ref=e880]: full-time contract
+                - text: ","
+                - strong [ref=e881]: hybrid in Trenton, NJ
+                - text: ", and is a"
+                - strong [ref=e882]: contract
+                - text: position.
+              - paragraph [ref=e883]:
+                - strong [ref=e884]: What You'll Do
+              - list [ref=e886]:
+                - listitem [ref=e887]:
+                  - paragraph [ref=e888]: Design, develop, and implement Salesforce solutions with a strong emphasis on OmniStudio, including FlexCards, OmniScripts, DataRaptors, and Integration Procedures
+                - listitem [ref=e889]:
+                  - paragraph [ref=e890]: Lead and support integrations between Salesforce and external systems using Salesforce Web Services APIs (SOAP, REST, Bulk API) and Metadata API
+                - listitem [ref=e891]:
+                  - paragraph [ref=e892]: Configure, customize, and extend Salesforce declarative functionality (Flows, validation rules, security, layouts, objects) to meet NJDOE program office requirements
+                - listitem [ref=e893]:
+                  - paragraph [ref=e894]: Collaborate with business and program stakeholders to gather, analyze, document, and translate requirements into functional and technical specifications
+                - listitem [ref=e895]:
+                  - paragraph [ref=e896]: Develop, test, and deploy scalable Salesforce solutions while ensuring security, performance, and compliance standards are met
+                - listitem [ref=e897]:
+                  - paragraph [ref=e898]: Create and maintain Salesforce dashboards and reports to support operational and executive decision‑making
+                - listitem [ref=e899]:
+                  - paragraph [ref=e900]: Retrieve, manipulate, and integrate data from Oracle databases and other external data sources
+                - listitem [ref=e901]:
+                  - paragraph [ref=e902]: Lead technical design sessions, present solution options, and provide recommendations to technical and non‑technical stakeholders
+                - listitem [ref=e903]:
+                  - paragraph [ref=e904]: Execute and oversee testing strategies, deployments, and production releases with accuracy and reliability
+                - listitem [ref=e905]:
+                  - paragraph [ref=e906]: Participate in an Agile development environment, including sprint planning, backlog refinement, and daily stand‑ups
+                - listitem [ref=e907]:
+                  - paragraph [ref=e908]: Serve as a senior technical resource, mentoring junior developers and promoting Salesforce and OmniStudio best practices
+                - listitem [ref=e909]:
+                  - paragraph [ref=e910]: Provide ongoing system support, enhancements, and issue resolution to ensure long‑term stability and performance
+              - paragraph [ref=e911]:
+                - strong [ref=e912]: What You'll Need
+              - generic [ref=e913]:
+                - list [ref=e914]:
+                  - listitem [ref=e915]:
+                    - paragraph [ref=e916]: 7+ years of experience working in the Salesforce declarative environment (Flows, Validation Rules, Process Automation)
+                  - listitem [ref=e917]:
+                    - paragraph [ref=e918]: 7+ years of hands‑on Salesforce configuration experience, including objects, fields, layouts, profiles, roles, and security
+                  - listitem [ref=e919]:
+                    - paragraph [ref=e920]: 5+ years of OmniStudio experience (FlexCards, OmniScripts, DataRaptors, Integration Procedures)
+                  - listitem [ref=e921]:
+                    - paragraph [ref=e922]: 7+ years of experience developing Salesforce integrations using Web Services APIs (SOAP, REST, Bulk API)
+                  - listitem [ref=e923]:
+                    - paragraph [ref=e924]: 5+ years of Agile development experience, working collaboratively in self‑directed teams
+                  - listitem [ref=e925]:
+                    - paragraph [ref=e926]: Demonstrated ability to translate business requirements into functional and technical specifications
+                  - listitem [ref=e927]:
+                    - paragraph [ref=e928]: 7+ years of experience in solution design, coding to specification, system landscape definition, and gap analysis
+                  - listitem [ref=e929]:
+                    - paragraph [ref=e930]: Proven ability to lead design sessions and clearly communicate design options to clients and stakeholders
+                  - listitem [ref=e931]:
+                    - paragraph [ref=e932]: 7+ years of experience defining and executing testing strategies, deployments, and implementations
+                  - listitem [ref=e933]:
+                    - paragraph [ref=e934]: 5+ years of experience creating Salesforce dashboards and reports
+                  - listitem [ref=e935]:
+                    - paragraph [ref=e936]: 5+ years of experience retrieving and integrating data from Oracle databases
+                  - listitem [ref=e937]:
+                    - paragraph [ref=e938]: Strong communication skills with the ability to engage both technical and non‑technical audiences
+                  - listitem [ref=e939]:
+                    - paragraph [ref=e940]: Experience collaborating with QA, security teams, vendors, and partners
+                  - listitem [ref=e941]:
+                    - paragraph [ref=e942]: Salesforce Developer and/or Administrator certification(s) preferred
+                - paragraph [ref=e943]:
+                  - strong [ref=e944]: Physical Demands
+                - list [ref=e945]:
+                  - listitem [ref=e946]:
+                    - paragraph [ref=e947]: Ability to safely and successfully perform the essential job functions consistent with the ADA and other federal, state and local standards
+                  - listitem [ref=e948]:
+                    - paragraph [ref=e949]: Sedentary work that involves sitting or remaining stationary most of the time with occasional need to move around the office to attend meetings, etc.
+                  - listitem [ref=e950]:
+                    - paragraph [ref=e951]: Ability to conduct repetitive tasks on a computer, utilizing a mouse, keyboard, and monitor
+              - paragraph [ref=e952]:
+                - strong [ref=e953]: Reasonable accommodation statement
+              - paragraph [ref=e954]: If you require a reasonable accommodation in completing this application, interviewing, completing any pre-employment testing, or otherwise participating in the employment selection process, please direct your inquiries to application.accommodations@cai.io or (888) 824 – 8111.
+              - text: $65 - $70 per hour
+              - paragraph [ref=e955]: The pay range for this position is listed above. Exact compensation may vary based on several factors, including location, experience, and education. Benefit packages include medical, dental, and vision insurance, as well as 401k retirement account access. Employees in this role may also be entitled to paid sick leave and/or other paid time off as provided by applicable law.
+          - button "Report" [ref=e958] [cursor=pointer]:
+            - img [ref=e959]
+            - paragraph [ref=e961]: Report

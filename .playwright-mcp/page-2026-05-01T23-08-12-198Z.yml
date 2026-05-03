@@ -1,0 +1,193 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img [ref=e10]
+          - button "Salesforce Developer" [ref=e13] [cursor=pointer]:
+            - generic [ref=e14]: Salesforce Developer
+            - img [ref=e17]
+          - button "Logged out user Open user menu" [ref=e21] [cursor=pointer]:
+            - img [ref=e25]
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - button "Filter" [ref=e31] [cursor=pointer]:
+              - img [ref=e33]
+              - text: Filter
+            - generic [ref=e35]: "2"
+          - generic [ref=e38]:
+            - button "Sort by" [ref=e39] [cursor=pointer]:
+              - text: Sort by
+              - img [ref=e41]
+            - button "Work location" [ref=e43] [cursor=pointer]:
+              - text: Work location
+              - img [ref=e45]
+            - button "Work Model" [ref=e47] [cursor=pointer]:
+              - text: Work Model
+              - img [ref=e49]
+            - button "Company" [ref=e51] [cursor=pointer]:
+              - text: Company
+              - img [ref=e53]
+            - paragraph [ref=e56]: "Show jobs:"
+            - button "Companies with feedback badge" [ref=e57] [cursor=pointer]:
+              - generic [ref=e58]: Companies with feedback badge
+            - button "Affirmative action for PWD" [ref=e59] [cursor=pointer]:
+              - generic [ref=e60]: Affirmative action for PWD
+    - generic [ref=e62]:
+      - heading "Apply for Salesforce Developer Remote, Hybrid Jobs" [level=1] [ref=e63]
+      - paragraph [ref=e64]: 1 result
+    - main [ref=e67]:
+      - generic [ref=e68]:
+        - heading "Jobs" [level=3] [ref=e69]
+        - list [ref=e70]:
+          - listitem [ref=e71]:
+            - generic [ref=e72]:
+              - button [ref=e75]
+              - link "Go to Job Salesforce Developer - Service Cloud from Gauge, located in , published about 2 months ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e77] [cursor=pointer]:
+                - /url: https://gaugecarreiras.gupy.io/job/eyJqb2JJZCI6MTA5NTM5NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e78]:
+                  - group "Company Gauge" [ref=e79]:
+                    - generic [ref=e80]:
+                      - img [ref=e81]
+                      - paragraph [ref=e82]: Gauge
+                  - heading "Salesforce Developer - Service Cloud" [level=3] [ref=e83]
+                  - generic [ref=e85]:
+                    - 'group "Workplace: Not informed." [ref=e86]':
+                      - img [ref=e88]
+                      - generic [ref=e90]: Not informed
+                    - group "Work model Remote." [ref=e91]:
+                      - img [ref=e93]
+                      - generic [ref=e95]: Remote
+                    - group "This job is of type Effective." [ref=e96]:
+                      - img [ref=e98]
+                      - generic [ref=e100]: Effective
+                    - group "This job is also for People with Disabilities." [ref=e101]:
+                      - img [ref=e103]
+                      - generic [ref=e106]: Also for PwD
+                  - generic [ref=e108]:
+                    - separator [ref=e109]
+                    - paragraph [ref=e110]: "Published on: 06/03/2026"
+        - navigation "navegação de paginação" [ref=e111]:
+          - list [ref=e112]:
+            - listitem [ref=e113]:
+              - button "Previous page" [disabled]:
+                - img
+            - listitem [ref=e114]:
+              - button "Page 1" [ref=e115] [cursor=pointer]: "1"
+            - listitem [ref=e116]:
+              - button "Next page" [disabled]:
+                - img
+    - contentinfo [ref=e117]:
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - button "Ver mais" [ref=e121] [cursor=pointer]:
+              - text: Jobs by Region
+              - img [ref=e122]
+            - navigation [ref=e124]:
+              - link "Acre" [ref=e125] [cursor=pointer]:
+                - /url: /job-search/state=Acre
+              - link "Alagoas" [ref=e126] [cursor=pointer]:
+                - /url: /job-search/state=Alagoas
+              - link "Amapá" [ref=e127] [cursor=pointer]:
+                - /url: /job-search/state=Amap%C3%A1
+              - link "Amazonas" [ref=e128] [cursor=pointer]:
+                - /url: /job-search/state=Amazonas
+              - link "Bahia" [ref=e129] [cursor=pointer]:
+                - /url: /job-search/state=Bahia
+              - link "Ceará" [ref=e130] [cursor=pointer]:
+                - /url: /job-search/state=Cear%C3%A1
+              - link "Distrito Federal" [ref=e131] [cursor=pointer]:
+                - /url: /job-search/state=Distrito%20Federal
+              - link "Espírito Santo" [ref=e132] [cursor=pointer]:
+                - /url: /job-search/state=Esp%C3%ADrito%20Santo
+          - generic [ref=e133]:
+            - button "Ver mais" [ref=e134] [cursor=pointer]:
+              - text: Most searched cities
+              - img [ref=e135]
+            - navigation [ref=e137]:
+              - link "São Paulo - SP" [ref=e138] [cursor=pointer]:
+                - /url: /job-search/state=S%C3%A3o%20Paulo&city%5B%5D=S%C3%A3o%20Paulo
+              - link "Recife - PE" [ref=e139] [cursor=pointer]:
+                - /url: /job-search/state=Pernambuco&city%5B%5D=Recife
+            - button "Ver mais" [ref=e140] [cursor=pointer]:
+              - text: Most searched roles
+              - img [ref=e141]
+            - navigation [ref=e143]:
+              - link "Enfermeiro" [ref=e144] [cursor=pointer]:
+                - /url: /job-search/term=Enfermeiro
+              - link "Auxiliar" [ref=e145] [cursor=pointer]:
+                - /url: /job-search/term=Auxiliar
+            - button "Ver mais" [ref=e146] [cursor=pointer]:
+              - text: Top searches
+              - img [ref=e147]
+            - navigation [ref=e149]:
+              - link "Home office" [ref=e150] [cursor=pointer]:
+                - /url: /job-search/workplaceTypes%5B%5D=remote
+              - link "Jovem aprendiz" [ref=e151] [cursor=pointer]:
+                - /url: /job-search/jobTypes%5B%5D=vacancy_type_apprentice
+          - generic [ref=e152]:
+            - paragraph [ref=e153]: Social Media
+            - navigation [ref=e154]:
+              - link [ref=e155] [cursor=pointer]:
+                - /url: https://www.instagram.com/portaldevagas.gupy/
+                - img [ref=e156]
+              - link "TikTok Portal de Vagas Gupy" [ref=e158] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@portaldevagas.gupy
+                - img "TikTok Portal de Vagas Gupy" [ref=e159]
+              - link [ref=e161] [cursor=pointer]:
+                - /url: https://www.youtube.com/@canaldagupy
+                - img [ref=e162]
+              - link [ref=e164] [cursor=pointer]:
+                - /url: https://www.linkedin.com/newsletters/7052275367725662208/
+                - img [ref=e165]
+            - navigation [ref=e167]:
+              - paragraph [ref=e168]: About Gupy
+              - link "About Gupy" [ref=e169] [cursor=pointer]:
+                - /url: https://www.gupy.io/sobre-a-gupy?_gl=1*szj8hu*_gcl_au*ODU1NzY5NjM0LjE3MjQ2OTU2MTA.
+              - link "For candidates" [ref=e170] [cursor=pointer]:
+                - /url: https://www.gupy.io/manifesto-experiencia-pessoa-candidata
+              - link "Understand Gupys Artificial Intelligence" [ref=e171] [cursor=pointer]:
+                - /url: https://www.gupy.io/inteligencia-artificial
+                - text: Learn about Gupy IA Agents
+              - link "Feedback Seal" [ref=e172] [cursor=pointer]:
+                - /url: https://pravoce.gupy.io/pt/como-a-gupy-incentiva-o-feedback-das-empresas?role=s_QKIrThDW7923%3Bs_vbDskKHs15288%3Bs_iWtQKQeI15046%3Bs_icuLmVfh15597
+              - link "News" [ref=e173] [cursor=pointer]:
+                - /url: https://pravoce.gupy.io/pt
+              - link "Help Center" [ref=e174] [cursor=pointer]:
+                - /url: https://suporte-candidatos.gupy.io/s/?language=en_US
+              - link "Contact Support" [ref=e175] [cursor=pointer]:
+                - /url: https://suporte-candidatos.gupy.io/s/suporte?language=en_US
+        - generic [ref=e176]:
+          - img "Gupy logo in the footer" [ref=e178]
+          - generic [ref=e179]: ©2015-2026 Gupy. All rights reserved.
+          - list [ref=e180]:
+            - listitem [ref=e181]:
+              - link "Terms of use" [ref=e182] [cursor=pointer]:
+                - /url: https://login.gupy.io/candidates/gupy-terms
+            - listitem [ref=e183]:
+              - link "Privacy Policy" [ref=e184] [cursor=pointer]:
+                - /url: https://login.gupy.io/candidates/gupy-privacy
+  - alert [ref=e185]
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e186]:
+        - button "Fechar banner de cookies" [ref=e187] [cursor=pointer]: ×
+        - generic [ref=e188]:
+          - generic [ref=e190]:
+            - text: Ao clicar em “Aceitar todos os cookies”, você concorda com o armazenamento de cookies no seu dispositivo para melhorar a navegação no site, analisar o uso do site e ajudar em nossos esforços de marketing.
+            - link "Aviso de Cookies" [ref=e191] [cursor=pointer]:
+              - /url: https://www.gupy.io/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Aviso de Privacidade" [ref=e192] [cursor=pointer]:
+              - /url: https://www.gupy.io/aviso-de-privacidade-site
+          - generic [ref=e193]:
+            - button "Rejeitar Todos" [ref=e195] [cursor=pointer]:
+              - generic "Rejeitar" [ref=e196]: Rejeitar Todos
+            - button "Aceitar Cookies" [ref=e197] [cursor=pointer]:
+              - generic "Aceitar" [ref=e198]: Aceitar Cookies
+            - button "Configurar Cookies" [ref=e200] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"

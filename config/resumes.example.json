@@ -1,0 +1,28 @@
+{
+  "fallback": {
+    "id": "original",
+    "file": "./assets/resume.pdf",
+    "focus": "Generic original resume",
+    "use_when": "When no other resume fits the job well, or when the job description is very generic."
+  },
+  "resumes": [
+    {
+      "id": "backend-java",
+      "file": "./resumes/backend-java/Resume.pdf",
+      "focus": "Backend Java",
+      "use_when": "Job mentions: backend, Java, REST APIs, microservices, server."
+    },
+    {
+      "id": "full-stack",
+      "file": "./resumes/full-stack/Resume.pdf",
+      "focus": "Balanced Full Stack",
+      "use_when": "Job mentions: full stack, backend + frontend, full-cycle development."
+    },
+    {
+      "id": "mobile-react-native",
+      "file": "./resumes/mobile-react-native/Resume.pdf",
+      "focus": "Mobile React Native",
+      "use_when": "Job mentions: mobile, React Native, Expo, iOS, Android."
+    }
+  ]
+}

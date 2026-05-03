@@ -1,0 +1,20 @@
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'battery'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'document-domain'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'execution-while-not-rendered'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'execution-while-out-of-viewport'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'navigation-override'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'speaker-selection'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'conversion-measurement'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'focus-without-user-activation'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'sync-script'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'trust-token-redemption'. @ :0
+[      44ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'vertical-scroll'. @ :0
+[      44ms] [ERROR] Unrecognized Content-Security-Policy directive 'prefetch-src'. @ https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTExNjk2NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal:0
+[     184ms] [ERROR] Loading the script 'https://try.abtasty.com/82670607f96b5c94cd6b17c92208ea3a.js' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: *.gupy.io *.google.com *.google-analytics.com *.hotjar.com *.getbeamer.com *.googleapis.com *.gstatic.com *.pn.vg cdnjs.cloudflare.com cdn.jsdelivr.net *.segment.com *.mxpnl.com *.heapanalytics.com *.cloudfront.net cdn.privacytools.com.br *.googletagmanager.com *.unpkg.com unpkg.com *.zdassets.com *.salesforce.com *.my.salesforce-scrt.com *.salesforceliveagent.com service.force.com *.my.site.com *.googleoptimize.com *.facebook.net *.handtalk.me *.linkedin.com *.twitter.com *.jquery.com *.cloudflare.com *.userguiding.com *.clarity.ms c.bing.com *.survicate.com *.survicate-cdn.com". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://stefaninilatam.gupy.io/_next/static/chunks/main-601a04aba62364ef.js:0
+[     194ms] [ERROR] Unrecognized Content-Security-Policy directive 'prefetch-src'. @ https://stefaninilatam.gupy.io/_next/static/chunks/pages/_app-37ebb5f3e50f286a.js:0
+[     195ms] [ERROR] Unrecognized Content-Security-Policy directive 'prefetch-src'. @ https://stefaninilatam.gupy.io/_next/static/chunks/pages/_app-37ebb5f3e50f286a.js:0
+[     246ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://private-api.gupy.io/authentication/candidate/account/current?q=0.3352359087342949:0
+[     248ms] [ERROR] Z @ :57
+[     611ms] [ERROR] Unrecognized Content-Security-Policy directive 'prefetch-src'. @ https://script.hotjar.com/modules.6a0f3932cb1341a35c18.js:3
+[     613ms] [ERROR] Unrecognized Content-Security-Policy directive 'prefetch-src'. @ https://script.hotjar.com/modules.6a0f3932cb1341a35c18.js:3

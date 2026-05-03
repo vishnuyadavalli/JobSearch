@@ -2,194 +2,174 @@ import 'dotenv/config';
 import { readFileSync } from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { conectarPlaywrightMCP, desconectarMCP } from './mcp-client.js';
-import { inicializarBanco, fecharBanco, registrarExecucao, contarCandidaturasHoje } from './database.js';
-import { executarAgente } from './agente.js';
-import { iniciarDashboard } from './dashboard.js';
-import { inicializarLogger, log } from './logger.js';
-import { configurarTelegram, notificarResumo, notificarErro } from './notificacoes.js';
-import { configurarEmail, enviarRelatorioEmail, gerarHTMLRelatorio } from './email.js';
-import { iniciarCron, pararCron } from './cron.js';
-import { exibirResumoTokens, obterCustoTotal, obterTokensTotal, obterTotalChamadas, resetarTracker } from './token-tracker.js';
-import { configurarLLMAux } from './llm-adapter.js';
-import type { Perfil, SitesConfig, AgenteConfig } from './types.js';
+import { connectPlaywrightMCP, disconnectMCP } from './mcp-client.js';
+import { initializeDatabase, closeDatabase, registerExecution, countTodayApplications } from './database.js';
+import { executeAgent } from './agente.js';
+import { startDashboard } from './dashboard.js';
+import { initializeLogger, log } from './logger.js';
+import { configureTelegram, notifySummary, notifyError } from './notifications.js';
+import { configureEmail, sendEmailReport, generateReportHTML } from './email.js';
+import { startCron, stopCron } from './cron.js';
+import { displayTokenSummary, getTotalCost, getTotalTokens, getTotalCalls, resetTracker } from './token-tracker.js';
+import { configureAuxLLM } from './llm-adapter.js';
+import type { Profile, SitesConfig, AgentConfig } from './types.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-function carregarConfig<T>(arquivo: string): T {
-  const caminho = path.resolve(__dirname, '..', 'config', arquivo);
+function loadConfig<T>(file: string): T {
+  const filePath = path.resolve(__dirname, '..', 'config', file);
   try {
-    const conteudo = readFileSync(caminho, 'utf-8');
-    return JSON.parse(conteudo) as T;
+    const content = readFileSync(filePath, 'utf-8');
+    return JSON.parse(content) as T;
   } catch (error) {
-    console.error(`\nERRO: Nao foi possivel carregar ${caminho}`);
-    console.error('Verifique se o arquivo existe e esta no formato JSON correto.\n');
+    console.error(`\nERROR: Could not load ${filePath}`);
+    console.error('Check if the file exists and is in the correct JSON format.\n');
     process.exit(1);
   }
 }
 
-function validarEnv(): AgenteConfig {
+function validateEnv(): AgentConfig {
   const geminiApiKey = process.env.GEMINI_API_KEY;
   if (!geminiApiKey) {
-    console.error('\nERRO: GEMINI_API_KEY nao definida.');
-    console.error('Copie .env.example para .env e preencha sua chave.\n');
+    console.error('\nERROR: GEMINI_API_KEY not defined.');
+    console.error('Copy .env.example to .env and fill in your key.\n');
     process.exit(1);
   }
 
   return {
     geminiApiKey,
-    geminiModel: process.env.GEMINI_MODEL || 'gemini-2.5-pro',
+    geminiModel: process.env.GEMINI_MODEL || 'gemini-1.5-flash',
     cdpEndpoint: process.env.CDP_ENDPOINT || 'http://localhost:9222',
-    limiteDiario: parseInt(process.env.LIMITE_DIARIO || '10', 10),
+    dailyLimit: parseInt(process.env.DAILY_LIMIT || '10', 10),
     delayMin: parseInt(process.env.DELAY_MIN || '2000', 10),
     delayMax: parseInt(process.env.DELAY_MAX || '5000', 10),
     dryRun: process.env.DRY_RUN === 'true',
-    scoreMinimo: parseInt(process.env.SCORE_MINIMO || '6', 10),
+    minScore: parseInt(process.env.MIN_SCORE || '6', 10),
     dashboardPort: parseInt(process.env.DASHBOARD_PORT || '3000', 10),
-    // Telegram
     telegramBotToken: process.env.TELEGRAM_BOT_TOKEN || '',
     telegramChatId: process.env.TELEGRAM_CHAT_ID || '',
-    // Email
     smtpHost: process.env.SMTP_HOST || '',
     smtpPort: parseInt(process.env.SMTP_PORT || '587', 10),
     smtpUser: process.env.SMTP_USER || '',
     smtpPass: process.env.SMTP_PASS || '',
-    emailDestinatario: process.env.EMAIL_DESTINATARIO || '',
-    // Cron
-    cronAtivo: process.env.CRON_ATIVO === 'true',
-    cronHorario: process.env.CRON_HORARIO || '09:00',
-    // Multi-LLM
+    emailRecipient: process.env.EMAIL_RECIPIENT || '',
+    cronActive: process.env.CRON_ACTIVE === 'true',
+    cronTime: process.env.CRON_TIME || '09:00',
     llmAuxProvider: process.env.LLM_AUX_PROVIDER || 'gemini',
-    llmAuxModel: process.env.LLM_AUX_MODEL || process.env.GEMINI_MODEL || 'gemini-2.5-pro',
+    llmAuxModel: process.env.LLM_AUX_MODEL || process.env.GEMINI_MODEL || 'gemini-1.5-flash',
     ollamaUrl: process.env.OLLAMA_URL || 'http://localhost:11434',
     openaiApiKey: process.env.OPENAI_API_KEY || '',
     openaiBaseUrl: process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1',
   };
 }
 
-async function executarFluxoPrincipal(config: AgenteConfig): Promise<void> {
-  // Carrega configuracoes
-  const perfil = carregarConfig<Perfil>('perfil.json');
-  log('INFO', `Perfil carregado: ${perfil.nome} (${perfil.titulo_profissional})`);
+async function executeMainFlow(config: AgentConfig): Promise<void> {
+  const profile = loadConfig<Profile>('profile.json');
+  log('INFO', `Profile loaded: ${profile.name} (${profile.professional_title})`);
 
-  const sites = carregarConfig<SitesConfig>('sites.json');
-  const sitesAtivos = sites.sites.filter(s => s.ativo);
-  log('INFO', `Sites: ${sitesAtivos.length} ativo(s) de ${sites.sites.length} total`);
+  const sites = loadConfig<SitesConfig>('sites.json');
+  const activeSites = sites.sites.filter(s => s.active);
+  log('INFO', `Sites: ${activeSites.length} active out of ${sites.sites.length} total`);
 
-  // Inicializa banco de dados
-  inicializarBanco();
-  const candidaturasHoje = contarCandidaturasHoje();
-  log('INFO', `Candidaturas hoje: ${candidaturasHoje}/${config.limiteDiario}`);
+  initializeDatabase();
+  const applicationsToday = countTodayApplications();
+  log('INFO', `Applications today: ${applicationsToday}/${config.dailyLimit}`);
 
-  if (candidaturasHoje >= config.limiteDiario && !config.dryRun) {
-    log('WARN', 'Limite diario de candidaturas ja atingido. Tente novamente amanha.');
-    fecharBanco();
+  if (applicationsToday >= config.dailyLimit && !config.dryRun) {
+    log('WARN', 'Daily application limit already reached. Try again tomorrow.');
+    closeDatabase();
     return;
   }
 
-  // Inicia dashboard web
-  iniciarDashboard(config.dashboardPort);
+  startDashboard(config.dashboardPort);
 
-  // Conecta ao Playwright MCP (que conecta ao Chrome)
   let mcpClient;
   try {
-    mcpClient = await conectarPlaywrightMCP(config.cdpEndpoint);
+    mcpClient = await connectPlaywrightMCP(config.cdpEndpoint);
   } catch (error) {
-    log('ERRO', 'Nao foi possivel conectar ao Chrome.');
-    log('ERRO', 'Certifique-se de que o Chrome esta aberto com: google-chrome --remote-debugging-port=9222');
-    await notificarErro('Falha ao conectar ao Chrome. Verifique se o CDP esta ativo.');
-    fecharBanco();
+    log('ERROR', 'Could not connect to Chrome.');
+    log('ERROR', 'Make sure Chrome is open with: google-chrome --remote-debugging-port=9222');
+    await notifyError('Failed to connect to Chrome. Check if CDP is active.');
+    closeDatabase();
     process.exit(1);
   }
 
-  // Executa o agente
-  const erros: string[] = [];
-  let resultado = '';
+  const errors: string[] = [];
+  let result = '';
 
   try {
-    resultado = await executarAgente(mcpClient, perfil, sites, config);
+    result = await executeAgent(mcpClient, profile, sites, config);
   } catch (error) {
     const msg = error instanceof Error ? error.message : String(error);
-    erros.push(msg);
-    log('ERRO', `ERRO FATAL: ${msg}`);
-    await notificarErro(msg);
+    errors.push(msg);
+    log('ERROR', `FATAL ERROR: ${msg}`);
+    await notifyError(msg);
   }
 
-  // Registra execucao
-  const candidaturasDepois = contarCandidaturasHoje();
-  const novasCandidaturas = candidaturasDepois - candidaturasHoje;
+  const applicationsAfter = countTodayApplications();
+  const newApplications = applicationsAfter - applicationsToday;
 
-  registrarExecucao(
-    novasCandidaturas,
-    sitesAtivos.map(s => s.nome),
-    erros,
+  registerExecution(
+    newApplications,
+    activeSites.map(s => s.name),
+    errors,
   );
 
-  // Resumo final
   log('INFO', '='.repeat(60));
-  log('INFO', config.dryRun ? '  RESUMO DA EXECUCAO (DRY-RUN)' : '  RESUMO DA EXECUCAO');
+  log('INFO', config.dryRun ? '  EXECUTION SUMMARY (DRY-RUN)' : '  EXECUTION SUMMARY');
   log('INFO', '='.repeat(60));
-  log('INFO', `  Modo: ${config.dryRun ? 'DRY-RUN (simulacao)' : 'PRODUCAO'}`);
-  log('INFO', `  Novas candidaturas: ${novasCandidaturas}`);
-  log('INFO', `  Total hoje: ${candidaturasDepois}/${config.limiteDiario}`);
-  log('INFO', `  Sites processados: ${sitesAtivos.map(s => s.nome).join(', ')}`);
-  log('INFO', `  Erros: ${erros.length > 0 ? erros.join('; ') : 'Nenhum'}`);
-  log('INFO', `  Custo tokens:      $${obterCustoTotal().toFixed(4)} USD (${obterTokensTotal().toLocaleString('pt-BR')} tokens, ${obterTotalChamadas()} chamadas)`);
+  log('INFO', `  Mode: ${config.dryRun ? 'DRY-RUN (simulation)' : 'PRODUCTION'}`);
+  log('INFO', `  New applications: ${newApplications}`);
+  log('INFO', `  Total today: ${applicationsAfter}/${config.dailyLimit}`);
+  log('INFO', `  Sites processed: ${activeSites.map(s => s.name).join(', ')}`);
+  log('INFO', `  Errors: ${errors.length > 0 ? errors.join('; ') : 'None'}`);
+  log('INFO', `  Token cost:      $${getTotalCost().toFixed(4)} USD (${getTotalTokens().toLocaleString('en-US')} tokens, ${getTotalCalls()} calls)`);
   log('INFO', `  Dashboard: http://localhost:${config.dashboardPort}`);
 
-  // Resumo detalhado de tokens
-  exibirResumoTokens();
+  displayTokenSummary();
 
-  if (resultado) {
-    log('AGENTE', `Relatorio:\n${resultado}`);
+  if (result) {
+    log('AGENT', `Report:\n${result}`);
   }
 
-  // Notificacoes
-  await notificarResumo(novasCandidaturas, erros.length, config.dryRun);
+  await notifySummary(newApplications, errors.length, config.dryRun);
 
-  // Relatorio por email
-  await enviarRelatorioEmail(
-    `Job Bot — ${novasCandidaturas} candidatura(s) ${config.dryRun ? '(DRY-RUN)' : ''}`,
-    gerarHTMLRelatorio({
-      total: novasCandidaturas,
-      empresas: [], // O agente registra no banco, aqui só o resumo
-      erros,
+  await sendEmailReport(
+    `Job Bot — ${newApplications} application(s) ${config.dryRun ? '(DRY-RUN)' : ''}`,
+    generateReportHTML({
+      total: newApplications,
+      companies: [],
+      errors,
       dryRun: config.dryRun,
-      scoresMedio: 0,
+      averageScore: 0,
     }),
   );
 
-  // Cleanup
-  await desconectarMCP();
-  fecharBanco();
-  log('INFO', 'Agente finalizado com sucesso.');
+  await disconnectMCP();
+  log('INFO', 'Agent finished successfully. The Dashboard is still running at http://localhost:' + config.dashboardPort);
 }
 
 async function main() {
-  // Inicializa logger antes de tudo
-  inicializarLogger();
+  initializeLogger();
 
   log('INFO', '='.repeat(60));
-  log('INFO', '  JOB BOT - Agente Inteligente de Candidaturas');
+  log('INFO', '  JOB BOT - Intelligent Job Application Agent');
   log('INFO', '='.repeat(60));
 
-  // Valida ambiente
-  const config = validarEnv();
-  log('INFO', `Modelo: ${config.geminiModel}`);
+  const config = validateEnv();
+  log('INFO', `Model: ${config.geminiModel}`);
   log('INFO', `CDP: ${config.cdpEndpoint}`);
-  log('INFO', `Limite diario: ${config.limiteDiario}`);
-  log('INFO', `Score minimo: ${config.scoreMinimo}/10`);
+  log('INFO', `Daily limit: ${config.dailyLimit}`);
+  log('INFO', `Min score: ${config.minScore}/10`);
 
   if (config.dryRun) {
-    log('WARN', '*** MODO DRY-RUN ATIVO — nenhuma candidatura sera enviada de verdade ***');
+    log('WARN', '*** DRY-RUN MODE ACTIVE — no real applications will be sent ***');
   }
 
-  // Configura notificacoes (opcionais)
-  configurarTelegram(config.telegramBotToken, config.telegramChatId);
-  configurarEmail(config.smtpHost, config.smtpPort, config.smtpUser, config.smtpPass, config.emailDestinatario);
+  configureTelegram(config.telegramBotToken, config.telegramChatId);
+  configureEmail(config.smtpHost, config.smtpPort, config.smtpUser, config.smtpPass, config.emailRecipient);
 
-  // Configura LLM auxiliar (cover letter, currículo, mensagem recrutador)
-  configurarLLMAux({
+  configureAuxLLM({
     provider: config.llmAuxProvider,
     model: config.llmAuxModel,
     geminiApiKey: config.geminiApiKey,
@@ -199,32 +179,29 @@ async function main() {
     openaiBaseUrl: config.openaiBaseUrl,
   });
 
-  // Verifica se é modo cron ou execução única
-  if (config.cronAtivo) {
-    log('INFO', `Modo CRON ativado. Horario: ${config.cronHorario}`);
-    log('INFO', 'O bot ficara rodando e executara automaticamente no horario configurado.');
-    log('INFO', 'Pressione Ctrl+C para parar.');
+  if (config.cronActive) {
+    log('INFO', `CRON mode activated. Time: ${config.cronTime}`);
+    log('INFO', 'The bot will stay running and execute automatically at the configured time.');
+    log('INFO', 'Press Ctrl+C to stop.');
 
-    iniciarCron(config.cronHorario, () => {
-      resetarTracker();
-      return executarFluxoPrincipal(config);
+    startCron(config.cronTime, () => {
+      resetTracker();
+      return executeMainFlow(config);
     });
 
-    // Mantém o processo vivo
     process.on('SIGINT', () => {
-      log('INFO', 'Recebido SIGINT. Parando cron...');
-      pararCron();
-      fecharBanco();
+      log('INFO', 'Received SIGINT. Stopping cron...');
+      stopCron();
+      closeDatabase();
       process.exit(0);
     });
   } else {
-    // Execução única
-    await executarFluxoPrincipal(config);
+    await executeMainFlow(config);
   }
 }
 
 main().catch((error) => {
-  log('ERRO', `Erro inesperado: ${error}`);
-  fecharBanco();
+  log('ERROR', `Unexpected error: ${error}`);
+  closeDatabase();
   process.exit(1);
 });

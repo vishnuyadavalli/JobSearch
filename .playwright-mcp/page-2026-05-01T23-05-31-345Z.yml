@@ -1,0 +1,198 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=e4]:
+      - banner [ref=e5]:
+        - navigation [ref=e6]:
+          - link "Go to careers page" [ref=e7] [cursor=pointer]:
+            - img [ref=e9]
+            - text: Go to careers page
+          - generic [ref=e11]:
+            - link "Apply" [ref=e12] [cursor=pointer]:
+              - /url: /candidates/jobs/11185064/apply?jobBoardSource=gupy_portal
+            - generic [ref=e13]:
+              - button "User menu" [ref=e14] [cursor=pointer]:
+                - button [ref=e16]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button:
+                        - generic:
+                          - img
+                  - generic:
+                    - generic:
+                      - generic:
+                        - link:
+                          - /url: https://login.gupy.io/candidates/signin
+                          - button: Login
+                      - separator
+                      - button:
+                        - text: Mentorship
+                        - img
+                      - button:
+                        - text: Interview Simulator
+                        - img
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img
+                          - generic:
+                            - paragraph: Find new job openings
+                            - paragraph: Access our portal to find a new opportunity.
+                        - button: Access portal
+                      - separator
+                      - generic:
+                        - button: Candidate Support
+                        - generic:
+                          - img
+                      - list:
+                        - listitem:
+                          - link:
+                            - /url: https://www.gupy.io/termos-de-uso-recrutamento-e-selecao-candidatos
+                            - text: Gupy’s Terms of Use
+                        - listitem:
+                          - link:
+                            - /url: /candidates/gupy-privacy
+                            - text: Gupy’s Privacy Notice
+        - img "Company cover image" [ref=e18]
+      - main [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e22]:
+            - generic [ref=e23]:
+              - generic [ref=e24]:
+                - heading "1. .Net Backend Developer | Mid (Remote)" [level=1] [ref=e25]
+                - button "Copy job link" [ref=e28]:
+                  - button "Copy link" [ref=e29] [cursor=pointer]:
+                    - img [ref=e31]
+                    - text: Copy link
+              - generic [ref=e33]:
+                - paragraph [ref=e34]: Published on APRIL 28, 2026
+                - paragraph [ref=e35]: Applications open until JUNE 22, 2026
+            - generic [ref=e36]:
+              - separator [ref=e38]
+              - generic [ref=e39]:
+                - paragraph [ref=e40]:
+                  - generic [ref=e41]: "Job type: Full-time employee"
+                  - img [ref=e42]
+                  - generic [ref=e43]: Full-time employee
+                - paragraph [ref=e44]:
+                  - generic [ref=e45]: "Work model: Remote"
+                  - img [ref=e46]
+                  - generic [ref=e47]: Remote
+                - paragraph [ref=e48]:
+                  - paragraph [ref=e49]: Also for PwD
+                  - img [ref=e50]
+                  - generic [ref=e51]: Also for PwD
+              - separator [ref=e52]
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - heading "Job description" [level=2] [ref=e55]
+              - paragraph [ref=e57]: .
+            - generic [ref=e58]:
+              - heading "Responsibilities and assignments" [level=2] [ref=e59]
+              - generic [ref=e60]:
+                - paragraph
+                - list [ref=e61]:
+                  - listitem [ref=e62]: Compor time de desenvolvimento;
+                  - listitem [ref=e63]: Realizar levantamento de requisitos, documentar, projetar e implementar soluções;
+                  - listitem [ref=e64]: Garantir o atendimento aos requisitos estabelecidos;
+                  - listitem [ref=e65]: Gerir de forma autônoma as próprias tarefas;
+                  - listitem [ref=e66]: Demonstrar habilidades de resolução de problemas de forma proativa.
+                - paragraph
+            - generic [ref=e67]:
+              - heading "Requirements and qualifications" [level=2] [ref=e68]
+              - generic [ref=e69]:
+                - paragraph
+                - list [ref=e70]:
+                  - listitem [ref=e71]:
+                    - text: Domínio de .NET Framework, .NET Core e
+                    - link "ASP.NET" [ref=e72] [cursor=pointer]:
+                      - /url: http://ASP.NET
+                    - text: Core REST APIs;
+                  - listitem [ref=e73]:
+                    - text: Experiência com frameworks de acesso a dados, como Entity Framework, LINQ,
+                    - link "ADO.NET" [ref=e74] [cursor=pointer]:
+                      - /url: http://ADO.NET
+                    - text: ou Dapper;
+                  - listitem [ref=e75]: Conhecimento em microsserviços;
+                  - listitem [ref=e76]: Aplicação de princípios DDD, SOLID e padrões de projeto;
+                  - listitem [ref=e77]: Experiência com AWS e Amazon EKS
+                  - listitem [ref=e78]: Conhecimento em mensageria e integrações, como Kafka, Event Hub e REST APIs;
+                  - listitem [ref=e79]: Utilização de Git para controle de versão.
+                - paragraph [ref=e80]: "Desejável:"
+                - list [ref=e81]:
+                  - listitem [ref=e82]: Cobol.
+                - paragraph
+            - generic [ref=e83]:
+              - heading "Additional information" [level=2] [ref=e84]
+              - paragraph [ref=e86]: "-"
+            - generic [ref=e87]:
+              - heading "Process stages" [level=2] [ref=e88]
+              - list [ref=e89]:
+                - listitem [ref=e90]:
+                  - generic [ref=e91]: "Step 1: Registration"
+                  - generic [ref=e92]: "1"
+                  - generic [ref=e93]: Registration
+                - listitem [ref=e94]:
+                  - generic [ref=e95]: "Step 2: Mapeamento de Stack"
+                  - generic [ref=e96]: "2"
+                  - generic [ref=e97]: Mapeamento de Stack
+                - listitem [ref=e98]:
+                  - generic [ref=e99]: "Step 3: Fit Cultural"
+                  - generic [ref=e100]: "3"
+                  - generic [ref=e101]: Fit Cultural
+                - listitem [ref=e102]:
+                  - generic [ref=e103]: "Step 4: Entrevista Líder"
+                  - generic [ref=e104]: "4"
+                  - generic [ref=e105]: Entrevista Líder
+                - listitem [ref=e106]:
+                  - generic [ref=e107]: "Step 5: Cadastro de Qualificação"
+                  - generic [ref=e108]: "5"
+                  - generic [ref=e109]: Cadastro de Qualificação
+                - listitem [ref=e110]:
+                  - generic [ref=e111]: "Step 6: Oferta e Negociação"
+                  - generic [ref=e112]: "6"
+                  - generic [ref=e113]: Oferta e Negociação
+                - listitem [ref=e114]:
+                  - generic [ref=e115]: "Step 7: Hiring"
+                  - generic [ref=e116]: "7"
+                  - generic [ref=e117]: Hiring
+            - generic [ref=e118]:
+              - heading "Become a Compasser, be part of AI/R." [level=2] [ref=e119]
+              - generic [ref=e120]:
+                - paragraph [ref=e121]: Compass UOL is a global firm and part of the AI Revolution Company, together transforming organizations using Artificial Intelligence, Generative AI, and other of today’s most advanced technologies.
+                - paragraph [ref=e122]: We equip our team with proprietary and external AI-driven tools to design and build digital-native platforms, integrating cutting-edge technologies and enabling companies to innovate, transform their businesses, and drive success in their markets.
+                - paragraph [ref=e123]: To achieve this, we attract and develop the best talent, creating opportunities that enhance people’s lives and highlight the positive impact of disruptive technologies.
+                - paragraph [ref=e124]: We empower borderless talent and promote knowledge and opportunities in the latest market trends, driving significant personal and professional growth.
+                - paragraph [ref=e125]:
+                  - strong [ref=e126]: Join us and be part of the AI-driven revolution.
+          - generic [ref=e127]:
+            - link "Apply" [ref=e129] [cursor=pointer]:
+              - /url: /candidates/jobs/11185064/apply?jobBoardSource=gupy_portal
+            - button "Copy job link" [ref=e132]:
+              - button "Copy link" [ref=e133] [cursor=pointer]:
+                - img [ref=e135]
+                - text: Copy link
+      - contentinfo [ref=e137]: Powered by Gupy 2026. All rights reserved.
+  - alert [ref=e138]
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e139]:
+        - button "Dismiss cookie message" [ref=e140] [cursor=pointer]: ×
+        - generic [ref=e141]:
+          - generic [ref=e143]:
+            - text: By clicking “Accept cookies,” you agree to the storing of cookies on your device to improve site navigation, analyze site usage, and assist in our marketing efforts.
+            - link "Cookie Notice" [ref=e144] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Privacy Notice" [ref=e145] [cursor=pointer]:
+              - /url: https://www.gupy.io/en/aviso-de-privacidade-site
+          - generic [ref=e146]:
+            - generic "Reject All" [ref=e148] [cursor=pointer]:
+              - generic "Reject" [ref=e149]: Reject All
+            - generic "Accept Cookies" [ref=e150] [cursor=pointer]:
+              - generic "Accept" [ref=e151]: Accept Cookies
+            - generic "Cookie Settings" [ref=e153] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"

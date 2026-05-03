@@ -1,0 +1,417 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img [ref=e10]
+          - button "Salesforce" [ref=e13] [cursor=pointer]:
+            - generic [ref=e14]: Salesforce
+            - img [ref=e17]
+          - button "Logged out user Open user menu" [ref=e21] [cursor=pointer]:
+            - img [ref=e25]
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - button "Filter" [ref=e31] [cursor=pointer]:
+              - img [ref=e33]
+              - text: Filter
+            - generic [ref=e35]: "2"
+          - generic [ref=e38]:
+            - button "Sort by" [ref=e39] [cursor=pointer]:
+              - text: Sort by
+              - img [ref=e41]
+            - button "Work location" [ref=e43] [cursor=pointer]:
+              - text: Work location
+              - img [ref=e45]
+            - button "Work Model" [ref=e47] [cursor=pointer]:
+              - text: Work Model
+              - img [ref=e49]
+            - button "Company" [ref=e51] [cursor=pointer]:
+              - text: Company
+              - img [ref=e53]
+            - paragraph [ref=e56]: "Show jobs:"
+            - button "Companies with feedback badge" [ref=e57] [cursor=pointer]:
+              - generic [ref=e58]: Companies with feedback badge
+            - button "Affirmative action for PWD" [ref=e59] [cursor=pointer]:
+              - generic [ref=e60]: Affirmative action for PWD
+    - generic [ref=e62]:
+      - heading "Apply for Salesforce Remote, Hybrid Jobs" [level=1] [ref=e63]
+      - paragraph [ref=e64]: 54 results
+    - main [ref=e67]:
+      - generic [ref=e68]:
+        - heading "Jobs" [level=3] [ref=e69]
+        - list [ref=e70]:
+          - listitem [ref=e71]:
+            - generic [ref=e72]:
+              - button [ref=e75]
+              - link "Go to Job Líder Técnico Salesforce Sênior from Grupo SysMap, located in São Paulo, published 2 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e77] [cursor=pointer]:
+                - /url: https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTEyMTkyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e78]:
+                  - group "Company Grupo SysMap" [ref=e79]:
+                    - paragraph [ref=e82]: Grupo SysMap
+                  - heading "Líder Técnico Salesforce Sênior" [level=3] [ref=e83]
+                  - generic [ref=e85]:
+                    - 'group "Workplace: São Paulo - SP." [ref=e86]':
+                      - img [ref=e88]
+                      - generic [ref=e90]: São Paulo - SP
+                    - group "Work model Hybrid." [ref=e91]:
+                      - img [ref=e93]
+                      - generic [ref=e95]: Hybrid
+                    - group "This job is of type Effective." [ref=e96]:
+                      - img [ref=e98]
+                      - generic [ref=e100]: Effective
+                    - group "This job is also for People with Disabilities." [ref=e101]:
+                      - img [ref=e103]
+                      - generic [ref=e106]: Also for PwD
+                  - generic [ref=e108]:
+                    - separator [ref=e109]
+                    - paragraph [ref=e110]: "Published on: 29/04/2026"
+          - listitem [ref=e111]:
+            - generic [ref=e112]:
+              - button [ref=e115]
+              - 'link "Go to Job Pessoa Desenvolvedora Salesforce Services - Sênior from VENHA SER #SANGUELARANJA 🧡🚀, located in , published 2 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e117] [cursor=pointer]':
+                - /url: https://fcamara.gupy.io/job/eyJqb2JJZCI6MTEyMTU5NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e118]:
+                  - 'group "Company VENHA SER #SANGUELARANJA 🧡🚀" [ref=e119]':
+                    - paragraph [ref=e122]: "VENHA SER #SANGUELARANJA 🧡🚀"
+                  - heading "Pessoa Desenvolvedora Salesforce Services - Sênior" [level=3] [ref=e123]
+                  - generic [ref=e125]:
+                    - 'group "Workplace: Not informed." [ref=e126]':
+                      - img [ref=e128]
+                      - generic [ref=e130]: Not informed
+                    - group "Work model Remote." [ref=e131]:
+                      - img [ref=e133]
+                      - generic [ref=e135]: Remote
+                    - group "This job is of type Effective." [ref=e136]:
+                      - img [ref=e138]
+                      - generic [ref=e140]: Effective
+                  - generic [ref=e142]:
+                    - separator [ref=e143]
+                    - paragraph [ref=e144]: "Published on: 29/04/2026"
+          - listitem [ref=e145]:
+            - generic [ref=e146]:
+              - button [ref=e149]
+              - 'link "Go to Job Pessoa Desenvolvedora Salesforce Vendas - Sênior from VENHA SER #SANGUELARANJA 🧡🚀, located in , published 2 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e151] [cursor=pointer]':
+                - /url: https://fcamara.gupy.io/job/eyJqb2JJZCI6MTEyMTU3NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e152]:
+                  - 'group "Company VENHA SER #SANGUELARANJA 🧡🚀" [ref=e153]':
+                    - paragraph [ref=e156]: "VENHA SER #SANGUELARANJA 🧡🚀"
+                  - heading "Pessoa Desenvolvedora Salesforce Vendas - Sênior" [level=3] [ref=e157]
+                  - generic [ref=e159]:
+                    - 'group "Workplace: Not informed." [ref=e160]':
+                      - img [ref=e162]
+                      - generic [ref=e164]: Not informed
+                    - group "Work model Remote." [ref=e165]:
+                      - img [ref=e167]
+                      - generic [ref=e169]: Remote
+                    - group "This job is of type Effective." [ref=e170]:
+                      - img [ref=e172]
+                      - generic [ref=e174]: Effective
+                  - generic [ref=e176]:
+                    - separator [ref=e177]
+                    - paragraph [ref=e178]: "Published on: 29/04/2026"
+          - listitem [ref=e179]:
+            - generic [ref=e180]:
+              - button [ref=e183]
+              - link "Go to Job Estágio Desenvolvedor(a) Marketing Cloud Salesforce from Pmweb, located in São Paulo, published 2 days ago. This vacancy is of type Internship. This company has a high feedback rate" [ref=e185] [cursor=pointer]:
+                - /url: https://pmweb.gupy.io/job/eyJqb2JJZCI6MTEyMDQzNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e186]:
+                  - group "Company Pmweb" [ref=e187]:
+                    - paragraph [ref=e190]: Pmweb
+                  - heading "Estágio Desenvolvedor(a) Marketing Cloud Salesforce" [level=3] [ref=e191]
+                  - generic [ref=e193]:
+                    - 'group "Workplace: São Paulo - SP." [ref=e194]':
+                      - img [ref=e196]
+                      - generic [ref=e198]: São Paulo - SP
+                    - group "Work model Hybrid." [ref=e199]:
+                      - img [ref=e201]
+                      - generic [ref=e203]: Hybrid
+                    - group "This job is of type Internship." [ref=e204]:
+                      - img [ref=e206]
+                      - generic [ref=e208]: Internship
+                    - group "This job is also for People with Disabilities." [ref=e209]:
+                      - img [ref=e211]
+                      - generic [ref=e214]: Also for PwD
+                  - generic [ref=e216]:
+                    - separator [ref=e217]
+                    - paragraph [ref=e218]: "Published on: 29/04/2026"
+          - listitem [ref=e219]:
+            - generic [ref=e220]:
+              - button [ref=e223]
+              - link "Go to Job Desenvolvedor Salesforce Sênior from Porto, located in São Paulo, published 3 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e225] [cursor=pointer]:
+                - /url: https://porto.gupy.io/job/eyJqb2JJZCI6MTExOTkyMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e226]:
+                  - group "Company Porto" [ref=e227]:
+                    - generic [ref=e228]:
+                      - img [ref=e229]
+                      - paragraph [ref=e230]: Porto
+                  - heading "Desenvolvedor Salesforce Sênior" [level=3] [ref=e231]
+                  - generic [ref=e233]:
+                    - 'group "Workplace: São Paulo - SP." [ref=e234]':
+                      - img [ref=e236]
+                      - generic [ref=e238]: São Paulo - SP
+                    - group "Work model Hybrid." [ref=e239]:
+                      - img [ref=e241]
+                      - generic [ref=e243]: Hybrid
+                    - group "This job is of type Effective." [ref=e244]:
+                      - img [ref=e246]
+                      - generic [ref=e248]: Effective
+                  - generic [ref=e250]:
+                    - separator [ref=e251]
+                    - paragraph [ref=e252]: "Published on: 28/04/2026"
+          - listitem [ref=e253]:
+            - generic [ref=e254]:
+              - button [ref=e257]
+              - link "Go to Job CAS | Analista de Negócios SR - Foco em CRM PJ (Salesforce) from Sicredi, located in Porto Alegre, published 3 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e259] [cursor=pointer]:
+                - /url: https://sicredi.gupy.io/job/eyJqb2JJZCI6MTExMzIxNDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e260]:
+                  - group "Company Sicredi" [ref=e261]:
+                    - paragraph [ref=e264]: Sicredi
+                  - heading "CAS | Analista de Negócios SR - Foco em CRM PJ (Salesforce)" [level=3] [ref=e265]
+                  - generic [ref=e267]:
+                    - 'group "Workplace: Porto Alegre - RS." [ref=e268]':
+                      - img [ref=e270]
+                      - generic [ref=e272]: Porto Alegre - RS
+                    - group "Work model Hybrid." [ref=e273]:
+                      - img [ref=e275]
+                      - generic [ref=e277]: Hybrid
+                    - group "This job is of type Effective." [ref=e278]:
+                      - img [ref=e280]
+                      - generic [ref=e282]: Effective
+                    - group "This job is also for People with Disabilities." [ref=e283]:
+                      - img [ref=e285]
+                      - generic [ref=e288]: Also for PwD
+                  - generic [ref=e290]:
+                    - separator [ref=e291]
+                    - paragraph [ref=e292]: "Published on: 28/04/2026"
+          - listitem [ref=e293]:
+            - generic [ref=e294]:
+              - button [ref=e297]
+              - link "Go to Job Analista Desenvolvedor Salesforce Sênior [MM|AL|46699-11203879] from Confidencial, located in , published 4 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e299] [cursor=pointer]:
+                - /url: https://xfckvnq.gupy.io/job/eyJqb2JJZCI6MTEyMDM4NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e300]:
+                  - group "Company Confidencial" [ref=e301]:
+                    - paragraph [ref=e304]: Confidencial
+                  - heading "Analista Desenvolvedor Salesforce Sênior [MM|AL|46699-11203879]" [level=3] [ref=e305]
+                  - generic [ref=e307]:
+                    - 'group "Workplace: Not informed." [ref=e308]':
+                      - img [ref=e310]
+                      - generic [ref=e312]: Not informed
+                    - group "Work model Remote." [ref=e313]:
+                      - img [ref=e315]
+                      - generic [ref=e317]: Remote
+                    - group "This job is of type Effective." [ref=e318]:
+                      - img [ref=e320]
+                      - generic [ref=e322]: Effective
+                  - generic [ref=e324]:
+                    - separator [ref=e325]
+                    - paragraph [ref=e326]: "Published on: 27/04/2026"
+          - listitem [ref=e327]:
+            - generic [ref=e328]:
+              - button [ref=e331]
+              - link "Go to Job Consultor de BI Pleno - Salesforce (remoto) from 4MK Solutions, located in , published 7 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e333] [cursor=pointer]:
+                - /url: https://4mk.gupy.io/job/eyJqb2JJZCI6MTExOTcxNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e334]:
+                  - group "Company 4MK Solutions" [ref=e335]:
+                    - generic [ref=e336]:
+                      - img [ref=e337]
+                      - paragraph [ref=e338]: 4MK Solutions
+                  - heading "Consultor de BI Pleno - Salesforce (remoto)" [level=3] [ref=e339]
+                  - generic [ref=e341]:
+                    - 'group "Workplace: Not informed." [ref=e342]':
+                      - img [ref=e344]
+                      - generic [ref=e346]: Not informed
+                    - group "Work model Remote." [ref=e347]:
+                      - img [ref=e349]
+                      - generic [ref=e351]: Remote
+                    - group "This job is of type Effective." [ref=e352]:
+                      - img [ref=e354]
+                      - generic [ref=e356]: Effective
+                  - generic [ref=e358]:
+                    - separator [ref=e359]
+                    - paragraph [ref=e360]: "Published on: 24/04/2026"
+          - listitem [ref=e361]:
+            - generic [ref=e362]:
+              - button [ref=e365]
+              - link "Go to Job Desenvolvedor Sênior - Salesforce from Porto, located in São Paulo, published 7 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e367] [cursor=pointer]:
+                - /url: https://porto.gupy.io/job/eyJqb2JJZCI6MTExOTQ5NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e368]:
+                  - group "Company Porto" [ref=e369]:
+                    - generic [ref=e370]:
+                      - img [ref=e371]
+                      - paragraph [ref=e372]: Porto
+                  - heading "Desenvolvedor Sênior - Salesforce" [level=3] [ref=e373]
+                  - generic [ref=e375]:
+                    - 'group "Workplace: São Paulo - SP." [ref=e376]':
+                      - img [ref=e378]
+                      - generic [ref=e380]: São Paulo - SP
+                    - group "Work model Hybrid." [ref=e381]:
+                      - img [ref=e383]
+                      - generic [ref=e385]: Hybrid
+                    - group "This job is of type Effective." [ref=e386]:
+                      - img [ref=e388]
+                      - generic [ref=e390]: Effective
+                    - group "This job is also for People with Disabilities." [ref=e391]:
+                      - img [ref=e393]
+                      - generic [ref=e396]: Also for PwD
+                  - generic [ref=e398]:
+                    - separator [ref=e399]
+                    - paragraph [ref=e400]: "Published on: 24/04/2026"
+          - listitem [ref=e401]:
+            - generic [ref=e402]:
+              - button [ref=e405]
+              - link "Go to Job Analista Funcional Salesforce Pleno [AL46699-11188234] from Confidencial, located in , published 7 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e407] [cursor=pointer]:
+                - /url: https://xfckvnq.gupy.io/job/eyJqb2JJZCI6MTExODgyMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e408]:
+                  - group "Company Confidencial" [ref=e409]:
+                    - paragraph [ref=e412]: Confidencial
+                  - heading "Analista Funcional Salesforce Pleno [AL46699-11188234]" [level=3] [ref=e413]
+                  - generic [ref=e415]:
+                    - 'group "Workplace: Not informed." [ref=e416]':
+                      - img [ref=e418]
+                      - generic [ref=e420]: Not informed
+                    - group "Work model Remote." [ref=e421]:
+                      - img [ref=e423]
+                      - generic [ref=e425]: Remote
+                    - group "This job is of type Effective." [ref=e426]:
+                      - img [ref=e428]
+                      - generic [ref=e430]: Effective
+                    - group "This job is also for People with Disabilities." [ref=e431]:
+                      - img [ref=e433]
+                      - generic [ref=e436]: Also for PwD
+                  - generic [ref=e438]:
+                    - separator [ref=e439]
+                    - paragraph [ref=e440]: "Published on: 24/04/2026"
+        - navigation "navegação de paginação" [ref=e441]:
+          - list [ref=e442]:
+            - listitem [ref=e443]:
+              - button "Previous page" [disabled]:
+                - img
+            - listitem [ref=e444]:
+              - button "Page 1" [ref=e445] [cursor=pointer]: "1"
+            - listitem [ref=e446]:
+              - button "Page 2" [ref=e447] [cursor=pointer]: "2"
+            - listitem [ref=e448]:
+              - button "Page 3" [ref=e449] [cursor=pointer]: "3"
+            - listitem [ref=e450]:
+              - button "Page 4" [ref=e451] [cursor=pointer]: "4"
+            - listitem [ref=e452]:
+              - button "Page 5" [ref=e453] [cursor=pointer]: "5"
+            - listitem [ref=e454]:
+              - button "Page 6" [ref=e455] [cursor=pointer]: "6"
+            - listitem [ref=e456]:
+              - button "Next page" [ref=e457] [cursor=pointer]:
+                - img [ref=e458]
+    - contentinfo [ref=e460]:
+      - generic [ref=e461]:
+        - generic [ref=e462]:
+          - generic [ref=e463]:
+            - button "Ver mais" [ref=e464] [cursor=pointer]:
+              - text: Jobs by Region
+              - img [ref=e465]
+            - navigation [ref=e467]:
+              - link "Acre" [ref=e468] [cursor=pointer]:
+                - /url: /job-search/state=Acre
+              - link "Alagoas" [ref=e469] [cursor=pointer]:
+                - /url: /job-search/state=Alagoas
+              - link "Amapá" [ref=e470] [cursor=pointer]:
+                - /url: /job-search/state=Amap%C3%A1
+              - link "Amazonas" [ref=e471] [cursor=pointer]:
+                - /url: /job-search/state=Amazonas
+              - link "Bahia" [ref=e472] [cursor=pointer]:
+                - /url: /job-search/state=Bahia
+              - link "Ceará" [ref=e473] [cursor=pointer]:
+                - /url: /job-search/state=Cear%C3%A1
+              - link "Distrito Federal" [ref=e474] [cursor=pointer]:
+                - /url: /job-search/state=Distrito%20Federal
+              - link "Espírito Santo" [ref=e475] [cursor=pointer]:
+                - /url: /job-search/state=Esp%C3%ADrito%20Santo
+          - generic [ref=e476]:
+            - button "Ver mais" [ref=e477] [cursor=pointer]:
+              - text: Most searched cities
+              - img [ref=e478]
+            - navigation [ref=e480]:
+              - link "São Paulo - SP" [ref=e481] [cursor=pointer]:
+                - /url: /job-search/state=S%C3%A3o%20Paulo&city%5B%5D=S%C3%A3o%20Paulo
+              - link "Recife - PE" [ref=e482] [cursor=pointer]:
+                - /url: /job-search/state=Pernambuco&city%5B%5D=Recife
+            - button "Ver mais" [ref=e483] [cursor=pointer]:
+              - text: Most searched roles
+              - img [ref=e484]
+            - navigation [ref=e486]:
+              - link "Enfermeiro" [ref=e487] [cursor=pointer]:
+                - /url: /job-search/term=Enfermeiro
+              - link "Auxiliar" [ref=e488] [cursor=pointer]:
+                - /url: /job-search/term=Auxiliar
+            - button "Ver mais" [ref=e489] [cursor=pointer]:
+              - text: Top searches
+              - img [ref=e490]
+            - navigation [ref=e492]:
+              - link "Home office" [ref=e493] [cursor=pointer]:
+                - /url: /job-search/workplaceTypes%5B%5D=remote
+              - link "Jovem aprendiz" [ref=e494] [cursor=pointer]:
+                - /url: /job-search/jobTypes%5B%5D=vacancy_type_apprentice
+          - generic [ref=e495]:
+            - paragraph [ref=e496]: Social Media
+            - navigation [ref=e497]:
+              - link [ref=e498] [cursor=pointer]:
+                - /url: https://www.instagram.com/portaldevagas.gupy/
+                - img [ref=e499]
+              - link "TikTok Portal de Vagas Gupy" [ref=e501] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@portaldevagas.gupy
+                - img "TikTok Portal de Vagas Gupy" [ref=e502]
+              - link [ref=e504] [cursor=pointer]:
+                - /url: https://www.youtube.com/@canaldagupy
+                - img [ref=e505]
+              - link [ref=e507] [cursor=pointer]:
+                - /url: https://www.linkedin.com/newsletters/7052275367725662208/
+                - img [ref=e508]
+            - navigation [ref=e510]:
+              - paragraph [ref=e511]: About Gupy
+              - link "About Gupy" [ref=e512] [cursor=pointer]:
+                - /url: https://www.gupy.io/sobre-a-gupy?_gl=1*szj8hu*_gcl_au*ODU1NzY5NjM0LjE3MjQ2OTU2MTA.
+              - link "For candidates" [ref=e513] [cursor=pointer]:
+                - /url: https://www.gupy.io/manifesto-experiencia-pessoa-candidata
+              - link "Understand Gupys Artificial Intelligence" [ref=e514] [cursor=pointer]:
+                - /url: https://www.gupy.io/inteligencia-artificial
+                - text: Learn about Gupy IA Agents
+              - link "Feedback Seal" [ref=e515] [cursor=pointer]:
+                - /url: https://pravoce.gupy.io/pt/como-a-gupy-incentiva-o-feedback-das-empresas?role=s_QKIrThDW7923%3Bs_vbDskKHs15288%3Bs_iWtQKQeI15046%3Bs_icuLmVfh15597
+              - link "News" [ref=e516] [cursor=pointer]:
+                - /url: https://pravoce.gupy.io/pt
+              - link "Help Center" [ref=e517] [cursor=pointer]:
+                - /url: https://suporte-candidatos.gupy.io/s/?language=en_US
+              - link "Contact Support" [ref=e518] [cursor=pointer]:
+                - /url: https://suporte-candidatos.gupy.io/s/suporte?language=en_US
+        - generic [ref=e519]:
+          - img "Gupy logo in the footer" [ref=e521]
+          - generic [ref=e522]: ©2015-2026 Gupy. All rights reserved.
+          - list [ref=e523]:
+            - listitem [ref=e524]:
+              - link "Terms of use" [ref=e525] [cursor=pointer]:
+                - /url: https://login.gupy.io/candidates/gupy-terms
+            - listitem [ref=e526]:
+              - link "Privacy Policy" [ref=e527] [cursor=pointer]:
+                - /url: https://login.gupy.io/candidates/gupy-privacy
+  - alert [ref=e528]
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e529]:
+        - button "Fechar banner de cookies" [ref=e530] [cursor=pointer]: ×
+        - generic [ref=e531]:
+          - generic [ref=e533]:
+            - text: Ao clicar em “Aceitar todos os cookies”, você concorda com o armazenamento de cookies no seu dispositivo para melhorar a navegação no site, analisar o uso do site e ajudar em nossos esforços de marketing.
+            - link "Aviso de Cookies" [ref=e534] [cursor=pointer]:
+              - /url: https://www.gupy.io/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Aviso de Privacidade" [ref=e535] [cursor=pointer]:
+              - /url: https://www.gupy.io/aviso-de-privacidade-site
+          - generic [ref=e536]:
+            - button "Rejeitar Todos" [ref=e538] [cursor=pointer]:
+              - generic "Rejeitar" [ref=e539]: Rejeitar Todos
+            - button "Aceitar Cookies" [ref=e540] [cursor=pointer]:
+              - generic "Aceitar" [ref=e541]: Aceitar Cookies
+            - button "Configurar Cookies" [ref=e543] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"

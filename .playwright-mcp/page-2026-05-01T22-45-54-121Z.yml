@@ -1,0 +1,419 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img [ref=e10]
+          - button "java developer" [ref=e13] [cursor=pointer]:
+            - generic [ref=e14]: java developer
+            - img [ref=e17]
+          - button "Logged out user Open user menu" [ref=e21] [cursor=pointer]:
+            - img [ref=e25]
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - button "Filter" [ref=e31] [cursor=pointer]:
+              - img [ref=e33]
+              - text: Filter
+            - generic [ref=e35]: "2"
+          - generic [ref=e38]:
+            - button "Sort by" [ref=e39] [cursor=pointer]:
+              - text: Sort by
+              - img [ref=e41]
+            - button "Work location" [ref=e43] [cursor=pointer]:
+              - text: Work location
+              - img [ref=e45]
+            - button "Work Model" [ref=e47] [cursor=pointer]:
+              - text: Work Model
+              - img [ref=e49]
+            - button "Company" [ref=e51] [cursor=pointer]:
+              - text: Company
+              - img [ref=e53]
+            - paragraph [ref=e56]: "Show jobs:"
+            - button "Companies with feedback badge" [ref=e57] [cursor=pointer]:
+              - generic [ref=e58]: Companies with feedback badge
+            - button "Affirmative action for PWD" [ref=e59] [cursor=pointer]:
+              - generic [ref=e60]: Affirmative action for PWD
+    - generic [ref=e62]:
+      - heading "Apply for java developer Remote, Hybrid Jobs" [level=1] [ref=e63]
+      - paragraph [ref=e64]: 13 results
+    - main [ref=e67]:
+      - generic [ref=e68]:
+        - heading "Jobs" [level=3] [ref=e69]
+        - list [ref=e70]:
+          - listitem [ref=e71]:
+            - generic [ref=e72]:
+              - button [ref=e75]
+              - link "Go to Job Developer Java - AWS (Reclutamiento Interno y Externo) from topazlatam, located in Bogota, published 3 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e77] [cursor=pointer]:
+                - /url: https://topaz.gupy.io/job/eyJqb2JJZCI6MTEwMTIxODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e78]:
+                  - group "Company topazlatam" [ref=e79]:
+                    - generic [ref=e80]:
+                      - img [ref=e81]
+                      - paragraph [ref=e82]: topazlatam
+                  - heading "Developer Java - AWS (Reclutamiento Interno y Externo)" [level=3] [ref=e83]
+                  - generic [ref=e85]:
+                    - 'group "Workplace: Not informed." [ref=e86]':
+                      - img [ref=e88]
+                      - generic [ref=e90]: Not informed
+                    - group "Work model Hybrid." [ref=e91]:
+                      - img [ref=e93]
+                      - generic [ref=e95]: Hybrid
+                    - group "This job is of type Effective." [ref=e96]:
+                      - img [ref=e98]
+                      - generic [ref=e100]: Effective
+                    - group "This job is also for People with Disabilities." [ref=e101]:
+                      - img [ref=e103]
+                      - generic [ref=e106]: Also for PwD
+                  - generic [ref=e108]:
+                    - separator [ref=e109]
+                    - paragraph [ref=e110]: "Published on: 28/04/2026"
+          - listitem [ref=e111]:
+            - link "Go to Job Backend Developer (Java/Kotlin) from Looqbox, located in , published 9 days ago. This vacancy is of type Legal Entity." [ref=e113] [cursor=pointer]:
+              - /url: https://looqbox.gupy.io/job/eyJqb2JJZCI6MTExNzYyNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+              - generic [ref=e114]:
+                - group "Company Looqbox" [ref=e115]:
+                  - generic [ref=e116]:
+                    - img [ref=e117]
+                    - paragraph [ref=e118]: Looqbox
+                - heading "Backend Developer (Java/Kotlin)" [level=3] [ref=e119]
+                - generic [ref=e121]:
+                  - 'group "Workplace: Not informed." [ref=e122]':
+                    - img [ref=e124]
+                    - generic [ref=e126]: Not informed
+                  - group "Work model Remote." [ref=e127]:
+                    - img [ref=e129]
+                    - generic [ref=e131]: Remote
+                  - group "This job is of type Legal Entity." [ref=e132]:
+                    - img [ref=e134]
+                    - generic [ref=e136]: Legal Entity
+                  - group "This job is also for People with Disabilities." [ref=e137]:
+                    - img [ref=e139]
+                    - generic [ref=e142]: Also for PwD
+                - generic [ref=e144]:
+                  - separator [ref=e145]
+                  - paragraph [ref=e146]: "Published on: 22/04/2026"
+          - listitem [ref=e147]:
+            - generic [ref=e148]:
+              - button [ref=e151]
+              - link "Go to Job Java Developer Pleno from Stefanini Latam, located in , published 11 days ago. This vacancy is of type Temporary. This company has a high feedback rate" [ref=e153] [cursor=pointer]:
+                - /url: https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTExMzQwMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e154]:
+                  - group "Company Stefanini Latam" [ref=e155]:
+                    - generic [ref=e156]:
+                      - img [ref=e157]
+                      - paragraph [ref=e158]: Stefanini Latam
+                  - heading "Java Developer Pleno" [level=3] [ref=e159]
+                  - generic [ref=e161]:
+                    - 'group "Workplace: Not informed." [ref=e162]':
+                      - img [ref=e164]
+                      - generic [ref=e166]: Not informed
+                    - group "Work model Remote." [ref=e167]:
+                      - img [ref=e169]
+                      - generic [ref=e171]: Remote
+                    - group "This job is of type Temporary." [ref=e172]:
+                      - img [ref=e174]
+                      - generic [ref=e176]: Temporary
+                  - generic [ref=e178]:
+                    - separator [ref=e179]
+                    - paragraph [ref=e180]: "Published on: 20/04/2026"
+          - listitem [ref=e181]:
+            - generic [ref=e182]:
+              - button [ref=e185]
+              - link "Go to Job Java Developer Junior (BT) from Stefanini Latam, located in , published 16 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e187] [cursor=pointer]:
+                - /url: https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTExNDkwMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e188]:
+                  - group "Company Stefanini Latam" [ref=e189]:
+                    - generic [ref=e190]:
+                      - img [ref=e191]
+                      - paragraph [ref=e192]: Stefanini Latam
+                  - heading "Java Developer Junior (BT)" [level=3] [ref=e193]
+                  - generic [ref=e195]:
+                    - 'group "Workplace: Not informed." [ref=e196]':
+                      - img [ref=e198]
+                      - generic [ref=e200]: Not informed
+                    - group "Work model Remote." [ref=e201]:
+                      - img [ref=e203]
+                      - generic [ref=e205]: Remote
+                    - group "This job is of type Effective." [ref=e206]:
+                      - img [ref=e208]
+                      - generic [ref=e210]: Effective
+                  - generic [ref=e212]:
+                    - separator [ref=e213]
+                    - paragraph [ref=e214]: "Published on: 15/04/2026"
+          - listitem [ref=e215]:
+            - generic [ref=e216]:
+              - button [ref=e219]
+              - link "Go to Job Java Developer Junior (BT) from Stefanini Latam, located in , published 24 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e221] [cursor=pointer]:
+                - /url: https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTEwOTcwODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e222]:
+                  - group "Company Stefanini Latam" [ref=e223]:
+                    - generic [ref=e224]:
+                      - img [ref=e225]
+                      - paragraph [ref=e226]: Stefanini Latam
+                  - heading "Java Developer Junior (BT)" [level=3] [ref=e227]
+                  - generic [ref=e229]:
+                    - 'group "Workplace: Not informed." [ref=e230]':
+                      - img [ref=e232]
+                      - generic [ref=e234]: Not informed
+                    - group "Work model Remote." [ref=e235]:
+                      - img [ref=e237]
+                      - generic [ref=e239]: Remote
+                    - group "This job is of type Effective." [ref=e240]:
+                      - img [ref=e242]
+                      - generic [ref=e244]: Effective
+                  - generic [ref=e246]:
+                    - separator [ref=e247]
+                    - paragraph [ref=e248]: "Published on: 07/04/2026"
+          - listitem [ref=e249]:
+            - generic [ref=e250]:
+              - button [ref=e253]
+              - link "Go to Job Senior Back end Developer [java] from Dentsu World Services Brazil, located in , published 29 days ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e255] [cursor=pointer]:
+                - /url: https://dwsbrazil.gupy.io/job/eyJqb2JJZCI6MTEwODMyMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e256]:
+                  - group "Company Dentsu World Services Brazil" [ref=e257]:
+                    - generic [ref=e258]:
+                      - img [ref=e259]
+                      - paragraph [ref=e260]: Dentsu World Services Brazil
+                  - heading "Senior Back end Developer [java]" [level=3] [ref=e261]
+                  - generic [ref=e263]:
+                    - 'group "Workplace: Not informed." [ref=e264]':
+                      - img [ref=e266]
+                      - generic [ref=e268]: Not informed
+                    - group "Work model Remote." [ref=e269]:
+                      - img [ref=e271]
+                      - generic [ref=e273]: Remote
+                    - group "This job is of type Effective." [ref=e274]:
+                      - img [ref=e276]
+                      - generic [ref=e278]: Effective
+                    - group "This job is also for People with Disabilities." [ref=e279]:
+                      - img [ref=e281]
+                      - generic [ref=e284]: Also for PwD
+                  - generic [ref=e286]:
+                    - separator [ref=e287]
+                    - paragraph [ref=e288]: "Published on: 02/04/2026"
+          - listitem [ref=e289]:
+            - link "Go to Job Analista de Sistemas SR/Senior Software Developer(Java/Microserviços) from Riachuelo , located in , published about 1 month ago. This vacancy is of type Effective." [ref=e291] [cursor=pointer]:
+              - /url: https://riachuelo.gupy.io/job/eyJqb2JJZCI6MTEwNTQ0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+              - generic [ref=e292]:
+                - group "Company Riachuelo" [ref=e293]:
+                  - paragraph [ref=e296]: Riachuelo
+                - heading "Analista de Sistemas SR/Senior Software Developer(Java/Microserviços)" [level=3] [ref=e297]
+                - generic [ref=e299]:
+                  - 'group "Workplace: Not informed." [ref=e300]':
+                    - img [ref=e302]
+                    - generic [ref=e304]: Not informed
+                  - group "Work model Remote." [ref=e305]:
+                    - img [ref=e307]
+                    - generic [ref=e309]: Remote
+                  - group "This job is of type Effective." [ref=e310]:
+                    - img [ref=e312]
+                    - generic [ref=e314]: Effective
+                  - group "This job is also for People with Disabilities." [ref=e315]:
+                    - img [ref=e317]
+                    - generic [ref=e320]: Also for PwD
+                - generic [ref=e322]:
+                  - separator [ref=e323]
+                  - paragraph [ref=e324]: "Published on: 26/03/2026"
+          - listitem [ref=e325]:
+            - 'link "Go to Job Java Backend Developer Sênior - REMOTO from #sejaveriter, located in , published about 1 month ago. This vacancy is of type Effective." [ref=e327] [cursor=pointer]':
+              - /url: https://verity.gupy.io/job/eyJqb2JJZCI6MTEwMTA1MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+              - generic [ref=e328]:
+                - 'group "Company #sejaveriter" [ref=e329]':
+                  - generic [ref=e330]:
+                    - img [ref=e331]
+                    - paragraph [ref=e332]: "#sejaveriter"
+                - heading "Java Backend Developer Sênior - REMOTO" [level=3] [ref=e333]
+                - generic [ref=e335]:
+                  - 'group "Workplace: Not informed." [ref=e336]':
+                    - img [ref=e338]
+                    - generic [ref=e340]: Not informed
+                  - group "Work model Remote." [ref=e341]:
+                    - img [ref=e343]
+                    - generic [ref=e345]: Remote
+                  - group "This job is of type Effective." [ref=e346]:
+                    - img [ref=e348]
+                    - generic [ref=e350]: Effective
+                  - group "This job is also for People with Disabilities." [ref=e351]:
+                    - img [ref=e353]
+                    - generic [ref=e356]: Also for PwD
+                - generic [ref=e358]:
+                  - separator [ref=e359]
+                  - paragraph [ref=e360]: "Published on: 18/03/2026"
+          - listitem [ref=e361]:
+            - generic [ref=e362]:
+              - button [ref=e365]
+              - link "Go to Job Java Developer from Stefanini Latam, located in Ciudad de Buenos Aires, published about 2 months ago. This vacancy is of type Effective. This company has a high feedback rate" [ref=e367] [cursor=pointer]:
+                - /url: https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTA5NDQ1MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+                - generic [ref=e368]:
+                  - group "Company Stefanini Latam" [ref=e369]:
+                    - generic [ref=e370]:
+                      - img [ref=e371]
+                      - paragraph [ref=e372]: Stefanini Latam
+                  - heading "Java Developer" [level=3] [ref=e373]
+                  - generic [ref=e375]:
+                    - 'group "Workplace: Not informed." [ref=e376]':
+                      - img [ref=e378]
+                      - generic [ref=e380]: Not informed
+                    - group "Work model Hybrid." [ref=e381]:
+                      - img [ref=e383]
+                      - generic [ref=e385]: Hybrid
+                    - group "This job is of type Effective." [ref=e386]:
+                      - img [ref=e388]
+                      - generic [ref=e390]: Effective
+                    - group "This job is also for People with Disabilities." [ref=e391]:
+                      - img [ref=e393]
+                      - generic [ref=e396]: Also for PwD
+                  - generic [ref=e398]:
+                    - separator [ref=e399]
+                    - paragraph [ref=e400]: "Published on: 06/03/2026"
+          - listitem [ref=e401]:
+            - link "Go to Job 1. Java Backend Developer | Mid (Remote) from Invillia, located in , published about 2 months ago. This vacancy is of type Effective." [ref=e403] [cursor=pointer]:
+              - /url: https://invillia.gupy.io/job/eyJqb2JJZCI6MTA5MzIxNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+              - generic [ref=e404]:
+                - group "Company Invillia" [ref=e405]:
+                  - generic [ref=e406]:
+                    - img [ref=e407]
+                    - paragraph [ref=e408]: Invillia
+                - heading "1. Java Backend Developer | Mid (Remote)" [level=3] [ref=e409]
+                - generic [ref=e411]:
+                  - 'group "Workplace: Not informed." [ref=e412]':
+                    - img [ref=e414]
+                    - generic [ref=e416]: Not informed
+                  - group "Work model Remote." [ref=e417]:
+                    - img [ref=e419]
+                    - generic [ref=e421]: Remote
+                  - group "This job is of type Effective." [ref=e422]:
+                    - img [ref=e424]
+                    - generic [ref=e426]: Effective
+                  - group "This job is also for People with Disabilities." [ref=e427]:
+                    - img [ref=e429]
+                    - generic [ref=e432]: Also for PwD
+                - generic [ref=e434]:
+                  - separator [ref=e435]
+                  - paragraph [ref=e436]: "Published on: 05/03/2026"
+        - navigation "navegação de paginação" [ref=e437]:
+          - list [ref=e438]:
+            - listitem [ref=e439]:
+              - button "Previous page" [disabled]:
+                - img
+            - listitem [ref=e440]:
+              - button "Page 1" [ref=e441] [cursor=pointer]: "1"
+            - listitem [ref=e442]:
+              - button "Page 2" [ref=e443] [cursor=pointer]: "2"
+            - listitem [ref=e444]:
+              - button "Next page" [ref=e445] [cursor=pointer]:
+                - img [ref=e446]
+    - contentinfo [ref=e448]:
+      - generic [ref=e449]:
+        - generic [ref=e450]:
+          - generic [ref=e451]:
+            - button "Ver mais" [ref=e452] [cursor=pointer]:
+              - text: Jobs by Region
+              - img [ref=e453]
+            - navigation [ref=e455]:
+              - link "Acre" [ref=e456] [cursor=pointer]:
+                - /url: /job-search/state=Acre
+              - link "Alagoas" [ref=e457] [cursor=pointer]:
+                - /url: /job-search/state=Alagoas
+              - link "Amapá" [ref=e458] [cursor=pointer]:
+                - /url: /job-search/state=Amap%C3%A1
+              - link "Amazonas" [ref=e459] [cursor=pointer]:
+                - /url: /job-search/state=Amazonas
+              - link "Bahia" [ref=e460] [cursor=pointer]:
+                - /url: /job-search/state=Bahia
+              - link "Ceará" [ref=e461] [cursor=pointer]:
+                - /url: /job-search/state=Cear%C3%A1
+              - link "Distrito Federal" [ref=e462] [cursor=pointer]:
+                - /url: /job-search/state=Distrito%20Federal
+              - link "Espírito Santo" [ref=e463] [cursor=pointer]:
+                - /url: /job-search/state=Esp%C3%ADrito%20Santo
+          - generic [ref=e464]:
+            - button "Ver mais" [ref=e465] [cursor=pointer]:
+              - text: Most searched cities
+              - img [ref=e466]
+            - navigation [ref=e468]:
+              - link "São Paulo - SP" [ref=e469] [cursor=pointer]:
+                - /url: /job-search/state=S%C3%A3o%20Paulo&city%5B%5D=S%C3%A3o%20Paulo
+              - link "Recife - PE" [ref=e470] [cursor=pointer]:
+                - /url: /job-search/state=Pernambuco&city%5B%5D=Recife
+            - button "Ver mais" [ref=e471] [cursor=pointer]:
+              - text: Most searched roles
+              - img [ref=e472]
+            - navigation [ref=e474]:
+              - link "Enfermeiro" [ref=e475] [cursor=pointer]:
+                - /url: /job-search/term=Enfermeiro
+              - link "Auxiliar" [ref=e476] [cursor=pointer]:
+                - /url: /job-search/term=Auxiliar
+            - button "Ver mais" [ref=e477] [cursor=pointer]:
+              - text: Top searches
+              - img [ref=e478]
+            - navigation [ref=e480]:
+              - link "Home office" [ref=e481] [cursor=pointer]:
+                - /url: /job-search/workplaceTypes%5B%5D=remote
+              - link "Jovem aprendiz" [ref=e482] [cursor=pointer]:
+                - /url: /job-search/jobTypes%5B%5D=vacancy_type_apprentice
+          - generic [ref=e483]:
+            - paragraph [ref=e484]: Social Media
+            - navigation [ref=e485]:
+              - link [ref=e486] [cursor=pointer]:
+                - /url: https://www.instagram.com/portaldevagas.gupy/
+                - img [ref=e487]
+              - link "TikTok Portal de Vagas Gupy" [ref=e489] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@portaldevagas.gupy
+                - img "TikTok Portal de Vagas Gupy" [ref=e490]
+              - link [ref=e492] [cursor=pointer]:
+                - /url: https://www.youtube.com/@canaldagupy
+                - img [ref=e493]
+              - link [ref=e495] [cursor=pointer]:
+                - /url: https://www.linkedin.com/newsletters/7052275367725662208/
+                - img [ref=e496]
+            - navigation [ref=e498]:
+              - paragraph [ref=e499]: About Gupy
+              - link "About Gupy" [ref=e500] [cursor=pointer]:
+                - /url: https://www.gupy.io/sobre-a-gupy?_gl=1*szj8hu*_gcl_au*ODU1NzY5NjM0LjE3MjQ2OTU2MTA.
+              - link "For candidates" [ref=e501] [cursor=pointer]:
+                - /url: https://www.gupy.io/manifesto-experiencia-pessoa-candidata
+              - link "Understand Gupys Artificial Intelligence" [ref=e502] [cursor=pointer]:
+                - /url: https://www.gupy.io/inteligencia-artificial
+                - text: Learn about Gupy IA Agents
+              - link "Feedback Seal" [ref=e503] [cursor=pointer]:
+                - /url: https://pravoce.gupy.io/pt/como-a-gupy-incentiva-o-feedback-das-empresas?role=s_QKIrThDW7923%3Bs_vbDskKHs15288%3Bs_iWtQKQeI15046%3Bs_icuLmVfh15597
+              - link "News" [ref=e504] [cursor=pointer]:
+                - /url: https://pravoce.gupy.io/pt
+              - link "Help Center" [ref=e505] [cursor=pointer]:
+                - /url: https://suporte-candidatos.gupy.io/s/?language=en_US
+              - link "Contact Support" [ref=e506] [cursor=pointer]:
+                - /url: https://suporte-candidatos.gupy.io/s/suporte?language=en_US
+        - generic [ref=e507]:
+          - img "Gupy logo in the footer" [ref=e509]
+          - generic [ref=e510]: ©2015-2026 Gupy. All rights reserved.
+          - list [ref=e511]:
+            - listitem [ref=e512]:
+              - link "Terms of use" [ref=e513] [cursor=pointer]:
+                - /url: https://login.gupy.io/candidates/gupy-terms
+            - listitem [ref=e514]:
+              - link "Privacy Policy" [ref=e515] [cursor=pointer]:
+                - /url: https://login.gupy.io/candidates/gupy-privacy
+  - alert [ref=e516]
+  - generic:
+    - generic "Privacy Tools - Cookie Management":
+      - dialog "cookieconsent" [ref=e517]:
+        - button "Fechar banner de cookies" [ref=e518] [cursor=pointer]: ×
+        - generic [ref=e519]:
+          - generic [ref=e521]:
+            - text: Ao clicar em “Aceitar todos os cookies”, você concorda com o armazenamento de cookies no seu dispositivo para melhorar a navegação no site, analisar o uso do site e ajudar em nossos esforços de marketing.
+            - link "Aviso de Cookies" [ref=e522] [cursor=pointer]:
+              - /url: https://www.gupy.io/aviso-de-cookies?_gl=1*1rylxvw*_gcl_au*NTk2NDkzOTQuMTcxNDQxMjg5Mw..
+            - link "Aviso de Privacidade" [ref=e523] [cursor=pointer]:
+              - /url: https://www.gupy.io/aviso-de-privacidade-site
+          - generic [ref=e524]:
+            - button "Rejeitar Todos" [ref=e526] [cursor=pointer]:
+              - generic "Rejeitar" [ref=e527]: Rejeitar Todos
+            - button "Aceitar Cookies" [ref=e528] [cursor=pointer]:
+              - generic "Aceitar" [ref=e529]: Aceitar Cookies
+            - button "Configurar Cookies" [ref=e531] [cursor=pointer]
+    - generic "Privacy Tools - Cookie Management - https://www.privacytools.com.br"
