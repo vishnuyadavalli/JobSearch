@@ -1,26 +1,26 @@
 {
   "fallback": {
     "id": "original",
-    "file": "C:/Users/vishn/Downloads/PUJITHA KADIYALA Resume.pdf",
+    "file": "./resumes/PUJITHA KADIYALA Resume.pdf",
     "focus": "Original Resume",
     "use_when": "When the job is a general Salesforce role or no specific criteria apply."
   },
   "resumes": [
     {
       "id": "salesforce-admin",
-      "file": "C:/Users/vishn/Downloads/PUJITHA KADIYALA Resume.pdf",
+      "file": "./resumes/PUJITHA KADIYALA Resume.pdf",
       "focus": "Salesforce Administrator",
       "use_when": "Job mentions: salesforce administrator, admin, OWD, profiles, sharing rules."
     },
     {
       "id": "salesforce-dev",
-      "file": "C:/Users/vishn/Downloads/PUJITHA KADIYALA Resume.pdf",
+      "file": "./resumes/PUJITHA KADIYALA Resume.pdf",
       "focus": "Salesforce Developer",
       "use_when": "Job mentions: salesforce developer, apex, visualforce, LWC, integrations, REST."
     },
     {
       "id": "infographic",
-      "file": "C:/Users/vishn/Downloads/Pujitha_Kadiyala_Infographic_Resume_AI_Title.pdf",
+      "file": "./resumes/Pujitha_Kadiyala_Infographic_Resume_AI_Title.pdf",
       "focus": "Visual/Infographic Resume",
       "use_when": "Jobs in marketing, e-commerce, or design companies where a visual resume is a differentiator."
     }
